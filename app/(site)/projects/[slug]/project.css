@@ -63,6 +63,32 @@
   text-align: center;
 }
 
+/* A developer without a logo gets a quiet name tag rather than a large empty card. */
+.p-dev-badge--text {
+  min-width: 0;
+  min-height: 0;
+  padding: 8px 14px;
+  font-size: 0.9rem;
+}
+
+/* On phones the title and address get the full width; the developer badge follows them. */
+@media (max-width: 640px) {
+  .p-head__row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .p-dev-badge {
+    min-width: 0;
+    min-height: 44px;
+    padding: 6px 12px;
+  }
+
+  .p-dev-badge img {
+    height: 40px !important;
+  }
+}
+
 .p-head__actions {
   display: flex;
   flex-wrap: wrap;
@@ -218,6 +244,20 @@
     padding: 4px 8px;
     font-size: 0.72rem;
   }
+
+  /* One or two photos: no empty thumbnail row under the main picture. */
+  .p-gallery.p-gallery--1 {
+    grid-template-rows: auto;
+  }
+
+  .p-gallery.p-gallery--2 {
+    grid-template-rows: auto auto;
+  }
+
+  .p-gallery.p-gallery--2 .p-gallery__tile--1 {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 6;
+  }
 }
 
 /* ---------- Price card, quick summary, why consider ---------- */
@@ -320,10 +360,11 @@
   margin: 16px 0 0;
 }
 
+/* Label above value, always, so rows line up whatever the value's length. */
 .p-summary__grid div {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
+  display: grid;
+  align-content: start;
+  gap: 2px;
   font-size: 0.92rem;
 }
 
@@ -502,6 +543,21 @@
   font-size: 1.1rem;
 }
 
+/* Small print under a facts table: icon and text side by side. */
+.facts-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.facts-note svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
 .more {
   margin-top: 14px;
 }
@@ -520,17 +576,27 @@
   display: none;
 }
 
+/* The caret is glued to the last word so it never wraps onto a line of its own. */
+.more > summary {
+  display: inline;
+}
+
 .more > summary::after {
-  content: "▾";
+  content: "\00a0▾";
   font-size: 0.8rem;
+  white-space: nowrap;
 }
 
 .more[open] > summary {
   margin-bottom: 14px;
 }
 
+.more[open] > summary {
+  display: inline-block;
+}
+
 .more[open] > summary::after {
-  content: "▴";
+  content: "\00a0▴";
 }
 
 .spec-list {
@@ -596,26 +662,24 @@
 
 /* ---------- Floor plans ---------- */
 
+/* Tabs wrap onto more lines rather than scrolling sideways or cutting long labels short. */
 .floor-plans__tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
-  overflow-x: auto;
   padding-bottom: 6px;
-  scrollbar-width: thin;
 }
 
 .plan-tab {
-  flex-shrink: 0;
-  max-width: 320px;
+  max-width: 100%;
   padding: 9px 16px;
-  overflow: hidden;
   border: 1px solid var(--brand-700);
   border-radius: 10px;
   background: #fff;
   color: var(--ink);
   font-size: 0.88rem;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  line-height: 1.35;
+  text-align: left;
 }
 
 .plan-tab.is-active {
@@ -713,7 +777,8 @@
   color: var(--ink);
   font-weight: 600;
   letter-spacing: 0.02em;
-  word-break: break-all;
+  /* Breaks only after the slashes (<wbr> in the markup), never inside a digit group. */
+  overflow-wrap: normal;
 }
 
 .rera__numbers span {
@@ -780,7 +845,7 @@
 
 .builder__stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 12px;
   margin: 0;
 }
@@ -793,7 +858,7 @@
   margin: 0;
   color: var(--brand-700);
   /* Long figures such as "206 Mn sq ft" stay on one line in a phone's two-column grid. */
-  font-size: clamp(1.2rem, 4.6vw, 1.7rem);
+  font-size: clamp(1.15rem, 4.4vw, 1.45rem);
   font-weight: 600;
   line-height: 1.25;
   text-wrap: balance;
@@ -858,6 +923,7 @@
 .nearby li {
   display: flex;
   justify-content: space-between;
+  align-items: baseline;
   gap: 12px;
   padding: 9px 12px;
   border-radius: 8px;
@@ -865,10 +931,18 @@
   font-size: 0.88rem;
 }
 
+.nearby span {
+  flex: 1 1 55%;
+}
+
+/* Long values ("Approx. 60 mins (approx. 35 km)") wrap inside their half instead of running out of the row. */
 .nearby strong {
-  flex-shrink: 0;
+  flex: 0 1 auto;
+  max-width: 50%;
   color: var(--brand-700);
   font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
 }
 
 .p-locmap {
@@ -915,9 +989,70 @@
   color: var(--gold-600);
 }
 
+.download__jump {
+  display: none;
+}
+
 @media (max-width: 760px) {
   .download {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Once the sidebar drops under the main column its enquiry form follows straight after this one,
+   so on narrow screens the brochure request points to that form instead of repeating it. */
+@media (max-width: 1100px) {
+  .download .download__form {
+    display: none;
+  }
+
+  .download__jump {
+    display: inline-flex;
+  }
+}
+
+/* ---------- Price list ---------- */
+
+.price-table td:nth-child(2),
+.price-table td:nth-child(3) {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .price-table {
+    min-width: 0;
+  }
+
+  .price-table thead {
+    display: none;
+  }
+
+  .price-table tr {
+    display: grid;
+    gap: 2px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .price-table td {
+    display: grid;
+    grid-template-columns: 6.5em minmax(0, 1fr);
+    gap: 8px;
+    padding: 0;
+    border: 0;
+    white-space: normal;
+  }
+
+  .price-table td:first-child {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .price-table td::before {
+    content: attr(data-label);
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 500;
   }
 }
 
@@ -962,7 +1097,7 @@
   color: var(--brand-600);
 }
 
-.p-aside > .p-card:last-child {
+.p-card.p-emi-card {
   padding: 0 22px 22px;
 }
 

@@ -14,8 +14,8 @@ export default function Footer({ settings }) {
         <section className="cta-band" aria-labelledby="footer-cta-title">
           <h2 id="footer-cta-title">Ready to find the right property?</h2>
           <p>
-            Tell us what you need. An advisor who knows Noida and Greater Noida will send verified options, the papers to check and a
-            site-visit plan, from the first call to possession.
+            Tell us what you need. An advisor who knows the area will send verified options, the papers to check and a site-visit plan,
+            from the first call to possession.
           </p>
           <div className="cta-band__actions">
             <Link className="btn btn--ghost-light btn--lg" href="/projects">
@@ -30,7 +30,8 @@ export default function Footer({ settings }) {
         <div className="footer-card">
           <Logo />
           <p className="footer-card__motto">
-            Property in Noida and Greater Noida, verified on the ground: RERA numbers checked, prices dated, listings visited.
+            New projects across India, and homes, offices, factories and plots in Noida and Greater Noida, verified on the ground: RERA
+            numbers checked, prices dated, listings visited.
           </p>
           <div className="footer-inner">
             <div>

@@ -20,7 +20,7 @@ export const GUIDES = [
     when: "Launch",
     updated: "2026-12-04",
     feeds: { label: "Plots on the Yamuna Expressway", href: "/plots/yamuna-expressway" },
-    photo: "yamuna-expressway",
+    photo: "greater-noida-panorama",
     sources: ["yeida", "upRera"],
     answer:
       "A YEIDA plot scheme is a draw-based allotment of plots by the Yamuna Expressway Industrial Development Authority in its sectors along the Yamuna Expressway. You apply online while the scheme is open and pay the registration money stated in the scheme brochure; plots are allotted by a public draw; successful applicants then pay the balance and sign a lease deed (YEIDA land is leasehold, typically for 90 years). If you are not allotted a plot, the registration money is refunded under the brochure's terms.",

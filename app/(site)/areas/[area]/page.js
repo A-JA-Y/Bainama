@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ArrowRight, Landmark, MapPin, TrainFront } from "lucide-react";
+import { ArrowRight, Car, Landmark, MapPin, TrainFront } from "lucide-react";
 import FaqList from "@/components/site/FaqList";
 import LeadForm from "@/components/site/LeadForm";
 import ListingCard from "@/components/site/ListingCard";
@@ -44,6 +44,15 @@ export async function generateMetadata({ params }) {
   });
 }
 
+/** An example request that fits the area: homes, shops, offices or industrial space. */
+function areaPlaceholder(area) {
+  const text = `${area.summary} ${(area.knownFor || []).join(" ")}`;
+  if (/industrial|factor|shed|warehous/i.test(area.summary)) return `e.g. 1,000 sq m shed to rent in ${area.name}`;
+  if (/mall|market|shop|retail/i.test(text)) return `e.g. shop to rent in ${area.name}, 30 sq m`;
+  if (/office|IT\b|corporate/i.test(text)) return `e.g. 200 sq m office to rent in ${area.name}`;
+  return `e.g. 3 BHK to buy in ${area.name}, under ₹2 Cr`;
+}
+
 export default async function AreaPage({ params }) {
   const { area: slug } = await params;
   const data = await load(slug);
@@ -83,7 +92,7 @@ export default async function AreaPage({ params }) {
               <ul className="reach-list">
                 {area.reach.map((item) => (
                   <li key={item}>
-                    <TrainFront size={16} aria-hidden="true" /> {item}
+                    {/metro|station|line\b/i.test(item) ? <TrainFront size={16} aria-hidden="true" /> : <Car size={16} aria-hidden="true" />} {item}
                   </li>
                 ))}
               </ul>
@@ -98,7 +107,7 @@ export default async function AreaPage({ params }) {
             </div>
 
             <div className="hub-block">
-              <h2>Typical rent and price per sq m</h2>
+              <h2>Typical rent and price per sq{"\u00a0"}m</h2>
               {rates && (rates.sale || rates.rent) ? (
                 <div className="stat-row">
                   {rates.sale ? (
@@ -181,7 +190,7 @@ export default async function AreaPage({ params }) {
               <p className="muted small" style={{ margin: "6px 0 14px" }}>
                 Tell us what you need here and an advisor will call you with verified options.
               </p>
-              <LeadForm source="area" submitLabel="Request options" messageLabel="What do you need? (optional)" messagePlaceholder={`e.g. warehouse to rent in ${area.name}`} />
+              <LeadForm source="area" submitLabel="Request options" messageLabel="What do you need? (optional)" messagePlaceholder={areaPlaceholder(area)} />
             </div>
             <nav className="card card--tint" aria-label="All areas">
               <h2>Other areas</h2>

@@ -5,7 +5,7 @@ import Img from "@/components/site/Img";
 import PageHero from "@/components/site/PageHero";
 import ProjectCard from "@/components/site/ProjectCard";
 import { developersFrom } from "@/lib/catalog";
-import { plural } from "@/lib/format";
+import { joinWithAnd, keepUnits, plural } from "@/lib/format";
 import { getProjects } from "@/lib/projects";
 import { pageMetadata } from "@/lib/seo";
 
@@ -35,7 +35,16 @@ export default async function DeveloperPage({ params }) {
   const developer = await getDeveloper(slug);
   if (!developer) notFound();
   const stats = developer.projects.find((project) => project.developer?.stats?.length)?.developer.stats || [];
-  const byCity = developer.cities.map((city) => ({ city, projects: developer.projects.filter((project) => project.city === city) }));
+  // City headings only where a city has two or more projects; single projects share one "other cities" grid.
+  const cityGroups = developer.cities.map((city) => ({ city, projects: developer.projects.filter((project) => project.city === city) }));
+  const multi = cityGroups.filter((group) => group.projects.length > 1);
+  const singles = cityGroups.filter((group) => group.projects.length === 1).flatMap((group) => group.projects);
+  const byCity = !multi.length
+    ? [{ title: `${developer.name} projects on Bainama`, projects: developer.projects }]
+    : [
+        ...multi.map((group) => ({ title: `${developer.name} in ${group.city}`, projects: group.projects })),
+        ...(singles.length ? [{ title: multi.length ? "In other cities" : `${developer.name} projects`, projects: singles }] : []),
+      ];
 
   return (
     <>
@@ -46,7 +55,7 @@ export default async function DeveloperPage({ params }) {
           { name: developer.name, path: `/developers/${developer.slug}` },
         ]}
         title={`${developer.name} projects`}
-        lede={`${plural(developer.projects.length, "project")} on Bainama in ${developer.cities.join(", ")}.`}
+        lede={`${plural(developer.projects.length, "project")} on Bainama in ${joinWithAnd(developer.cities)}.`}
       />
       <section className="section section--tight">
         <div className="container">
@@ -59,7 +68,7 @@ export default async function DeveloperPage({ params }) {
                 <div className="stat-row">
                   {stats.map((stat) => (
                     <div key={stat.label} className="stat">
-                      <strong>{stat.value}</strong>
+                      <strong>{keepUnits(stat.value)}</strong>
                       <span>{stat.label}</span>
                     </div>
                   ))}
@@ -71,10 +80,8 @@ export default async function DeveloperPage({ params }) {
           </div>
 
           {byCity.map((group) => (
-            <div key={group.city} className="dev-city">
-              <h2>
-                {developer.name} in {group.city}
-              </h2>
+            <div key={group.title} className="dev-city">
+              <h2>{group.title}</h2>
               <div className="project-grid">
                 {group.projects.map((project) => (
                   <ProjectCard key={project.slug} project={project} />

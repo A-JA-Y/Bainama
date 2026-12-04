@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -29,7 +30,7 @@ import ProjectCard from "@/components/site/ProjectCard";
 import ShortlistButton from "@/components/site/ShortlistButton";
 import { getArea } from "@/data/content/areas";
 import { citySlug, isNcr } from "@/lib/catalog";
-import { formatDate } from "@/lib/format";
+import { formatDate, keepUnits } from "@/lib/format";
 import { getProject, getProjects } from "@/lib/projects";
 import { reraPortal } from "@/lib/rera";
 import { pageMetadata } from "@/lib/seo";
@@ -77,16 +78,27 @@ export default async function ProjectPage({ params }) {
     ? [...galleryImages.slice(0, 3), { src: images.masterPlan, alt: `${project.name} master plan`, caption: "Master plan" }, ...galleryImages.slice(3)]
     : galleryImages;
 
+  const sameCity = all.filter((item) => item.slug !== project.slug && item.city === project.city);
+  const sameDeveloper = all.filter((item) => item.slug !== project.slug && item.city !== project.city && item.developer.slug === project.developer.slug);
   const related = [
-    ...all.filter((item) => item.slug !== project.slug && item.city === project.city),
-    ...all.filter((item) => item.slug !== project.slug && item.city !== project.city && item.developer.slug === project.developer.slug),
+    ...sameCity,
+    ...sameDeveloper,
     ...all.filter((item) => item.slug !== project.slug && item.featured && item.city !== project.city && item.developer.slug !== project.developer.slug),
   ].slice(0, 8);
+  // Only call them "related" when they share the city or the developer; otherwise they are simply other projects.
+  const relatedTitle = sameCity.length || sameDeveloper.length ? "Related projects" : "More projects on Bainama";
   const developerProjects = all.filter((item) => item.developer.slug === project.developer.slug).length;
 
   const unitWord = UNIT_WORD[project.propertyType] || project.propertyType || "Homes";
+  const isHoliday = project.category === "Holiday Home";
   const typology = project.typology.join(", ");
-  const subtitle = `${project.name}: ${typology ? `${typology} ` : ""}${unitWord.toLowerCase()}${project.category === "Holiday Home" ? "" : " for sale"}${where ? ` in ${where}` : ""}`;
+  // "3, 4 BHK apartments and villas" when a project mixes flats with villas.
+  const hasVillas = project.typology.some((item) => /villa/i.test(item)) || project.configurations.some((row) => /villa/i.test(row.type));
+  const typologyText = typology.replace(/,?\s*(?:Row\s+)?Villas?\b/gi, "").replace(/^,\s*|,\s*$/g, "").trim();
+  const unitText = hasVillas && project.propertyType === "Apartments" ? "apartments and villas" : unitWord.toLowerCase();
+  const subtitle = keepUnits(`${project.name}: ${(hasVillas && project.propertyType === "Apartments" ? typologyText : typology) ? `${hasVillas && project.propertyType === "Apartments" ? typologyText : typology} ` : ""}${unitText}${isHoliday ? "" : " for sale"}${where ? ` in ${where}` : ""}`);
+  const hasPrice = Boolean(project.price.from) || (project.price.display && project.price.display !== "Price on request");
+  const priceMarked = project.configurations.some((row) => String(row.price || "").includes("*"));
 
   const summaryRows = [
     ["Property category", project.category],
@@ -99,7 +111,9 @@ export default async function ProjectPage({ params }) {
     ["Floors", project.floors],
     ["Price per sq ft", project.price.perSqft],
     ["Developer", project.developer.name],
-  ].filter(([, value]) => value);
+  ]
+    .filter(([, value]) => value)
+    .map(([label, value]) => [label, keepUnits(value)]);
 
   const portal = reraPortal(project.rera[0]?.authority, project.state);
   const description = project.description.length ? project.description : [project.summary].filter(Boolean);
@@ -108,7 +122,7 @@ export default async function ProjectPage({ params }) {
     { id: "about", label: "Description" },
     project.amenities.length ? { id: "amenities", label: "Amenities" } : null,
     { id: "floor-plans", label: "Floor Plans" },
-    { id: "rera", label: "RERA Details" },
+    isHoliday ? null : { id: "rera", label: "RERA Details" },
     { id: "builder", label: "Builder" },
     galleryImages.length > 1 ? { id: "photos", label: "Gallery" } : null,
     { id: "location", label: "Location Map" },
@@ -121,7 +135,8 @@ export default async function ProjectPage({ params }) {
     ...(project.city ? [{ name: project.city, path: `/projects?city=${citySlug(project.city)}` }] : []),
     { name: project.name, path: `/projects/${project.slug}` },
   ];
-  const loanDefault = project.price.from ? Math.round(project.price.from * 0.8) : 2500000;
+  // 80% of the starting price; ₹1 Cr when the price is on request.
+  const loanDefault = project.price.from ? Math.round(project.price.from * 0.8) : 10000000;
 
   return (
     <div className="project-page">
@@ -136,7 +151,7 @@ export default async function ProjectPage({ params }) {
               <a href="#location">See location</a>
             </p>
           </div>
-          <Link href={`/developers/${project.developer.slug}`} className="p-dev-badge" title={`More projects by ${project.developer.name}`}>
+          <Link href={`/developers/${project.developer.slug}`} className={`p-dev-badge${project.developer.logo ? "" : " p-dev-badge--text"}`} title={`More projects by ${project.developer.name}`}>
             {project.developer.logo ? (
               <Img src={project.developer.logo} alt={project.developer.name} width={150} height={64} style={{ objectFit: "contain", width: "auto", height: 56 }} />
             ) : (
@@ -199,19 +214,22 @@ export default async function ProjectPage({ params }) {
             <dl className="p-summary__grid">
               {summaryRows.map(([label, value]) => (
                 <div key={label}>
-                  <dt>{label}:</dt>
+                  <dt>{label}</dt>
                   <dd>{value}</dd>
                 </div>
               ))}
             </dl>
-            <p className="p-asof">
-              Price as published by the developer on {formatDate(project.price.asOf)}.{project.price.note ? ` ${project.price.note}` : ""}
-            </p>
+            {hasPrice || project.price.note ? (
+              <p className="p-asof">
+                {hasPrice ? `Price as published by the developer on ${formatDate(project.price.asOf)}.` : ""}
+                {project.price.note ? `${hasPrice ? " " : ""}${project.price.note}` : ""}
+              </p>
+            ) : null}
           </div>
         </div>
         {project.highlights.length ? (
           <aside className="p-card p-why" aria-labelledby="why-consider">
-            <h2 id="why-consider">Why consider investing in {project.name}?</h2>
+            <h2 id="why-consider">{isHoliday ? `Why stay at ${project.name}?` : `Why consider investing in ${project.name}?`}</h2>
             <ul>
               {project.highlights.map((item) => (
                 <li key={item.title}>
@@ -252,7 +270,7 @@ export default async function ProjectPage({ params }) {
                 <>
                   <h3 className="p-minor">Price list</h3>
                   <div className="table-wrap">
-                    <table className="data-table data-table--wide">
+                    <table className="data-table data-table--wide price-table">
                       <thead>
                         <tr>
                           <th scope="col">Configuration</th>
@@ -263,15 +281,17 @@ export default async function ProjectPage({ params }) {
                       <tbody>
                         {project.configurations.map((row, index) => (
                           <tr key={`${row.type}-${index}`}>
-                            <td>{row.type}</td>
-                            <td>{row.size || "On request"}</td>
-                            <td>{row.price || "On request"}</td>
+                            <td data-label="Configuration">{keepUnits(row.type)}</td>
+                            <td data-label="Size">{keepUnits(row.size) || "On request"}</td>
+                            <td data-label="Price">{keepUnits(row.price) || "On request"}</td>
                           </tr>
                         ))}
                       </tbody>
-                      <caption>Prices as published on {formatDate(project.price.asOf)}; they can change without notice. * plus applicable charges where marked.</caption>
                     </table>
                   </div>
+                  <p className="table-note">
+                    Prices as published on {formatDate(project.price.asOf)}; they can change without notice.{priceMarked ? " * Plus applicable charges where marked." : ""}
+                  </p>
                 </>
               ) : null}
               {project.paymentPlan ? (
@@ -287,7 +307,7 @@ export default async function ProjectPage({ params }) {
                     {project.specifications.map((item) => (
                       <div key={item.title}>
                         <dt>{item.title}</dt>
-                        <dd>{item.text}</dd>
+                        <dd>{keepUnits(item.text)}</dd>
                       </div>
                     ))}
                   </dl>
@@ -326,6 +346,7 @@ export default async function ProjectPage({ params }) {
             </div>
           </section>
 
+          {isHoliday ? null : (
           <section id="rera" className="p-section" aria-labelledby="rera-title">
             <h2 id="rera-title" className="p-section__head">
               {project.name} RERA details
@@ -339,7 +360,18 @@ export default async function ProjectPage({ params }) {
                   <ul className="rera__numbers">
                     {project.rera.map((item) => (
                       <li key={item.number}>
-                        <strong>{item.number}</strong>
+                        <strong>
+                          {item.number.split("/").map((part, index, parts) => (
+                            <Fragment key={index}>
+                              {part}
+                              {index < parts.length - 1 ? (
+                                <>
+                                  /<wbr />
+                                </>
+                              ) : null}
+                            </Fragment>
+                          ))}
+                        </strong>
                         {item.authority ? <span>{item.authority}</span> : null}
                       </li>
                     ))}
@@ -369,6 +401,7 @@ export default async function ProjectPage({ params }) {
               ) : null}
             </div>
           </section>
+          )}
 
           <section id="builder" className="p-section" aria-labelledby="builder-title">
             <h2 id="builder-title" className="p-section__head">
@@ -387,7 +420,7 @@ export default async function ProjectPage({ params }) {
                   <dl className="builder__stats">
                     {project.developer.stats.map((stat) => (
                       <div key={stat.label}>
-                        <dd>{stat.value}</dd>
+                        <dd>{keepUnits(stat.value)}</dd>
                         <dt>{stat.label}</dt>
                       </div>
                     ))}
@@ -448,7 +481,7 @@ export default async function ProjectPage({ params }) {
                     {project.nearby.map((item) => (
                       <li key={item.place}>
                         <span>{item.place}</span>
-                        {item.distance ? <strong>{item.distance}</strong> : null}
+                        {item.distance ? <strong>{keepUnits(item.distance)}</strong> : null}
                       </li>
                     ))}
                   </ul>
@@ -490,8 +523,13 @@ export default async function ProjectPage({ params }) {
                     <Download size={16} aria-hidden="true" /> Download brochure
                   </a>
                 ) : null}
+                <a className="btn btn--outline download__jump" href="#enquire">
+                  Ask for the brochure <ArrowRight size={16} aria-hidden="true" />
+                </a>
               </div>
-              <LeadForm source="brochure" projectSlug={project.slug} projectName={project.name} submitLabel="Send me the brochure" showMessage={false} />
+              <div className="download__form">
+                <LeadForm source="brochure" projectSlug={project.slug} projectName={project.name} submitLabel="Send me the brochure" showMessage={false} />
+              </div>
             </div>
           </section>
         </div>
@@ -525,19 +563,21 @@ export default async function ProjectPage({ params }) {
               How we verify <ArrowRight size={16} aria-hidden="true" />
             </Link>
           </div>
-          <div className="p-card">
-            <EmiCalculator defaultAmount={loanDefault} />
-          </div>
+          {isHoliday ? null : (
+            <div className="p-card p-emi-card">
+              <EmiCalculator defaultAmount={loanDefault} />
+            </div>
+          )}
         </aside>
       </div>
 
       {related.length ? (
         <section className="container p-related" aria-labelledby="related-title">
           <h2 id="related-title" className="p-section__head">
-            Related projects
+            {relatedTitle}
           </h2>
           <div className="p-related__body">
-            <Carousel label="Related projects">
+            <Carousel label={relatedTitle}>
               {related.map((item) => (
                 <ProjectCard key={item.slug} project={item} />
               ))}

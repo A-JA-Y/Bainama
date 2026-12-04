@@ -10,12 +10,49 @@ import { GUIDES } from "@/data/content/guides";
 import { getHub } from "@/data/content/hubs";
 import { placePhoto } from "@/data/content/photos";
 import { PROJECT_STATUSES, bhkOptions } from "@/lib/catalog";
-import { formatInr, slugify } from "@/lib/format";
+import { formatInr, keepUnits, slugify } from "@/lib/format";
 import { areasIn, listingRatesByArea } from "@/lib/hub-data";
 import { LISTING_DEALS, LISTING_TYPES, dealLabel, typeLabel } from "@/lib/listing-schema";
 
 function one(value) {
   return (Array.isArray(value) ? value[0] : value || "").slice(0, 60);
+}
+
+const INDUSTRIAL = /industrial|factory|factories|sheds?\b|warehous/i;
+
+/** Industrial sectors for factory and warehouse pages, the rest for homes, offices, shops and plots. */
+function areasFor(page, areas) {
+  const types = page.source?.types || [];
+  const industrial = types.length > 0 && types.every((type) => ["factory", "shed", "warehouse", "industrial-plot"].includes(type));
+  const wanted = page.source?.kind === "listings" && !industrial && types.some((type) => ["office", "coworking", "shop", "showroom", "plot"].includes(type));
+  const picked = industrial ? areas.filter((area) => INDUSTRIAL.test(area.summary)) : wanted || page.source?.kind === "projects" ? areas.filter((area) => !INDUSTRIAL.test(area.summary) || /offices|commercial/i.test(area.summary)) : areas;
+  // Sector numbers in numeric order ("Sector 18" before "Sector 135"), named areas after them.
+  const number = (area) => Number(area.name.match(/\d+/)?.[0] || Infinity);
+  return [...picked].sort((a, b) => a.city.localeCompare(b.city) || number(a) - number(b) || a.name.localeCompare(b.name));
+}
+
+/** Guides worth reading before acting on this page, chosen by what it lists and where. */
+function readFirst(page) {
+  const types = page.source?.types || [];
+  const cities = page.source?.cities || [];
+  const inNoida = cities.includes("Noida");
+  if (page.source?.kind === "projects") return ["check-up-rera", "leasehold-vs-freehold"];
+  if (page.path.includes("yamuna-expressway")) return ["yeida-plot-scheme", "yamuna-expressway", "jewar-airport-property"];
+  if (types.includes("plot")) return inNoida ? ["leasehold-vs-freehold", "noida-authority-transfer-charges"] : ["leasehold-vs-freehold", "yeida-plot-scheme"];
+  return inNoida ? ["leasehold-vs-freehold", "noida-authority-transfer-charges"] : ["leasehold-vs-freehold"];
+}
+
+/** Enquiry card wording that matches what the page lists. */
+function enquiryCopy(page, isListings) {
+  if (!isListings) return { title: "Want a shortlist?", placeholder: "e.g. 3 BHK under ₹2 Cr, ready by 2028" };
+  const types = page.source?.types || [];
+  if (types.every((type) => type === "plot" || type === "industrial-plot"))
+    return { title: "Looking for a plot?", placeholder: types.includes("industrial-plot") && !types.includes("plot") ? "e.g. 4,000 sq m industrial plot, Ecotech 3" : "e.g. 200 sq m residential plot, Greater Noida" };
+  if (types.every((type) => type === "warehouse")) return { title: "Looking for a warehouse?", placeholder: "e.g. 1,500 sq m warehouse, 9 m height, Sector 63" };
+  if (types.every((type) => type === "factory" || type === "shed")) return { title: "Looking for a factory?", placeholder: "e.g. 2,000 sq m shed, 150 kVA, Ecotech 3" };
+  if (types.every((type) => type === "shop" || type === "showroom")) return { title: "Looking for a shop?", placeholder: "e.g. ground-floor shop, Sector 18, 30 sq m" };
+  if (types.every((type) => type === "coworking")) return { title: "Looking for desks?", placeholder: "e.g. 20 seats in Sector 62, ₹1.5 lakh a month" };
+  return { title: "Looking for space?", placeholder: "e.g. 300 sq m office in Sector 62, ready to move in" };
 }
 
 function rate(value) {
@@ -52,15 +89,17 @@ export default function HubView({ page, items, searchParams = {} }) {
     .filter(Boolean);
   const dealOptions = LISTING_DEALS.filter((deal) => items.listings.some((item) => item.deal === deal.value));
   const typeOptions = LISTING_TYPES.filter((type) => items.listings.some((item) => item.type === type.value));
-  const bhks = bhkOptions(items.projects);
-  const statuses = PROJECT_STATUSES.filter((status) => items.projects.some((project) => project.status === status));
+  // A filter the page already fixes (the BHK on a "3 BHK" page, the status on "ready to move") is not offered again.
+  const bhks = page.source?.typology ? [] : bhkOptions(items.projects);
+  const statuses = page.source?.statuses?.length === 1 ? [] : PROJECT_STATUSES.filter((status) => items.projects.some((project) => project.status === status));
   const showFilters = total > 1 && (areaOptions.length > 1 || dealOptions.length > 1 || typeOptions.length > 1 || bhks.length > 1 || statuses.length > 1);
 
   const rates = isListings ? listingRatesByArea(items.listings) : [];
   const projectRows = !isListings
     ? Object.values(
         items.projects.reduce((groups, project) => {
-          const key = project.locality || project.city;
+          // "Jaypee Greens, Pari Chowk" and "Jaypee Greens" are one locality: group on the first part.
+          const key = (project.locality || project.city).split(",")[0].trim();
           const group = groups[key] || { name: key, city: project.city, count: 0, lowest: null };
           group.count += 1;
           if (project.price?.from) group.lowest = group.lowest ? Math.min(group.lowest, project.price.from) : project.price.from;
@@ -71,8 +110,11 @@ export default function HubView({ page, items, searchParams = {} }) {
     : [];
 
   const siblings = hub.spokes.map((spoke) => ({ name: spoke.name, path: `${hub.path}/${spoke.key}` }));
-  const guides = GUIDES.filter((guide) => guide.feeds?.href === page.path || guide.feeds?.href?.startsWith(`${hub.path}/`));
-  const areas = areasIn(page.source?.cities || []);
+  const guides = readFirst(page)
+    .map((slug) => GUIDES.find((guide) => guide.slug === slug))
+    .filter(Boolean);
+  const areas = areasFor(page, areasIn(page.source?.cities || []));
+  const enquiry = enquiryCopy(page, isListings);
   const crumbs = page.isPillar
     ? [{ name: hub.name, path: hub.path }]
     : [
@@ -82,7 +124,13 @@ export default function HubView({ page, items, searchParams = {} }) {
 
   return (
     <>
-      <PageHero crumbs={crumbs} title={page.title} lede={page.intro} photo={photo} meta={[{ icon: <BadgeCheck size={16} aria-hidden="true" />, text: isListings ? "Every listing inspected in person, with the date verified" : "Developer prices shown with the date we recorded them" }]} />
+      <PageHero
+        crumbs={crumbs}
+        title={page.title}
+        lede={page.intro}
+        photo={photo}
+        meta={total ? [{ icon: <BadgeCheck size={16} aria-hidden="true" />, text: isListings ? "Every listing inspected in person, with the date verified" : "Developer prices shown with the date we recorded them" }] : []}
+      />
 
       <section className="section section--tight">
         <div className="container content-grid">
@@ -201,10 +249,11 @@ export default function HubView({ page, items, searchParams = {} }) {
             ) : null}
             {!total ? (
               <div className="empty-state">
-                <h2>{isListings ? "No live listings here yet" : "No projects here yet"}</h2>
+                <h2>{isListings ? "No live listings here yet" : "No flats listed here yet"}</h2>
                 <p>
-                  We only publish {isListings ? "property our team has inspected in person" : "projects we can sell"}, so this list fills up as we verify
-                  new options. Tell us what you need and an advisor will share what is available now, including space that is not online yet.
+                  {isListings
+                    ? "We only publish property our team has inspected in person, so this list fills up as we verify new options. Tell us what you need and an advisor will share what is available now, including space that is not online yet."
+                    : "We only list projects whose RERA registration we have checked, so this page fills up as we add them. Tell us your budget and the size you need, and an advisor will share the options available now."}
                 </p>
                 <div className="chip-row" style={{ justifyContent: "center", marginTop: 16 }}>
                   <a className="btn btn--gold" href="#enquire">
@@ -266,7 +315,7 @@ export default function HubView({ page, items, searchParams = {} }) {
                     <thead>
                       <tr>
                         <th scope="col">Locality</th>
-                        <th scope="col">Projects</th>
+                        <th scope="col" className="num-col">Projects</th>
                         <th scope="col">From</th>
                       </tr>
                     </thead>
@@ -277,8 +326,8 @@ export default function HubView({ page, items, searchParams = {} }) {
                             {row.name}
                             {row.name !== row.city ? <span className="tracker__dev">{row.city}</span> : null}
                           </th>
-                          <td>{row.count}</td>
-                          <td>{row.lowest ? formatInr(row.lowest) : "On request"}</td>
+                          <td className="num-col">{row.count}</td>
+                          <td className="nowrap">{row.lowest ? keepUnits(formatInr(row.lowest)) : "On request"}</td>
                         </tr>
                       ))}
                     </tbody>
@@ -326,11 +375,11 @@ export default function HubView({ page, items, searchParams = {} }) {
 
           <aside className="content-grid__aside">
             <div className="card" id="enquire">
-              <h2>{isListings ? "Looking for space?" : "Want a shortlist?"}</h2>
+              <h2>{enquiry.title}</h2>
               <p className="muted small" style={{ margin: "6px 0 14px" }}>
                 Tell us the size, budget and area. An advisor will call you with verified options.
               </p>
-              <LeadForm source="hub" submitLabel="Request options" messageLabel="What do you need? (optional)" messagePlaceholder={isListings ? "e.g. 2,000 sq m shed, 150 kVA, Ecotech 3" : "e.g. 3 BHK under ₹2 Cr, ready by 2028"} />
+              <LeadForm source="hub" submitLabel="Request options" messageLabel="What do you need? (optional)" messagePlaceholder={enquiry.placeholder} />
             </div>
             <nav className="card card--tint" aria-label={`More in ${hub.name}`}>
               <h2>More in {hub.name.toLowerCase()}</h2>
@@ -359,7 +408,9 @@ export default function HubView({ page, items, searchParams = {} }) {
                 <ul className="link-list">
                   {guides.map((guide) => (
                     <li key={guide.slug}>
-                      <Link href={`/guides/${guide.slug}`}>{guide.title}</Link>
+                      <Link href={`/guides/${guide.slug}`}>
+                        {guide.title} <ArrowRight size={14} aria-hidden="true" />
+                      </Link>
                     </li>
                   ))}
                 </ul>

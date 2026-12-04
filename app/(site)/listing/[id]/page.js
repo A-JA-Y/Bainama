@@ -165,9 +165,12 @@ export default async function ListingPage({ params }) {
                     </tbody>
                   </table>
                 </div>
-                <p className="p-minor" style={{ marginTop: 12 }}>
-                  <CalendarCheck size={14} aria-hidden="true" /> Facts recorded at our site visit on {formatDate(listing.dateVerified)}. Confirm
-                  dues, the lease deed and permissions with the authority before you pay.
+                <p className="facts-note">
+                  <CalendarCheck size={14} aria-hidden="true" />
+                  <span>
+                    Facts recorded at our site visit on {formatDate(listing.dateVerified)}. Confirm dues, the lease deed and permissions with the
+                    authority before you pay.
+                  </span>
                 </p>
               </div>
             </section>

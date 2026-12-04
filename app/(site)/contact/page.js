@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import LeadForm from "@/components/site/LeadForm";
 import PageHero from "@/components/site/PageHero";
@@ -25,6 +26,17 @@ export default async function ContactPage() {
             <LeadForm source="contact" submitLabel="Send message" messageLabel="How can we help?" messagePlaceholder="e.g. 1,500 sq m warehouse to rent near Kasna, from March" />
           </div>
           <aside className="content-grid__aside">
+            <div className="card card--cream">
+              <h2>What happens next</h2>
+              <ol className="steps steps--compact">
+                <li>An advisor calls you back, usually the same working day.</li>
+                <li>We send verified options with RERA numbers, dated prices or our own site-visit facts.</li>
+                <li>We arrange visits and help with the papers, through to registry or the lease deed.</li>
+              </ol>
+              <p className="muted small" style={{ marginTop: 14 }}>
+                Own a factory, warehouse, office or plot? <Link href="/list-your-property">List your property</Link>.
+              </p>
+            </div>
             {hasDetails ? (
               <div className="card card--tint contact-details">
                 <h2>Reach us directly</h2>

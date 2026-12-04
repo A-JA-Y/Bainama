@@ -3,7 +3,7 @@ import FaqList from "@/components/site/FaqList";
 import PageHero from "@/components/site/PageHero";
 import ProjectCard from "@/components/site/ProjectCard";
 import { UPCOMING_STATUSES, projectPath } from "@/lib/catalog";
-import { formatDate, plural } from "@/lib/format";
+import { formatDate, keepUnits, plural } from "@/lib/format";
 import { getProjects } from "@/lib/projects";
 import { pageMetadata } from "@/lib/seo";
 
@@ -61,9 +61,9 @@ export default async function UpcomingPage() {
       <section className="section section--tight">
         <div className="container">
           {projects.length ? (
+            <>
             <div className="table-wrap">
-              <table className="data-table data-table--wide tracker">
-                <caption>Status and prices as published by each developer. Confirm the RERA number on the state portal before paying.</caption>
+              <table className="data-table data-table--wide data-table--stack tracker">
                 <thead>
                   <tr>
                     <th scope="col">Project</th>
@@ -81,21 +81,27 @@ export default async function UpcomingPage() {
                         <Link href={projectPath(project)}>{project.name}</Link>
                         <span className="tracker__dev">{project.developer?.name}</span>
                       </th>
-                      <td>{[project.locality, project.city].filter(Boolean).join(", ")}</td>
-                      <td>
+                      <td data-label="Location">{[project.locality, project.city].filter(Boolean).join(", ")}</td>
+                      <td data-label="Status">
                         <span className="badge badge--sale">{project.status}</span>
                       </td>
-                      <td>
-                        {project.price?.from ? project.price.display : "On request"}
-                        {project.price?.asOf && project.price?.from ? <span className="tracker__dev">as of {formatDate(project.price.asOf)}</span> : null}
+                      <td data-label="Starting price" className="tracker__price">
+                        <span>
+                          {project.price?.from ? keepUnits(project.price.display) : "On request"}
+                          {project.price?.asOf && project.price?.from ? <span className="tracker__dev">as of {formatDate(project.price.asOf)}</span> : null}
+                        </span>
                       </td>
-                      <td>{project.possession || "Not announced"}</td>
-                      <td>{reraStatus(project)}</td>
+                      <td data-label="Possession">{project.possession || "Not announced"}</td>
+                      <td data-label="RERA" className="tracker__rera">
+                        {reraStatus(project)}
+                      </td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
+            <p className="table-note">Status and prices as published by each developer. Confirm the RERA number on the state portal before paying.</p>
+            </>
           ) : (
             <div className="empty-state">
               <h2>No upcoming projects right now</h2>
@@ -104,11 +110,14 @@ export default async function UpcomingPage() {
           )}
 
           {projects.length ? (
-            <div className="project-grid" style={{ marginTop: 32 }}>
-              {projects.map((project) => (
-                <ProjectCard key={project.slug} project={project} headingLevel={2} />
-              ))}
-            </div>
+            <>
+              <h2 className="tracker-cards__title">{projects.length === 1 ? "The project in detail" : `The ${projects.length} projects in detail`}</h2>
+              <div className="project-grid">
+                {projects.map((project) => (
+                  <ProjectCard key={project.slug} project={project} headingLevel={3} />
+                ))}
+              </div>
+            </>
           ) : null}
         </div>
       </section>

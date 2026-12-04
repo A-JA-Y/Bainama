@@ -73,11 +73,11 @@ export default function ListYourPropertyPage() {
               </div>
               <div className="field-row">
                 <div className="field">
-                  <label htmlFor="lp-plot">Plot area (sq m)</label>
+                  <label htmlFor="lp-plot">Plot (sq{"\u00a0"}m)</label>
                   <input id="lp-plot" name="plotAreaSqm" inputMode="decimal" maxLength={12} />
                 </div>
                 <div className="field">
-                  <label htmlFor="lp-covered">Covered area (sq m)</label>
+                  <label htmlFor="lp-covered">Covered (sq{"\u00a0"}m)</label>
                   <input id="lp-covered" name="coveredAreaSqm" inputMode="decimal" maxLength={12} />
                 </div>
               </div>

@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, CalendarClock, ExternalLink } from "lucide-react";
@@ -8,7 +9,7 @@ import PageHero from "@/components/site/PageHero";
 import ProjectCard from "@/components/site/ProjectCard";
 import { GUIDES, OFFICIAL, getGuide } from "@/data/content/guides";
 import { placePhoto } from "@/data/content/photos";
-import { formatDate } from "@/lib/format";
+import { formatDate, keepUnits } from "@/lib/format";
 import { getProjects } from "@/lib/projects";
 import { pageMetadata } from "@/lib/seo";
 import { getSettings } from "@/lib/settings";
@@ -49,6 +50,21 @@ function initials(name) {
     .toUpperCase();
 }
 
+/** Units kept on one line, and the UP RERA address made a link, so "up-rera.in" never splits at its hyphen. */
+function withLinks(text) {
+  const parts = keepUnits(text).split("up-rera.in");
+  return parts.map((part, index) => (
+    <Fragment key={index}>
+      {part}
+      {index < parts.length - 1 ? (
+        <a className="nowrap" href="https://www.up-rera.in/" target="_blank" rel="noopener noreferrer">
+          up-rera.in
+        </a>
+      ) : null}
+    </Fragment>
+  ));
+}
+
 export default async function GuidePage({ params }) {
   const { topic } = await params;
   const guide = getGuide(topic);
@@ -77,7 +93,7 @@ export default async function GuidePage({ params }) {
           <article>
             <div className="answer-box">
               <strong>The short answer</strong>
-              {guide.answer}
+              {withLinks(guide.answer)}
             </div>
 
             <div className="byline">
@@ -90,7 +106,7 @@ export default async function GuidePage({ params }) {
               )}
               <span>
                 By <strong>{author ? author.name : "the Bainama team"}</strong>
-                {author?.role ? `, ${author.role}` : ""} · Updated {formatDate(guide.updated)}
+                {author?.role ? `, ${author.role}` : ""} · <span className="nowrap">Updated {formatDate(guide.updated)}</span>
               </span>
             </div>
 
@@ -99,12 +115,12 @@ export default async function GuidePage({ params }) {
                 <section key={section.heading}>
                   <h2>{section.heading}</h2>
                   {section.body?.map((paragraph) => (
-                    <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+                    <p key={paragraph.slice(0, 40)}>{withLinks(paragraph)}</p>
                   ))}
                   {section.steps ? (
                     <ol className="steps">
                       {section.steps.map((step) => (
-                        <li key={step.slice(0, 40)}>{step}</li>
+                        <li key={step.slice(0, 40)}>{withLinks(step)}</li>
                       ))}
                     </ol>
                   ) : null}

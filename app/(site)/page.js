@@ -32,7 +32,8 @@ export default async function HomePage() {
   const featured = projects.filter((project) => project.featured);
   const upcoming = projects.filter((project) => UPCOMING_STATUSES.includes(project.status) && !project.featured);
   const developers = developersFrom(projects);
-  const cities = cityLinks(projects);
+  // Busiest cities first; ties keep catalogue order.
+  const cities = cityLinks(projects).sort((a, b) => b.count - a.count);
   const types = [...new Set(projects.map((project) => project.propertyType))].filter(Boolean);
   const liveListings = listings.filter((listing) => listing.status === "live").slice(0, 4);
   const homesImage = (projects.find((project) => project.slug === "prestige-sector-150-noida") || featured[0] || projects[0])?.images.hero;
@@ -290,7 +291,13 @@ export default async function HomePage() {
               <Link key={developer.slug} href={`/developers/${developer.slug}`} className="dev-tile">
                 <strong>{developer.name}</strong>
                 <span>
-                  {plural(developer.projects.length, "project")} · {developer.cities.join(", ")}
+                  {plural(developer.projects.length, "project")} ·{" "}
+                  {developer.cities.map((city, index) => (
+                    <span key={city} className="nowrap">
+                      {city}
+                      {index < developer.cities.length - 1 ? ", " : ""}
+                    </span>
+                  ))}
                 </span>
               </Link>
             ))}

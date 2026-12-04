@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import Img from "@/components/site/Img";
+import CardMedia from "@/components/site/CardMedia";
 import PageHero from "@/components/site/PageHero";
 import { GUIDES } from "@/data/content/guides";
 import { placePhoto } from "@/data/content/photos";
@@ -28,11 +28,7 @@ export default function GuidesPage() {
             const photo = placePhoto(guide.photo);
             return (
               <article key={guide.slug} className="area-card">
-                {photo ? (
-                  <div className="area-card__media">
-                    <Img src={photo.src} alt="" fill sizes="(max-width: 640px) 90vw, 380px" quality={60} />
-                  </div>
-                ) : null}
+                <CardMedia photo={photo} kind="guide" caption={guide.photoNote} />
                 <div className="area-card__body">
                   <h2 className="area-card__title">
                     <Link href={`/guides/${guide.slug}`} className="area-card__link">

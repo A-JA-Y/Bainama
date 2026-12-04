@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import Img from "@/components/site/Img";
+import CardMedia from "@/components/site/CardMedia";
 import PageHero from "@/components/site/PageHero";
 import { AREAS } from "@/data/content/areas";
 import { placePhoto } from "@/data/content/photos";
@@ -42,11 +42,7 @@ export default async function AreasPage() {
                 const photo = placePhoto(area.photo);
                 return (
                   <article key={area.slug} className="area-card">
-                    {photo ? (
-                      <div className="area-card__media">
-                        <Img src={photo.src} alt="" fill sizes="(max-width: 640px) 90vw, 380px" quality={60} />
-                      </div>
-                    ) : null}
+                    <CardMedia photo={photo} kind={/industrial/i.test(area.summary) ? "industrial" : "place"} />
                     <div className="area-card__body">
                       <h3>
                         <Link href={`/areas/${area.slug}`} className="area-card__link">

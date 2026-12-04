@@ -11,6 +11,16 @@ const DESCRIPTION = "The developers behind the projects listed on Bainama, with 
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/developers" });
 
+/** "Kolte Patil" -> "KP": a monogram stands in for a missing logo, so the name is not printed twice. */
+function initials(name) {
+  return name
+    .split(/[\s-]+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((word) => word[0].toUpperCase())
+    .join("");
+}
+
 export default async function DevelopersPage() {
   const developers = developersFrom(await getProjects());
   return (
@@ -28,7 +38,13 @@ export default async function DevelopersPage() {
           {developers.map((developer) => (
             <Link key={developer.slug} className="dev-card" href={`/developers/${developer.slug}`}>
               <span className="dev-card__logo">
-                {developer.logo ? <Img src={developer.logo} alt="" width={160} height={64} quality={75} /> : <strong>{developer.name}</strong>}
+                {developer.logo ? (
+                  <Img src={developer.logo} alt="" width={160} height={64} quality={75} />
+                ) : (
+                  <span className="dev-card__mono" aria-hidden="true">
+                    {initials(developer.name)}
+                  </span>
+                )}
               </span>
               <span className="dev-card__name">{developer.name}</span>
               <span className="dev-card__meta">

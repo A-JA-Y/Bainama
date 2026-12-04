@@ -24,6 +24,8 @@ export default function LeadForm({
   messageLabel = "Message (optional)",
   messagePlaceholder = "",
   successText,
+  children,
+  detailFields = [],
 }) {
   const id = useId();
   const pathname = usePathname();
@@ -33,12 +35,27 @@ export default function LeadForm({
     event.preventDefault();
     const form = event.currentTarget;
     const data = Object.fromEntries(new FormData(form));
+    // Extra fields (e.g. on "List your property") travel together as `details`.
+    const details = {};
+    for (const key of detailFields) {
+      if (data[key]) details[key] = data[key];
+      delete data[key];
+    }
     setState({ status: "sending", error: "", errors: {} });
     try {
       const response = await fetch("/api/leads", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...data, consent: data.consent === "on", source, projectSlug, projectName, listingId, page: pathname }),
+        body: JSON.stringify({
+          ...data,
+          details: detailFields.length ? details : undefined,
+          consent: data.consent === "on",
+          source,
+          projectSlug,
+          projectName,
+          listingId,
+          page: pathname,
+        }),
       });
       const result = await response.json().catch(() => ({}));
       if (!response.ok) {
@@ -101,6 +118,7 @@ export default function LeadForm({
         <input id={`${id}-email`} name="email" type="email" autoComplete="email" maxLength={160} aria-invalid={Boolean(errors.email)} />
         {errors.email ? <span className="field__error">{errors.email}</span> : null}
       </div>
+      {children}
       {showMessage ? (
         <div className="field">
           <label htmlFor={`${id}-message`}>{messageLabel}</label>

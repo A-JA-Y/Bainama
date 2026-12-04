@@ -532,6 +532,8 @@
 }
 
 .a-table-wrap {
+  /* Contains absolutely positioned children (visually hidden labels) so they scroll with the table. */
+  position: relative;
   overflow-x: auto;
   border: 1px solid var(--line);
   border-radius: 14px;

@@ -23,8 +23,9 @@ import { getListing } from "@/lib/listings";
 import { pageMetadata } from "@/lib/seo";
 import "../../projects/[slug]/project.css";
 
-// Rendered on first visit, then cached; re-checked hourly so leased or sold
-// listings redirect to their area once the grace period ends.
+// Rendered on first visit, then cached and re-checked periodically (the site
+// layout sets 10 minutes), so leased or sold listings redirect to their area
+// once the grace period ends.
 export const revalidate = 3600;
 
 export function generateStaticParams() {

@@ -8,9 +8,9 @@ export default function NotFound() {
   return (
     <main className="not-found">
       <div className="container">
-        <Link href="/" aria-label="Bainama home" style={{ display: "inline-block", marginBottom: 32 }}>
+        <div style={{ display: "flex", justifyContent: "center", marginBottom: 32 }}>
           <Logo />
-        </Link>
+        </div>
         <h1>We could not find that page</h1>
         <p>The page may have moved, or the property may no longer be available.</p>
         <div className="chip-row" style={{ justifyContent: "center" }}>

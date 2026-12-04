@@ -6,6 +6,10 @@ import { getProjects } from "@/lib/projects";
 import { organizationJsonLd } from "@/lib/seo";
 import { getSettings } from "@/lib/settings";
 
+// Admin saves refresh pages at once (revalidatePath). This is a safety net: pages
+// prerendered at build time, or by another process, catch up within 10 minutes.
+export const revalidate = 600;
+
 export default async function SiteLayout({ children }) {
   const [settings, projects] = await Promise.all([getSettings(), getProjects()]);
   return (

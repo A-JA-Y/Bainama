@@ -8,6 +8,8 @@ import { getProjects } from "@/lib/projects";
 import { absoluteUrl } from "@/lib/seo";
 import { areaItems, evaluateGate, itemsForSource } from "@/lib/site-plan";
 
+export const revalidate = 600;
+
 /** Latest real change among items (ISO strings), or undefined: never a made-up date. */
 function latest(...values) {
   const dates = values.flat().filter(Boolean).sort();

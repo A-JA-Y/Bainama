@@ -1,14 +1,9 @@
 import { NextResponse } from "next/server";
-import { adminCookieName } from "@/lib/admin-auth";
+import { clearedSessionCookie, isSameOrigin } from "@/lib/auth";
 
-export async function POST() {
-  const response = NextResponse.json({ success: true });
-  response.cookies.set(adminCookieName, "", {
-    httpOnly: true,
-    sameSite: "strict",
-    secure: process.env.NODE_ENV === "production",
-    path: "/",
-    maxAge: 0,
-  });
+export async function POST(request) {
+  if (!(await isSameOrigin(request))) return NextResponse.json({ error: "Cross-site request blocked." }, { status: 403 });
+  const response = NextResponse.json({ ok: true });
+  response.cookies.set(clearedSessionCookie.name, clearedSessionCookie.value, clearedSessionCookie.options);
   return response;
 }

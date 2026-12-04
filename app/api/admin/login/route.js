@@ -1,31 +1,34 @@
 import { NextResponse } from "next/server";
-import { adminCookieName, createAdminSession, isAdminPasswordValid } from "@/lib/admin-auth";
+import { readJson } from "@/lib/admin-api";
+import {
+  adminConfigStatus,
+  clearLoginFailures,
+  clientIp,
+  isSameOrigin,
+  loginBlocked,
+  recordLoginFailure,
+  sessionCookie,
+  verifyCredentials,
+} from "@/lib/auth";
 
 export async function POST(request) {
-  if (!process.env.BAINAMA_ADMIN_PASSWORD) {
-    return NextResponse.json(
-      { error: "Admin login is not configured. Set BAINAMA_ADMIN_PASSWORD on the server." },
-      { status: 503 },
-    );
+  if (!(await isSameOrigin(request))) return NextResponse.json({ error: "Cross-site request blocked." }, { status: 403 });
+  const ip = await clientIp();
+  if (loginBlocked(ip)) {
+    return NextResponse.json({ error: "Too many failed attempts. Try again in 15 minutes." }, { status: 429 });
   }
-
-  try {
-    const { password } = await request.json();
-    if (!isAdminPasswordValid(password)) {
-      return NextResponse.json({ error: "The password is incorrect." }, { status: 401 });
-    }
-
-    const session = createAdminSession();
-    const response = NextResponse.json({ success: true });
-    response.cookies.set(adminCookieName, session.value, {
-      httpOnly: true,
-      sameSite: "strict",
-      secure: process.env.NODE_ENV === "production",
-      path: "/",
-      maxAge: session.maxAge,
-    });
-    return response;
-  } catch {
-    return NextResponse.json({ error: "Unable to sign in." }, { status: 400 });
+  const config = adminConfigStatus();
+  if (!config.configured) {
+    return NextResponse.json({ error: "Admin sign-in is not set up on this server yet. See the README." }, { status: 503 });
   }
+  const body = await readJson(request);
+  if (!verifyCredentials(body?.email, body?.password)) {
+    recordLoginFailure(ip);
+    return NextResponse.json({ error: "That email and password do not match." }, { status: 401 });
+  }
+  clearLoginFailures(ip);
+  const cookie = sessionCookie(config.email);
+  const response = NextResponse.json({ ok: true });
+  response.cookies.set(cookie.name, cookie.value, cookie.options);
+  return response;
 }

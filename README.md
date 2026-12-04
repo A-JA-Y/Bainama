@@ -55,7 +55,7 @@ npm run build
 | `NEXT_PUBLIC_SITE_URL` | Yes (production) | Public address, e.g. `https://bainama.in`. Used for canonical links, the sitemap and social previews. |
 | `BAINAMA_STAGING_PASSWORD` | No | When set, the whole site asks for this password (HTTP Basic auth, any username) and tells search engines not to index it. Use it on a staging copy. |
 
-Admin sessions last 8 hours. Five failed sign-ins from one address lock sign-in for 15 minutes.
+Admin sessions last 8 hours. Five failed sign-ins from one address pause sign-in from that address for 15 minutes, and 50 failed sign-ins from anywhere pause it for everyone for 15 minutes (people already signed in stay signed in).
 
 ## Where data lives
 

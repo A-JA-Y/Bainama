@@ -3,8 +3,7 @@
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Download, Mail, MessageCircle, Phone, Trash2 } from "lucide-react";
-
-const STATUS_LABELS = { new: "New", contacted: "Contacted", "site-visit": "Site visit", closed: "Closed", spam: "Spam" };
+import { STATUS_LABELS, detailEntry, sourceLabel, statusLabel } from "@/components/admin/leadLabels";
 
 function when(iso) {
   const date = new Date(iso);
@@ -43,10 +42,13 @@ function LeadRow({ lead, onChanged, onDeleted }) {
   return (
     <li className={`a-lead a-lead--${lead.status}`}>
       <button type="button" className="a-lead__summary" onClick={() => setOpen(!open)} aria-expanded={open}>
-        <span className={`a-pill a-pill--${lead.status}`}>{STATUS_LABELS[lead.status] || lead.status}</span>
+        <span className={`a-pill a-pill--${lead.status}`}>{statusLabel(lead.status)}</span>
         <strong>{lead.name}</strong>
         <span>{lead.phone}</span>
-        <span className="a-muted">{lead.source}{about ? ` · ${about}` : ""}</span>
+        <span className="a-muted">
+          {sourceLabel(lead.source)}
+          {about ? `: ${about}` : ""}
+        </span>
         <span className="a-muted a-lead__date">{when(lead.createdAt)}</span>
       </button>
       {open ? (
@@ -67,12 +69,15 @@ function LeadRow({ lead, onChanged, onDeleted }) {
           {lead.message ? <p className="a-lead__message">{lead.message}</p> : null}
           {lead.details ? (
             <dl className="a-dl">
-              {Object.entries(lead.details).map(([key, value]) => (
-                <div key={key}>
-                  <dt>{key}</dt>
-                  <dd>{value}</dd>
-                </div>
-              ))}
+              {Object.entries(lead.details).map(([key, value]) => {
+                const [label, text] = detailEntry(key, value);
+                return (
+                  <div key={key}>
+                    <dt>{label}</dt>
+                    <dd>{text}</dd>
+                  </div>
+                );
+              })}
             </dl>
           ) : null}
           <p className="a-muted a-small">Sent from {lead.page || "the website"}</p>
@@ -117,7 +122,7 @@ export default function LeadsTable({ leads: initialLeads }) {
       if (filter.status === "open" && ["closed", "spam"].includes(lead.status)) return false;
       if (!["open", "all"].includes(filter.status) && lead.status !== filter.status) return false;
       if (!query) return true;
-      return [lead.name, lead.phone, lead.email, lead.message, lead.projectName, lead.source].join(" ").toLowerCase().includes(query);
+      return [lead.name, lead.phone, lead.email, lead.message, lead.projectName, lead.source, sourceLabel(lead.source)].join(" ").toLowerCase().includes(query);
     });
   }, [leads, filter]);
 

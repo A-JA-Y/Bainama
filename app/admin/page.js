@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CheckCircle2, Circle, Plus } from "lucide-react";
 import AdminShell from "@/components/admin/AdminShell";
+import { sourceLabel, statusLabel } from "@/components/admin/leadLabels";
 import { requireAdminPage } from "@/lib/auth";
 import { getLeads } from "@/lib/leads";
 import { getAllListings } from "@/lib/listings";
@@ -42,11 +43,13 @@ export default async function AdminDashboard() {
         </Link>
         <Link href="/admin/projects" className="a-stat">
           <strong>{projects.length}</strong>
-          <span>Projects ({projects.filter((project) => project.published === false).length} hidden)</span>
+          <span>Projects</span>
+          <small>{projects.filter((project) => project.published === false).length} hidden</small>
         </Link>
         <Link href="/admin/listings" className="a-stat">
           <strong>{live.length}</strong>
-          <span>Live listings ({listings.length - live.length} leased or sold)</span>
+          <span>Live listings</span>
+          <small>{listings.length - live.length} leased or sold</small>
         </Link>
         <Link href="/admin/site-plan" className="a-stat">
           <strong>{waiting.length}</strong>
@@ -63,7 +66,8 @@ export default async function AdminDashboard() {
           <ul className="a-checklist">
             {checklist.map((item) => (
               <li key={item.label} className={item.done ? "is-done" : ""}>
-                {item.done ? <CheckCircle2 size={18} aria-hidden="true" /> : <Circle size={18} aria-hidden="true" />} {item.label}
+                {item.done ? <CheckCircle2 size={18} aria-hidden="true" /> : <Circle size={18} aria-hidden="true" />}
+                <span>{item.label}</span>
               </li>
             ))}
           </ul>
@@ -80,9 +84,11 @@ export default async function AdminDashboard() {
             <ul className="a-mini">
               {leads.slice(0, 6).map((lead) => (
                 <li key={lead.id}>
-                  <span className={`a-pill a-pill--${lead.status}`}>{lead.status}</span>
-                  <strong>{lead.name}</strong>
-                  <span className="a-muted">{lead.projectName || lead.source}</span>
+                  <span className={`a-pill a-pill--${lead.status}`}>{statusLabel(lead.status)}</span>
+                  <span className="a-mini__who">
+                    <strong>{lead.name}</strong>
+                    <span className="a-muted">{lead.projectName || sourceLabel(lead.source)}</span>
+                  </span>
                 </li>
               ))}
             </ul>

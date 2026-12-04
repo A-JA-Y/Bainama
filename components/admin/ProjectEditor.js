@@ -246,15 +246,15 @@ export default function ProjectEditor({ project, areas }) {
 
       <div className="a-savebar">
         <div className="a-savebar__status" aria-live="polite">
-          {state.saved ? <span className="a-ok">{state.saved}</span> : dirty ? <span>Unsaved changes</span> : <span>No changes</span>}
+          {state.saved ? <span className="a-ok">{state.saved}</span> : dirty ? <span>Unsaved changes</span> : <span className="a-savebar__idle">No changes</span>}
         </div>
         {!isNew ? (
           <>
-            <button type="button" className="a-btn a-btn--danger" onClick={remove} disabled={state.saving}>
-              <Trash2 size={16} aria-hidden="true" /> Delete
+            <button type="button" className="a-btn a-btn--danger" onClick={remove} disabled={state.saving} title="Delete">
+              <Trash2 size={16} aria-hidden="true" /> <span className="a-btn__label">Delete</span>
             </button>
-            <Link className="a-btn a-btn--ghost" href={`/projects/${project.slug}`} target="_blank">
-              <ExternalLink size={16} aria-hidden="true" /> View page
+            <Link className="a-btn a-btn--ghost" href={`/projects/${project.slug}`} target="_blank" title="View page">
+              <ExternalLink size={16} aria-hidden="true" /> <span className="a-btn__label">View page</span>
             </Link>
           </>
         ) : null}

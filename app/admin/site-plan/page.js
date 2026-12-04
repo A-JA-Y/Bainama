@@ -7,6 +7,18 @@ import { buildSitePlan } from "@/lib/site-plan";
 
 export const metadata = { title: "Site plan" };
 
+const GATE_LABELS = { listings3: "3+ live items", plots: "Sells plots", sells: "Bainama sells it" };
+
+// "Days 1-30" -> "Days 1–30" (en dash; the cell is nowrap so the range never splits).
+const range = (text = "") => text.replace(/(\d)\s*-\s*(\d)/g, "$1–$2");
+
+/** The note under the status badge. Every ungated row says "No gate"; a met count gate says so instead of "6 of 3". */
+function statusNote(row) {
+  if (!row.gate) return "No gate";
+  if (row.gate === "listings3") return row.status.met ? `Gate met: ${row.items} live` : `${row.items} of 3 live listings/projects`;
+  return row.status.note;
+}
+
 export default async function AdminSitePlan() {
   const session = await requireAdminPage("/admin/site-plan");
   const [projects, listings] = await Promise.all([getProjects(), getLiveListings()]);
@@ -20,7 +32,7 @@ export default async function AdminSitePlan() {
       email={session.email}
     >
       <div className="a-table-wrap">
-        <table className="a-table">
+        <table className="a-table a-table--cards">
           <thead>
             <tr>
               <th scope="col">Page</th>
@@ -32,30 +44,41 @@ export default async function AdminSitePlan() {
             </tr>
           </thead>
           <tbody>
-            {rows.map((row) => (
-              <tr key={`${row.path}-${row.name}`} className={row.status.met ? "" : "is-waiting"}>
-                <th scope="row">
-                  {row.status.met ? (
-                    <a href={row.path} target="_blank" rel="noopener">
-                      {row.name}
-                    </a>
-                  ) : (
-                    row.name
-                  )}
-                  <span className="a-sub">
-                    {row.group} · <code>{row.path}</code>
-                  </span>
-                </th>
-                <td>{row.keyword || "—"}</td>
-                <td>{row.volume ? formatNumber(row.volume) : "—"}</td>
-                <td>{row.when}</td>
-                <td>{row.gate === "listings3" ? "3+ live items" : row.gate === "plots" ? "Sells plots" : row.gate === "sells" ? "Bainama sells it" : "—"}</td>
-                <td>
-                  <span className={`a-pill a-pill--${row.status.met ? "contacted" : "new"}`}>{row.status.met ? "Live" : "Waiting"}</span>
-                  {row.status.note && row.status.note !== "Live" ? <span className="a-sub">{row.status.note}</span> : null}
-                </td>
-              </tr>
-            ))}
+            {rows.map((row) => {
+              const note = statusNote(row);
+              return (
+                <tr key={`${row.path}-${row.name}`} className={row.status.met ? "" : "is-waiting"}>
+                  <th scope="row">
+                    {row.status.met ? (
+                      <a href={row.path} target="_blank" rel="noopener">
+                        {row.name}
+                      </a>
+                    ) : (
+                      row.name
+                    )}
+                    <span className="a-sub">
+                      {row.group} · <code>{row.path}</code>
+                    </span>
+                  </th>
+                  <td data-label="Keyword" className={row.keyword ? "" : "is-empty"}>
+                    {row.keyword || "—"}
+                  </td>
+                  <td data-label="Searches / mo" className={row.volume ? "a-nowrap" : "a-nowrap is-empty"}>
+                    {row.volume ? formatNumber(row.volume) : "—"}
+                  </td>
+                  <td data-label="When" className="a-nowrap">
+                    {range(row.when)}
+                  </td>
+                  <td data-label="Gate" className={row.gate ? "a-nowrap" : "a-nowrap is-empty"}>
+                    {GATE_LABELS[row.gate] || "—"}
+                  </td>
+                  <td className="a-plan__status">
+                    <span className={`a-pill a-pill--${row.status.met ? "contacted" : "new"}`}>{row.status.met ? "Live" : "Waiting"}</span>
+                    {note ? <span className="a-sub">{note}</span> : null}
+                  </td>
+                </tr>
+              );
+            })}
           </tbody>
         </table>
       </div>

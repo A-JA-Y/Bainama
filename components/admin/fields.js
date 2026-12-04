@@ -226,18 +226,21 @@ export function ImageList({ label, hint, items = [], onChange, captionKey = "alt
       {items.length < max ? (
         <div className="a-row">
           <UploadButton onFiles={onFiles} multiple busy={busy} label="Upload images" />
-          <input className="a-inline-input" value={url} onChange={(event) => setUrl(event.target.value)} placeholder="…or paste an image path / URL" aria-label="Image path or URL" />
-          <button
-            type="button"
-            className="a-btn a-btn--ghost"
-            disabled={!url.trim()}
-            onClick={() => {
-              onChange([...items, { src: url.trim(), [captionKey]: "" }]);
-              setUrl("");
-            }}
-          >
-            <Plus size={15} aria-hidden="true" /> Add
-          </button>
+          {/* The URL input and its Add button wrap together, so on a phone they share one full-width line. */}
+          <div className="a-row a-row--grow">
+            <input className="a-inline-input" value={url} onChange={(event) => setUrl(event.target.value)} placeholder="…or paste an image path / URL" aria-label="Image path or URL" />
+            <button
+              type="button"
+              className="a-btn a-btn--ghost"
+              disabled={!url.trim()}
+              onClick={() => {
+                onChange([...items, { src: url.trim(), [captionKey]: "" }]);
+                setUrl("");
+              }}
+            >
+              <Plus size={15} aria-hidden="true" /> Add
+            </button>
+          </div>
         </div>
       ) : null}
       {error ? <p className="a-error">{error}</p> : null}

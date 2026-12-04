@@ -1,8 +1,7 @@
-import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
-import { dataDir } from "@/lib/store";
+import { readMedia } from "@/lib/store";
 
-// Serves files uploaded in the admin (stored under <data dir>/media), because
+// Serves files uploaded in the admin (data directory or Blob store), because
 // files added to /public after the build are not served in production.
 const TYPES = {
   ".webp": "image/webp",
@@ -18,14 +17,12 @@ export async function GET(request, { params }) {
   if (!Array.isArray(parts) || !parts.length || parts.some((part) => !/^[a-z0-9][a-z0-9._-]{0,120}$/i.test(part) || part.includes(".."))) {
     return new Response("Not found", { status: 404 });
   }
-  const root = path.join(dataDir(), "media");
-  const file = path.join(root, ...parts);
-  const type = TYPES[path.extname(file).toLowerCase()];
-  if (!type || !file.startsWith(`${root}${path.sep}`)) return new Response("Not found", { status: 404 });
+  const relative = parts.join("/");
+  const type = TYPES[path.extname(relative).toLowerCase()];
+  if (!type) return new Response("Not found", { status: 404 });
   try {
-    const info = await stat(file);
-    if (!info.isFile()) return new Response("Not found", { status: 404 });
-    const body = await readFile(file);
+    const body = await readMedia(relative);
+    if (!body) return new Response("Not found", { status: 404 });
     return new Response(body, {
       headers: {
         "Content-Type": type,

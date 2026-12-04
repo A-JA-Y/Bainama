@@ -92,11 +92,12 @@ export default async function ProjectPage({ params }) {
   const unitWord = UNIT_WORD[project.propertyType] || project.propertyType || "Homes";
   const isHoliday = project.category === "Holiday Home";
   const typology = project.typology.join(", ");
-  // "3, 4 BHK apartments and villas" when a project mixes flats with villas.
-  const hasVillas = project.typology.some((item) => /villa/i.test(item)) || project.configurations.some((row) => /villa/i.test(row.type));
-  const typologyText = typology.replace(/,?\s*(?:Row\s+)?Villas?\b/gi, "").replace(/^,\s*|,\s*$/g, "").trim();
-  const unitText = hasVillas && project.propertyType === "Apartments" ? "apartments and villas" : unitWord.toLowerCase();
-  const subtitle = keepUnits(`${project.name}: ${(hasVillas && project.propertyType === "Apartments" ? typologyText : typology) ? `${hasVillas && project.propertyType === "Apartments" ? typologyText : typology} ` : ""}${unitText}${isHoliday ? "" : " for sale"}${where ? ` in ${where}` : ""}`);
+  // "3, 4 BHK apartments and villas" when a project mixes flats or condominium homes with villas.
+  const villaTypes = ["Villas", "Row Villas", "Villa Stay"];
+  const mixed = !villaTypes.includes(project.propertyType) && (project.typology.some((item) => /villa/i.test(item)) || project.configurations.some((row) => /villa/i.test(row.type)));
+  const shownTypology = mixed ? typology.replace(/,?\s*(?:Row\s+)?Villas?\b/gi, "").replace(/^,\s*|,\s*$/g, "").trim() : typology;
+  const unitText = mixed ? `${unitWord.toLowerCase()} and villas` : unitWord.toLowerCase();
+  const subtitle = keepUnits(`${project.name}: ${shownTypology ? `${shownTypology} ` : ""}${unitText}${isHoliday ? "" : " for sale"}${where ? ` in ${where}` : ""}`);
   const hasPrice = Boolean(project.price.from) || (project.price.display && project.price.display !== "Price on request");
   const priceMarked = project.configurations.some((row) => String(row.price || "").includes("*"));
 

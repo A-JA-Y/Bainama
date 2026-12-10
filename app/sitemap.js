@@ -48,6 +48,8 @@ export default async function sitemap() {
 
   listings.forEach((listing) => add(listingPath(listing), latest(listing.updatedAt)));
 
+  add("/map", latest(projects.map((project) => project.updatedAt), listings.map((listing) => listing.updatedAt)));
+
   ["/about", "/how-we-verify", "/contact", "/list-your-property", "/privacy"].forEach((path) => add(path));
   return entries;
 }

@@ -13,29 +13,37 @@ export default function Header({ settings, projects }) {
         <Logo />
         <nav className="main-nav" aria-label="Main">
           <ul className="main-nav__list">
-            {nav.map((item) => (
-              <li key={item.label} className="main-nav__item">
-                <Link href={item.groups[0].links[0]?.href || "/"} className="main-nav__link">
-                  {item.label}
-                  <ChevronDown className="main-nav__caret" aria-hidden="true" />
-                </Link>
-                <div
-                  className={`main-nav__panel${item.wide ? " main-nav__panel--wide" : ""}${item.alignRight ? " main-nav__panel--right" : ""}`}
-                >
-                  {item.groups.map((group) => (
-                    <div key={group.title || item.label} className="main-nav__group">
-                      {group.title ? <p className="main-nav__group-title">{group.title}</p> : null}
-                      {group.links.map((link) => (
-                        <Link key={link.href} href={link.href}>
-                          {link.label}
-                          {link.note ? <small>{link.note}</small> : null}
-                        </Link>
-                      ))}
-                    </div>
-                  ))}
-                </div>
-              </li>
-            ))}
+            {nav.map((item) =>
+              item.href ? (
+                <li key={item.label} className="main-nav__item">
+                  <Link href={item.href} className="main-nav__link">
+                    {item.label}
+                  </Link>
+                </li>
+              ) : (
+                <li key={item.label} className="main-nav__item">
+                  <Link href={item.groups[0].links[0]?.href || "/"} className="main-nav__link">
+                    {item.label}
+                    <ChevronDown className="main-nav__caret" aria-hidden="true" />
+                  </Link>
+                  <div
+                    className={`main-nav__panel${item.wide ? " main-nav__panel--wide" : ""}${item.alignRight ? " main-nav__panel--right" : ""}`}
+                  >
+                    {item.groups.map((group) => (
+                      <div key={group.title || item.label} className="main-nav__group">
+                        {group.title ? <p className="main-nav__group-title">{group.title}</p> : null}
+                        {group.links.map((link) => (
+                          <Link key={link.href} href={link.href}>
+                            {link.label}
+                            {link.note ? <small>{link.note}</small> : null}
+                          </Link>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
+                </li>
+              ),
+            )}
           </ul>
         </nav>
         <div className="header-actions">

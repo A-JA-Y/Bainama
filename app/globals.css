@@ -421,12 +421,13 @@ button {
 .main-nav__link {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  padding: 10px 12px;
+  gap: 3px;
+  padding: 10px 7px;
   border-radius: 8px;
   color: var(--brand-800);
   font-weight: 500;
-  font-size: 0.94rem;
+  font-size: 0.92rem;
+  white-space: nowrap;
 }
 
 .main-nav__link:hover,
@@ -605,7 +606,14 @@ button {
   margin-top: 20px;
 }
 
-@media (max-width: 1120px) {
+/* Eight items are a tight fit on a small laptop: drop the arrows before giving up on the row. */
+@media (max-width: 1300px) {
+  .main-nav__caret {
+    display: none;
+  }
+}
+
+@media (max-width: 1180px) {
   .main-nav,
   .header-actions .btn--cta-wide {
     display: none;
@@ -3462,4 +3470,103 @@ a.chip:hover,
 .map-pop__item small {
   color: var(--muted);
   font-size: 0.76rem;
+}
+
+/* ---------- Map view page ---------- */
+
+.map-page {
+  padding: 22px 0 28px;
+}
+
+.map-page__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin: 10px 0 16px;
+}
+
+.map-page__head h1 {
+  margin: 0 0 4px;
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+}
+
+.map-page__head p {
+  margin: 0;
+}
+
+/* The map fills what is left of the screen under the header and the heading. */
+.map-box--full {
+  height: calc(100vh - var(--header-h) - 210px);
+  min-height: 420px;
+}
+
+@media (max-width: 640px) {
+  .map-box--full {
+    height: calc(100vh - var(--header-h) - 250px);
+    min-height: 380px;
+  }
+}
+
+.map-note a {
+  color: var(--brand-700);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.map-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.map-list__city {
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.map-list__city h3 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 0 0 8px;
+  font-size: 1.02rem;
+}
+
+.map-list__city h3 small {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.map-list__city ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.map-list__city li {
+  display: grid;
+  gap: 1px;
+  font-size: 0.92rem;
+}
+
+.map-list__city a {
+  color: var(--brand-800);
+  font-weight: 500;
+}
+
+.map-list__city a:hover {
+  text-decoration: underline;
+}
+
+.map-list__city span {
+  color: var(--muted);
+  font-size: 0.82rem;
 }

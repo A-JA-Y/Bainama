@@ -15,10 +15,12 @@ const NEAR_Y = 36;
  * Pins that would overlap at the current zoom are shown as one ("Jaypee Greens · 5",
  * "Greater Noida · 9", "12 properties"). Selecting such a pin zooms in until its properties
  * separate; properties at the very same spot open a small card with links instead.
+ * `wheelZoom` lets the mouse wheel zoom: only for a page that is mostly map, since it
+ * otherwise traps people scrolling past.
  * `activeIds` highlights pins (e.g. the card under the pointer) and `onHover(ids)` reports
  * the properties behind the pin under the pointer.
  */
-export default function PropertyMap({ pins, activeIds, onHover, label = "Map of these properties", className = "" }) {
+export default function PropertyMap({ pins, activeIds, onHover, wheelZoom = false, label = "Map of these properties", className = "" }) {
   const box = useRef(null);
   const markers = useRef([]);
   const pendingFit = useRef(null);
@@ -38,7 +40,7 @@ export default function PropertyMap({ pins, activeIds, onHover, label = "Map of 
     const stopWaiting = whenVisible(element, () => {
       loadLeaflet().then((L) => {
         if (cancelled) return;
-        map = L.map(element, { scrollWheelZoom: false, zoomControl: true }).setView([28.52, 77.42], 10);
+        map = L.map(element, { scrollWheelZoom: wheelZoom, zoomControl: true }).setView([28.52, 77.42], 10);
         map.attributionControl.setPrefix(false);
         addTiles(L, map);
         setCtx({ L, map, layer: L.layerGroup().addTo(map) });
@@ -61,7 +63,7 @@ export default function PropertyMap({ pins, activeIds, onHover, label = "Map of 
       map?.remove();
       setCtx(null);
     };
-  }, []);
+  }, [wheelZoom]);
 
   // Draw the pins, and draw them again whenever the zoom changes what overlaps.
   useEffect(() => {

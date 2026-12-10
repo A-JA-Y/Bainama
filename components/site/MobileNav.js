@@ -44,18 +44,24 @@ export default function MobileNav({ nav, phone }) {
             if (event.target.closest("a")) setOpen(false);
           }}
         >
-          {nav.map((item) => (
-            <details key={item.label}>
-              <summary>{item.label}</summary>
-              <div>
-                {item.groups.flatMap((group) => group.links).map((link) => (
-                  <Link key={`${item.label}-${link.href}`} href={link.href}>
-                    {link.label}
-                  </Link>
-                ))}
-              </div>
-            </details>
-          ))}
+          {nav.map((item) =>
+            item.href ? (
+              <Link key={item.label} href={item.href}>
+                {item.label}
+              </Link>
+            ) : (
+              <details key={item.label}>
+                <summary>{item.label}</summary>
+                <div>
+                  {item.groups.flatMap((group) => group.links).map((link) => (
+                    <Link key={`${item.label}-${link.href}`} href={link.href}>
+                      {link.label}
+                    </Link>
+                  ))}
+                </div>
+              </details>
+            ),
+          )}
           <Link href="/about">About Bainama</Link>
           <Link href="/contact">Contact</Link>
           <div className="mobile-nav__actions">

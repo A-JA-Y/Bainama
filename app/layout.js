@@ -1,12 +1,15 @@
-import { Poppins } from "next/font/google";
+import localFont from "next/font/local";
 import { DEFAULT_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+// The site's typeface: one variable font file that holds every weight from 300 to 900.
+// It has Latin letters, figures and the rupee sign; Hindi text falls back to the device's font.
+const siteFont = localFont({
+  src: "../public/bnbfont.woff2",
+  weight: "300 900",
+  style: "normal",
   display: "swap",
-  variable: "--font-poppins",
+  variable: "--font-site",
 });
 
 export const metadata = {
@@ -27,7 +30,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-IN" className={poppins.variable}>
+    <html lang="en-IN" className={siteFont.variable}>
       <body>{children}</body>
     </html>
   );

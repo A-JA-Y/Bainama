@@ -18,7 +18,7 @@ export default function AdminShell({ active, title, description, actions, email,
     <div className="a-shell">
       <aside className="a-side">
         <Link href="/admin" className="a-brand">
-          <LogoMark className="a-brand__mark" />
+          <LogoMark className="a-brand__mark" light />
           <span>
             Bainama <small>Admin</small>
           </span>

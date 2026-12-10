@@ -556,9 +556,15 @@ button {
   display: none;
 }
 
+/* The header blurs what is behind it, which makes it (not the screen) the box this menu is
+   placed in. So the menu states its own height instead of stretching to the bottom edge. */
 .mobile-nav {
   position: fixed;
-  inset: var(--header-h) 0 0;
+  top: var(--header-h);
+  right: 0;
+  left: 0;
+  height: calc(100vh - var(--header-h));
+  height: calc(100dvh - var(--header-h));
   z-index: 49;
   overflow-y: auto;
   padding: 16px 20px 40px;
@@ -607,7 +613,7 @@ button {
 }
 
 /* Eight items are a tight fit on a small laptop: drop the arrows before giving up on the row. */
-@media (max-width: 1300px) {
+@media (max-width: 1279px) {
   .main-nav__caret {
     display: none;
   }
@@ -1151,6 +1157,17 @@ a.chip:hover,
 
 .carousel__btn--next {
   right: -21px;
+}
+
+/* Below this width the page margin is 20px: a button hanging out 21px made the whole page scroll sideways. */
+@media (max-width: 1300px) {
+  .carousel__btn--prev {
+    left: -14px;
+  }
+
+  .carousel__btn--next {
+    right: -14px;
+  }
 }
 
 @media (max-width: 1000px) {

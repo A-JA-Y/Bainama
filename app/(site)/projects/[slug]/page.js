@@ -5,6 +5,7 @@ import {
   BadgeCheck,
   BedDouble,
   Building2,
+  Check,
   ChevronRight,
   Download,
   ExternalLink,
@@ -20,6 +21,7 @@ import PhotoStrip from "@/components/project/PhotoStrip";
 import ProjectGallery from "@/components/project/ProjectGallery";
 import ReraQr from "@/components/project/ReraQr";
 import SectionTabs from "@/components/project/SectionTabs";
+import StickyEnquire from "@/components/project/StickyEnquire";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import Carousel from "@/components/site/Carousel";
 import FaqList from "@/components/site/FaqList";
@@ -109,6 +111,7 @@ export default async function ProjectPage({ params }) {
     { id: "about", label: "Description" },
     project.amenities.length ? { id: "amenities", label: "Amenities" } : null,
     { id: "floor-plans", label: "Floor Plans" },
+    { id: "emi", label: "EMI" },
     { id: "rera", label: "RERA Details" },
     { id: "builder", label: "Builder" },
     galleryImages.length > 1 ? { id: "photos", label: "Gallery" } : null,
@@ -188,11 +191,11 @@ export default async function ProjectPage({ params }) {
               </li>
             </ul>
             <div className="p-price__actions">
+              <a className="btn" href="#enquire">
+                <PhoneCall size={16} aria-hidden="true" /> Instant call back
+              </a>
               <a className="btn btn--outline" href="#rera">
                 RERA details <ChevronRight size={16} aria-hidden="true" />
-              </a>
-              <a className="btn btn--outline" href="#enquire">
-                <PhoneCall size={16} aria-hidden="true" /> Instant call back
               </a>
             </div>
           </div>
@@ -201,7 +204,7 @@ export default async function ProjectPage({ params }) {
             <dl className="p-summary__grid">
               {summaryRows.map(([label, value]) => (
                 <div key={label}>
-                  <dt>{label}:</dt>
+                  <dt>{label}</dt>
                   <dd>{value}</dd>
                 </div>
               ))}
@@ -217,7 +220,10 @@ export default async function ProjectPage({ params }) {
             <ul>
               {project.highlights.map((item) => (
                 <li key={item.title}>
-                  <strong>{item.title}:</strong> {item.text}
+                  <Check size={17} aria-hidden="true" />
+                  <span>
+                    <strong>{item.title}:</strong> {item.text}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -325,6 +331,12 @@ export default async function ProjectPage({ params }) {
                   </a>
                 </div>
               )}
+            </div>
+          </section>
+
+          <section id="emi" className="p-section" aria-label="EMI calculator">
+            <div className="p-section__body">
+              <EmiCalculator defaultAmount={loanDefault} />
             </div>
           </section>
 
@@ -476,6 +488,34 @@ export default async function ProjectPage({ params }) {
             </section>
           ) : null}
 
+          <section className="p-section p-reasons" aria-labelledby="reasons-title">
+            <h2 id="reasons-title" className="p-section__head">
+              Why buy with Bainama?
+            </h2>
+            <div className="p-section__body">
+              <ul>
+                <li>
+                  <BadgeCheck size={18} aria-hidden="true" /> RERA registration checked before we list
+                </li>
+                <li>
+                  <BadgeCheck size={18} aria-hidden="true" /> Prices shown with the date they were checked
+                </li>
+                <li>
+                  <BadgeCheck size={18} aria-hidden="true" /> Site visits arranged at your convenience
+                </li>
+                <li>
+                  <BadgeCheck size={18} aria-hidden="true" /> Help comparing payment plans and home loans
+                </li>
+                <li>
+                  <BadgeCheck size={18} aria-hidden="true" /> One advisor from enquiry to registry
+                </li>
+              </ul>
+              <Link className="text-link" href="/how-we-verify">
+                How we verify <ArrowRight size={16} aria-hidden="true" />
+              </Link>
+            </div>
+          </section>
+
           <section id="download" className="p-section" aria-labelledby="download-title">
             <h2 id="download-title" className="p-section__head">
               Download brochure
@@ -504,32 +544,6 @@ export default async function ProjectPage({ params }) {
             <p className="muted small">Share your number and an advisor will call you with prices, availability and a site-visit slot.</p>
             <LeadForm source="project" projectSlug={project.slug} projectName={project.name} messagePlaceholder="Configuration, budget or questions" />
           </div>
-          <div className="p-card p-reasons">
-            <h2>Why buy with Bainama?</h2>
-            <ul>
-              <li>
-                <BadgeCheck size={18} aria-hidden="true" /> RERA registration checked before we list
-              </li>
-              <li>
-                <BadgeCheck size={18} aria-hidden="true" /> Prices shown with the date they were checked
-              </li>
-              <li>
-                <BadgeCheck size={18} aria-hidden="true" /> Site visits arranged at your convenience
-              </li>
-              <li>
-                <BadgeCheck size={18} aria-hidden="true" /> Help comparing payment plans and home loans
-              </li>
-              <li>
-                <BadgeCheck size={18} aria-hidden="true" /> One advisor from enquiry to registry
-              </li>
-            </ul>
-            <Link className="text-link" href="/how-we-verify">
-              How we verify <ArrowRight size={16} aria-hidden="true" />
-            </Link>
-          </div>
-          <div className="p-card">
-            <EmiCalculator defaultAmount={loanDefault} />
-          </div>
         </aside>
       </div>
 
@@ -556,6 +570,8 @@ export default async function ProjectPage({ params }) {
           {project.visitedOn ? ` Our team last visited the site on ${formatDate(project.visitedOn)}.` : ""}
         </p>
       </div>
+
+      <StickyEnquire price={project.price.display} name={project.name} />
     </div>
   );
 }

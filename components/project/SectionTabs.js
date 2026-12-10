@@ -13,16 +13,30 @@ export default function SectionTabs({ tabs }) {
 
   useEffect(() => {
     const sections = tabs.map((tab) => document.getElementById(tab.id)).filter(Boolean);
-    if (!sections.length || typeof IntersectionObserver === "undefined") return undefined;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visible[0]) setActive(visible[0].target.id);
-      },
-      { rootMargin: "-140px 0px -55% 0px", threshold: 0 },
-    );
-    sections.forEach((section) => observer.observe(section));
-    return () => observer.disconnect();
+    if (!sections.length) return undefined;
+    let frame = 0;
+    // The section being read is the last one whose top has passed a line two-fifths of the way down the screen.
+    // Measured on scroll, so it is still right after a jump straight to another part of the page.
+    const update = () => {
+      frame = 0;
+      const line = window.innerHeight * 0.4;
+      let current = sections[0];
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top <= line) current = section;
+      }
+      setActive(current.id);
+    };
+    const schedule = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    schedule();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+    };
   }, [tabs]);
 
   useEffect(() => {

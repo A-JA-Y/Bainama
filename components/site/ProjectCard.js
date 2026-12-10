@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Building2, CalendarCheck, MapPin } from "lucide-react";
+import CompareButton from "@/components/compare/CompareButton";
 import Img from "@/components/site/Img";
 import ShortlistButton from "@/components/site/ShortlistButton";
 import { projectPath } from "@/lib/catalog";
@@ -39,6 +40,7 @@ export default function ProjectCard({ project, eager = false, sizes = "(max-widt
         ) : null}
       </div>
       <div className="project-card__shortlist">
+        <CompareButton slug={project.slug} name={project.name} />
         <ShortlistButton slug={project.slug} name={project.name} />
       </div>
     </article>

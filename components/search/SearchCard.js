@@ -3,6 +3,7 @@
 import { memo } from "react";
 import Link from "next/link";
 import { Building2, Check, MapPin } from "lucide-react";
+import CompareButton from "@/components/compare/CompareButton";
 import Img from "@/components/site/Img";
 import ShortlistButton from "@/components/site/ShortlistButton";
 
@@ -47,6 +48,7 @@ function SearchCard({ item, why = [], active = false, eager = false, onHover }) 
       </div>
       {item.type === "project" ? (
         <div className="project-card__shortlist">
+          <CompareButton slug={item.slug} name={item.title} />
           <ShortlistButton slug={item.slug} name={item.title} />
         </div>
       ) : null}

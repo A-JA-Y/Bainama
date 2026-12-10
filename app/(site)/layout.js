@@ -1,3 +1,4 @@
+import CompareBar from "@/components/compare/CompareBar";
 import Footer from "@/components/site/Footer";
 import Header from "@/components/site/Header";
 import JsonLd from "@/components/site/JsonLd";
@@ -20,6 +21,7 @@ export default async function SiteLayout({ children }) {
       <Header settings={settings} projects={projects} />
       <main id="main">{children}</main>
       <Footer settings={settings} />
+      <CompareBar />
       {settings.whatsapp ? <WhatsAppButton number={settings.whatsapp} /> : null}
       <JsonLd data={organizationJsonLd(settings)} />
     </>

@@ -26,6 +26,7 @@ import FaqList from "@/components/site/FaqList";
 import Img from "@/components/site/Img";
 import LeadForm from "@/components/site/LeadForm";
 import ProjectCard from "@/components/site/ProjectCard";
+import CompareButton from "@/components/compare/CompareButton";
 import ShortlistButton from "@/components/site/ShortlistButton";
 import { getArea } from "@/data/content/areas";
 import { citySlug, isNcr } from "@/lib/catalog";
@@ -146,6 +147,7 @@ export default async function ProjectPage({ params }) {
         </div>
         <div className="p-head__actions">
           <ShortlistButton slug={project.slug} name={project.name} variant="pill" />
+          <CompareButton slug={project.slug} name={project.name} variant="pill" />
           {project.status ? <span className="badge badge--sale">{project.status}</span> : null}
           {isNcr(project) && area ? (
             <Link className="badge" href={`/areas/${area.slug}`}>

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import ProjectCard from "@/components/site/ProjectCard";
+import { COMPARE_MAX, comparePath } from "@/lib/compare";
 import { clearShortlist, useShortlist } from "@/lib/shortlist";
 
 /** Loads the shortlisted projects (kept in this browser) and shows them as cards. */
@@ -47,9 +48,16 @@ export default function ShortlistView() {
           {projects.length} saved {projects.length === 1 ? "project" : "projects"}
           {projects.length < slugs.length ? ` (${slugs.length - projects.length} no longer listed)` : ""}
         </p>
-        <button type="button" className="btn btn--outline btn--sm" onClick={() => clearShortlist()}>
-          Clear shortlist
-        </button>
+        <div className="chip-row">
+          {projects.length > 1 ? (
+            <Link className="btn btn--gold btn--sm" href={comparePath(projects.slice(0, COMPARE_MAX).map((project) => project.slug))}>
+              Compare {projects.length > COMPARE_MAX ? `the first ${COMPARE_MAX}` : "these"}
+            </Link>
+          ) : null}
+          <button type="button" className="btn btn--outline btn--sm" onClick={() => clearShortlist()}>
+            Clear shortlist
+          </button>
+        </div>
       </div>
       <div className="project-grid">
         {projects.map((project) => (

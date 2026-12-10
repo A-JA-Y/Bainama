@@ -3,12 +3,15 @@
 import { useRef } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
+// Jump instead of gliding for people who have asked their device for less motion.
+const scrollStyle = () => (window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth");
+
 export default function Carousel({ label, children, className = "" }) {
   const track = useRef(null);
   const move = (direction) => {
     const element = track.current;
     if (!element) return;
-    element.scrollBy({ left: direction * element.clientWidth * 0.9, behavior: "smooth" });
+    element.scrollBy({ left: direction * element.clientWidth * 0.9, behavior: scrollStyle() });
   };
   return (
     <div className={`carousel ${className}`.trim()} role="region" aria-roledescription="carousel" aria-label={label}>

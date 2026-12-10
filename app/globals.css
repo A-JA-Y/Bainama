@@ -13,6 +13,7 @@
   --brand-200: #b9dcd2;
   --brand-100: #e2f0ec;
   --brand-50: #f1f7f5;
+  --gold-800: #7a5c2c;
   --gold-700: #8f6d36;
   --gold-600: #a8834a;
   --gold-500: #b8955a;
@@ -108,9 +109,11 @@ button {
   cursor: pointer;
 }
 
+/* Green ring with a white halo, so it shows on white and on the dark green sections. */
 :focus-visible {
-  outline: 3px solid var(--gold-400);
+  outline: 3px solid var(--brand-600);
   outline-offset: 2px;
+  box-shadow: 0 0 0 7px rgba(255, 255, 255, 0.92);
 }
 
 .visually-hidden {
@@ -198,13 +201,13 @@ button {
 }
 
 .accent {
-  color: var(--gold-500);
+  color: var(--gold-700);
 }
 
 .eyebrow {
   display: inline-block;
   margin-bottom: 10px;
-  color: var(--gold-600);
+  color: var(--gold-800);
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -253,13 +256,16 @@ button {
   cursor: not-allowed;
 }
 
+/* Dark text: white on this gold is only 2.8:1. */
 .btn--gold {
   background: var(--gold-500);
-  color: #fff;
+  color: var(--brand-950);
+  font-weight: 600;
 }
 
 .btn--gold:hover {
-  background: var(--gold-600);
+  background: var(--gold-400);
+  color: var(--brand-950);
 }
 
 .btn--outline {
@@ -334,7 +340,7 @@ button {
 }
 
 .text-link:hover {
-  color: var(--gold-600);
+  color: var(--gold-700);
 }
 
 /* ---------- Header ---------- */
@@ -359,6 +365,7 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  min-height: 44px;
   color: var(--brand-900);
   flex-shrink: 0;
 }
@@ -386,10 +393,10 @@ button {
 
 .logo__tag {
   margin-top: 4px;
-  color: var(--gold-600);
-  font-size: 0.58rem;
+  color: var(--gold-700);
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
@@ -544,9 +551,9 @@ button {
   height: 20px;
   padding: 0 5px;
   border-radius: 999px;
-  background: var(--gold-500);
+  background: var(--gold-700);
   color: #fff;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   line-height: 20px;
   text-align: center;
@@ -649,6 +656,31 @@ button {
   }
 }
 
+/* Small phones: tighten the header so the logo and three buttons fit without scrolling sideways. */
+@media (max-width: 400px) {
+  .site-header__inner {
+    gap: 10px;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .logo {
+    gap: 8px;
+  }
+
+  .logo__tag {
+    letter-spacing: 0.02em;
+  }
+}
+
+@media (max-width: 340px) {
+  .logo__tag {
+    display: none;
+  }
+}
+
 /* ---------- Breadcrumbs ---------- */
 
 .breadcrumbs {
@@ -705,6 +737,7 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  min-height: 44px;
   padding: 8px 18px;
   border: 1px solid var(--line-2);
   border-radius: 999px;
@@ -733,7 +766,7 @@ a.chip:hover,
   border-radius: 999px;
   background: var(--brand-100);
   color: var(--brand-800);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -741,7 +774,7 @@ a.chip:hover,
 
 .badge--gold {
   background: var(--gold-100);
-  color: var(--gold-700);
+  color: var(--gold-800);
 }
 
 .badge--dark {
@@ -1306,7 +1339,7 @@ a.chip:hover,
 }
 
 .heart-btn[aria-pressed="true"] {
-  background: var(--gold-500);
+  background: var(--gold-700);
   color: #fff;
 }
 
@@ -1552,7 +1585,7 @@ a.chip:hover,
 .answer-box strong {
   display: block;
   margin-bottom: 6px;
-  color: var(--gold-700);
+  color: var(--gold-800);
   font-size: 0.78rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1594,6 +1627,7 @@ a.chip:hover,
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  min-height: 44px;
   padding: 9px 12px;
   border-radius: 8px;
   background: var(--bg-soft);
@@ -1857,8 +1891,9 @@ a.chip:hover,
 .field select:focus,
 .field textarea:focus {
   border-color: var(--brand-600);
-  outline: 2px solid var(--brand-100);
+  outline: 3px solid var(--brand-200);
   outline-offset: 0;
+  box-shadow: none;
 }
 
 .field input[aria-invalid="true"],
@@ -1943,8 +1978,8 @@ a.chip:hover,
   padding: 2px 8px;
   border-radius: 6px;
   background: rgba(0, 0, 0, 0.45);
-  color: rgba(255, 255, 255, 0.9);
-  font-size: 0.66rem;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 0.75rem;
   line-height: 1.5;
   white-space: nowrap;
   overflow: hidden;
@@ -2401,7 +2436,7 @@ a.chip:hover,
 .faq__num {
   flex-shrink: 0;
   min-width: 34px;
-  color: var(--muted);
+  color: var(--ink-2);
   font-size: 1.25rem;
   font-weight: 400;
 }
@@ -3165,7 +3200,7 @@ a.chip:hover,
 
 .search-select select,
 .search-sort select {
-  min-height: 42px;
+  min-height: 44px;
   padding: 0 34px 0 16px;
   border: 1px solid var(--line-2);
   border-radius: 999px;
@@ -3188,7 +3223,7 @@ a.chip:hover,
 }
 
 .search-filters__reset {
-  min-height: 42px;
+  min-height: 44px;
   padding: 0 8px;
   border: 0;
   background: none;
@@ -3230,7 +3265,6 @@ a.chip:hover,
 }
 
 .search-sort select {
-  min-height: 40px;
   border-radius: 10px;
 }
 
@@ -3431,7 +3465,7 @@ a.chip:hover,
 }
 
 .map-box .leaflet-control-attribution {
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .map-box .leaflet-popup-content-wrapper {
@@ -3847,23 +3881,33 @@ a.chip:hover,
   text-decoration: underline;
 }
 
+/* A 44px tap target with a 30px disc drawn inside it. */
 .cmp-remove {
   position: absolute;
-  top: 8px;
-  right: 8px;
+  top: 1px;
+  right: 1px;
   display: grid;
   place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--ink);
+}
+
+.cmp-remove svg {
   width: 30px;
   height: 30px;
+  padding: 7px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.95);
-  color: var(--ink);
   box-shadow: var(--shadow-sm);
 }
 
 .cmp-remove:hover {
-  background: var(--ink);
   color: #fff;
+}
+
+.cmp-remove:hover svg {
+  background: var(--ink);
 }
 
 .cmp-price {
@@ -3947,7 +3991,7 @@ a.chip:hover,
   .cmp-table tbody th {
     width: 96px;
     padding: 12px 8px 12px 10px;
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     overflow-wrap: break-word;
   }
 
@@ -3958,5 +4002,123 @@ a.chip:hover,
 
   .cmp-head__name {
     font-size: 0.95rem;
+  }
+}
+
+/* ---------- Touch and motion ----------
+   Phones, and any screen used with a finger: every control is at least 44px
+   tall, and form fields use 16px text so iOS does not zoom in on focus. */
+
+@media (pointer: coarse), (max-width: 760px) {
+  .heart-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  .btn--sm,
+  .search-seg button,
+  .search-view button,
+  .ask__try a,
+  .ask__try button {
+    min-height: 44px;
+  }
+
+  .ask__try a {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .compare-bar__clear {
+    min-height: 44px;
+    padding: 6px 10px;
+  }
+
+  /* Small text links keep their look; the tap area grows around them. */
+  .text-link,
+  .breadcrumbs a,
+  .data-table a:not(.btn),
+  .cmp-head__name {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-block: -10px;
+  }
+
+  .breadcrumbs a,
+  .data-table a:not(.btn) {
+    min-width: 44px;
+    justify-content: center;
+  }
+
+  .data-table a:not(.btn) {
+    justify-content: flex-start;
+  }
+
+  /* A see-through border makes a linked badge 44px tall without changing its look. */
+  a.badge {
+    margin-block: -8px;
+    border-block: 8px solid transparent;
+    background-clip: padding-box;
+  }
+
+  .breadcrumbs li:first-child a {
+    justify-content: flex-start;
+  }
+
+  .map-list__city li {
+    gap: 0;
+  }
+
+  .map-list__city a {
+    display: flex;
+    align-items: flex-end;
+    min-height: 44px;
+    margin-top: -14px;
+    padding-bottom: 2px;
+  }
+
+  .map-list__city ul {
+    padding-top: 14px;
+  }
+
+  .understood__chip button {
+    width: 44px;
+    height: 44px;
+    margin: -6px -4px -6px -8px;
+  }
+
+  /* Pins keep their size; an invisible margin makes them easier to hit. */
+  .map-pin::after {
+    content: "";
+    position: absolute;
+    inset: -8px -4px;
+  }
+
+  .map-box .leaflet-touch .leaflet-bar a,
+  .map-box.leaflet-touch .leaflet-bar a,
+  .map-box .leaflet-bar a {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea,
+  .search-select select,
+  .search-sort select,
+  .cmp-add select {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

@@ -3,6 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
+// Jump instead of gliding for people who have asked their device for less motion.
+const scrollStyle = () => (window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth");
+
 /** Sticky in-page navigation; highlights the section in view. tabs: [{ id, label }] */
 export default function SectionTabs({ tabs }) {
   const [active, setActive] = useState(tabs[0]?.id);
@@ -28,11 +31,11 @@ export default function SectionTabs({ tabs }) {
     const linkBox = link.getBoundingClientRect();
     const trackBox = track.current.getBoundingClientRect();
     if (linkBox.left < trackBox.left || linkBox.right > trackBox.right) {
-      track.current.scrollBy({ left: linkBox.left - trackBox.left - 8, behavior: "smooth" });
+      track.current.scrollBy({ left: linkBox.left - trackBox.left - 8, behavior: scrollStyle() });
     }
   }, [active]);
 
-  const move = (direction) => track.current?.scrollBy({ left: direction * 240, behavior: "smooth" });
+  const move = (direction) => track.current?.scrollBy({ left: direction * 240, behavior: scrollStyle() });
 
   return (
     <nav className="p-tabs" aria-label="Sections on this page">

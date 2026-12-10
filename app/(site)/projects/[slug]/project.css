@@ -75,6 +75,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  min-height: 44px;
   padding: 8px 16px;
   border: 1px solid var(--line-2);
   border-radius: 999px;
@@ -216,7 +217,7 @@
     right: 6px;
     bottom: 6px;
     padding: 4px 8px;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
   }
 }
 
@@ -429,7 +430,11 @@
 .p-tab:hover,
 .p-tab.is-active {
   background: var(--gold-500);
-  color: #fff;
+  color: var(--brand-950);
+}
+
+.p-tab.is-active {
+  font-weight: 600;
 }
 
 .p-tabs__arrow {
@@ -607,6 +612,7 @@
 .plan-tab {
   flex-shrink: 0;
   max-width: 320px;
+  min-height: 44px;
   padding: 9px 16px;
   overflow: hidden;
   border: 1px solid var(--brand-700);
@@ -1003,6 +1009,7 @@
 }
 
 .emi__unit button {
+  min-height: 44px;
   padding: 8px;
   border: 0;
   border-radius: 8px;
@@ -1075,7 +1082,7 @@
 
 .emi__chart-small {
   fill: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .emi__legend {
@@ -1141,4 +1148,28 @@
   color: var(--muted);
   font-size: 0.8rem;
   line-height: 1.6;
+}
+
+/* ---------- Touch ---------- */
+
+@media (pointer: coarse), (max-width: 760px) {
+  .p-tabs__arrow {
+    width: 44px;
+    height: 44px;
+  }
+
+  .more > summary {
+    min-height: 44px;
+  }
+
+  .p-address a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-block: -10px;
+  }
+
+  .emi .field input[type="range"] {
+    min-height: 44px;
+  }
 }

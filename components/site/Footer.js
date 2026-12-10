@@ -18,11 +18,11 @@ export default function Footer({ settings }) {
             site-visit plan, from the first call to possession.
           </p>
           <div className="cta-band__actions">
+            <Link className="btn btn--gold btn--pill btn--lg" href="/contact">
+              Get in touch <ArrowRight size={18} aria-hidden="true" />
+            </Link>
             <Link className="btn btn--ghost-light btn--lg" href="/projects">
               View projects
-            </Link>
-            <Link className="btn btn--ghost-light btn--lg" href="/contact">
-              Get in touch <ArrowRight size={18} aria-hidden="true" />
             </Link>
           </div>
         </section>

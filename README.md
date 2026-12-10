@@ -68,6 +68,7 @@ Admin sessions last 8 hours. Five failed sign-ins from one address pause sign-in
 - **Maps** use Leaflet with Esri's grey base map and need no key. They appear on `/search`, `/projects`, area pages and listing pages, and `/map` ("Map view" in the menu) shows every property on one large map with the same properties listed by city underneath. Project pages keep their Google Maps embed. Pins that would overlap are shown as one pin with a count; selecting it zooms in.
 - **Pins.** A project's pin comes from **Map pin latitude / longitude** in Admin → Projects → Location; leave both empty to keep it off the map. A commercial listing is drawn at the centre of its area (`lat`/`lng` in `data/content/areas.js`), never at the exact plot.
 - The `/search` page is `noindex` and blocked in `robots.txt`.
+- **Compare.** The scales button on a project card or project page adds it to a comparison (up to 3, kept in the visitor's browser, no account). A bar then follows the visitor to `/compare?p=slug-a,slug-b`, which shows the projects side by side and can be shared as a link. Rows that no chosen project has data for are left out. The page is `noindex`.
 
 ## Where data lives
 

@@ -144,7 +144,7 @@ export default async function ComparePage({ searchParams }) {
                     {projects.map((project) => (
                       <th key={project.slug} scope="col">
                         <div className="cmp-head">
-                          <div className="cmp-head__media">{project.images?.hero ? <Img src={project.images.hero} alt="" fill sizes="(max-width: 640px) 60vw, 340px" quality={60} /> : null}</div>
+                          <div className="cmp-head__media">{project.images?.hero ? <Img src={project.images.hero} alt="" fill sizes="(max-width: 640px) 60vw, 340px" quality={60} loading="eager" /> : null}</div>
                           <RemoveFromCompare slug={project.slug} name={project.name} slugs={slugs} />
                           <Link className="cmp-head__name" href={projectPath(project)}>
                             {project.name}

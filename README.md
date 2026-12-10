@@ -2,7 +2,8 @@
 
 A Next.js marketplace for new residential projects and commercial property in Noida, Greater Noida and along the Yamuna Expressway, with an admin area to add, edit and delete projects and listings.
 
-- **Home page**: project search, featured projects, commercial property types, live listings (once there are some), upcoming launches, developers and guides.
+- **Search** (`/search`): ask for what you need in English, Hindi or Hinglish, typed or spoken ("Noida mein 3 BHK, 3 crore tak"). AI reads the question, the results are ranked and shown on a map.
+- **Home page**: the search box, featured projects, commercial property types, live listings (once there are some), upcoming launches, developers and guides.
 - **Project pages** (`/projects/<slug>`): gallery, overview, price list, floor plans, amenities, location, RERA, developer, FAQs, EMI calculator and an enquiry form.
 - **Commercial hubs** (`/commercial-property`, `/factories`, `/warehouses`, `/plots`, `/homes`) and their spoke pages, **area pages** (`/areas/<area>`), **guides** (`/guides/<topic>`), **developers**, **upcoming projects**, single **listings** (`/listing/<id>-<type>-<area>`) and the trust pages (about, how we verify, contact, list your property, privacy).
 - **Admin** (`/admin`): projects, commercial listings, image and brochure uploads, enquiries (with CSV export), site settings and the site plan.
@@ -53,9 +54,20 @@ npm run build
 | `BAINAMA_ADMIN_PASSWORD` | No | Plain-text password, accepted instead of the hash for local development only. Do not use it on a server. |
 | `BAINAMA_DATA_DIR` | Recommended | Folder for saved data and uploads. Defaults to `./storage`. Point it at a persistent disk in production. |
 | `NEXT_PUBLIC_SITE_URL` | Yes (production) | Public address, e.g. `https://bainama.in`. Used for canonical links, the sitemap and social previews. |
+| `GROQ_API_KEY` | No | Turns on AI search. Create a free key at https://console.groq.com/keys. Without it the search box uses the built-in reader, which understands the common phrasings but not free-form questions. |
+| `GROQ_MODEL` | No | The Groq model that reads search questions. Defaults to `openai/gpt-oss-20b`. |
 | `BAINAMA_STAGING_PASSWORD` | No | When set, the whole site asks for this password (HTTP Basic auth, any username) and tells search engines not to index it. Use it on a staging copy. |
 
 Admin sessions last 8 hours. Five failed sign-ins from one address pause sign-in from that address for 15 minutes, and 50 failed sign-ins from anywhere pause it for everyone for 15 minutes (people already signed in stay signed in).
+
+## Search and maps
+
+- **How search works.** The question goes to Groq (`lib/ai-search.js`), which returns filters only: type, buy or rent, city, locality, bedrooms, budget, size, status, developer and a few keywords. The site checks each value against the live catalogue and ranks the results itself (`lib/search.js`), so the AI cannot invent a property or a price. If nothing matches everything, the closest few are shown and labelled as such.
+- **When AI is unavailable** (no key, Groq slow or over its limit) the built-in reader answers instead, so search never fails. Answers are cached for 12 hours, one address can ask 12 AI questions a minute and the whole site 120, to protect the Groq quota. These limits are kept in memory, per server process. A question costs about 600 Groq tokens, so Groq's free plan (8,000 tokens a minute) covers roughly 13 new questions a minute across all visitors; beyond that the built-in reader takes over until the allowance refills. A paid Groq plan lifts this.
+- **What is sent to Groq**: the question text only. This is stated on `/privacy`.
+- **Maps** use Leaflet with Esri's grey base map and need no key. They appear on `/search`, `/projects`, area pages and listing pages. Project pages keep their Google Maps embed. Pins that would overlap are shown as one pin with a count; selecting it zooms in.
+- **Pins.** A project's pin comes from **Map pin latitude / longitude** in Admin → Projects → Location; leave both empty to keep it off the map. A commercial listing is drawn at the centre of its area (`lat`/`lng` in `data/content/areas.js`), never at the exact plot.
+- The `/search` page is `noindex` and blocked in `robots.txt`.
 
 ## Where data lives
 
@@ -102,3 +114,7 @@ Some project websites published little or inconsistent information. These need a
 - **The Ridge, Mashobra (HoABL)** (registered as Bohemian Chateaus) and **Century Blue Moon** (registered as Century Astoria): the RERA registration name differs from the marketing name.
 
 Images marked "Representative image" on the site are not of the project itself.
+
+### Map pins to check
+
+The starting map pins are at locality level. Most come from OpenStreetMap; these were placed by hand because the locality was not found there, so check them in Admin → Projects before launch: **Embassy Riverine Villas** (Tharahunise), **Godrej DMIC** (Ghodi Bachheda), **Konnark Estates** and **Konnark High Castle** (shown at Panvel town, not Giravale), **MyBestHome Dehradun villa** (Bhagwantpur), **NorthWind Sector 22D**, **Purva Orient Grand** (Sudhama Nagar) and **Vinayak 21 Acres** (New Town Action Area III). The five Jaypee Greens projects share one pin at the township.

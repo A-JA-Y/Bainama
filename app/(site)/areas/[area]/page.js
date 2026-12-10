@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, Landmark, MapPin, TrainFront } from "lucide-react";
+import MiniMap from "@/components/map/MiniMap";
 import FaqList from "@/components/site/FaqList";
 import LeadForm from "@/components/site/LeadForm";
 import ListingCard from "@/components/site/ListingCard";
@@ -9,6 +10,7 @@ import ProjectCard from "@/components/site/ProjectCard";
 import { AREAS, getArea } from "@/data/content/areas";
 import { placePhoto } from "@/data/content/photos";
 import { formatInr } from "@/lib/format";
+import { areaCoords } from "@/lib/geo";
 import { listingRatesByArea } from "@/lib/hub-data";
 import { AUTHORITIES } from "@/lib/listing-schema";
 import { getLiveListings } from "@/lib/listings";
@@ -54,6 +56,7 @@ export default async function AreaPage({ params }) {
   const rates = listingRatesByArea(items.listings)[0];
   const nearby = area.nearby.map(getArea).filter(Boolean);
   const total = items.listings.length + items.projects.length;
+  const centre = areaCoords(area.slug);
 
   return (
     <>
@@ -87,6 +90,7 @@ export default async function AreaPage({ params }) {
                   </li>
                 ))}
               </ul>
+              {centre ? <MiniMap lat={centre.lat} lng={centre.lng} zoom={13} radius={900} label={`Map of ${area.name}, ${area.city}`} /> : null}
               <h2>Known for</h2>
             </div>
             <div className="chip-row" style={{ marginTop: 12 }}>

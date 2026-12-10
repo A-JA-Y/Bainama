@@ -274,6 +274,10 @@
    }
   ],
   "mapQuery": "Neopolis Phase 3, Kokapet, Hyderabad, Telangana 500075",
+  "geo": {
+   "lat": 17.392,
+   "lng": 78.334
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -629,6 +633,10 @@
    }
   ],
   "mapQuery": "Century Immencity, International Airport Road, Jakkur, Bengaluru, Karnataka 560064",
+  "geo": {
+   "lat": 13.0785,
+   "lng": 77.6069
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -963,6 +971,10 @@
    }
   ],
   "mapQuery": "C1, Jaypee Greens, Greater Noida, Uttar Pradesh 201310",
+  "geo": {
+   "lat": 28.4596,
+   "lng": 77.5216
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -1253,6 +1265,10 @@
    }
   ],
   "mapQuery": "DLF The Westpark, Oshiwara, Andheri West, Mumbai, Maharashtra 400053",
+  "geo": {
+   "lat": 19.1485,
+   "lng": 72.8317
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -1566,6 +1582,10 @@
    }
   ],
   "mapQuery": "Rajarhat Main Road, Rajarhat, Kolkata 700135, West Bengal",
+  "geo": {
+   "lat": 22.6329,
+   "lng": 88.4727
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -1897,6 +1917,10 @@
    }
   ],
   "mapQuery": "Embassy Origins, Chapparkallu Road, Tharahunise, Bengaluru, Karnataka 562157",
+  "geo": {
+   "lat": 13.166,
+   "lng": 77.633
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -2216,6 +2240,10 @@
    }
   ],
   "mapQuery": "Godrej Blue, BL Saha Road, New Alipore, Kolkata 700053",
+  "geo": {
+   "lat": 22.5112,
+   "lng": 88.3281
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -2588,6 +2616,10 @@
    }
   ],
   "mapQuery": "DMIC Integrated Industrial Township, Ghodi Bachheda, Greater Noida, Uttar Pradesh",
+  "geo": {
+   "lat": 28.527,
+   "lng": 77.56
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -2880,6 +2912,10 @@
    }
   ],
   "mapQuery": "Soukya Road, Whitefield, Bengaluru, Karnataka",
+  "geo": {
+   "lat": 12.9943,
+   "lng": 77.7963
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -3157,6 +3193,10 @@
    }
   ],
   "mapQuery": "Godrej Reserve, Akurli Road, Kandivali East, Mumbai, Maharashtra 400101",
+  "geo": {
+   "lat": 19.2052,
+   "lng": 72.8626
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -3456,6 +3496,10 @@
    }
   ],
   "mapQuery": "Mashobra, Shimla, Himachal Pradesh",
+  "geo": {
+   "lat": 31.1308,
+   "lng": 77.2272
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -3643,6 +3687,10 @@
    }
   ],
   "mapQuery": "Jaypee Greens, Greater Noida, Uttar Pradesh",
+  "geo": {
+   "lat": 28.4596,
+   "lng": 77.5216
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -3885,6 +3933,10 @@
    }
   ],
   "mapQuery": "Nanded Fata, Sinhgad Road, Pune, Maharashtra",
+  "geo": {
+   "lat": 18.458,
+   "lng": 73.795
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -4107,6 +4159,10 @@
    }
   ],
   "mapQuery": "Giravale, Panvel, Navi Mumbai, Maharashtra",
+  "geo": {
+   "lat": 18.9895,
+   "lng": 73.1222
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -4406,6 +4462,10 @@
    }
   ],
   "mapQuery": "Konnark High Castle, Giravale, Panvel, Maharashtra",
+  "geo": {
+   "lat": 18.9895,
+   "lng": 73.1222
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -4716,6 +4776,10 @@
    }
   ],
   "mapQuery": "Jaypee Greens, Pari Chowk, Greater Noida, Uttar Pradesh",
+  "geo": {
+   "lat": 28.4596,
+   "lng": 77.5216
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -5028,6 +5092,10 @@
    }
   ],
   "mapQuery": "Lodha Avalon, Juhu Tara Road, Juhu, Mumbai, Maharashtra 400049",
+  "geo": {
+   "lat": 19.107,
+   "lng": 72.8275
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -5220,6 +5288,10 @@
    }
   ],
   "mapQuery": "Jamoliwala, Bhagwant Pur, Dehradun 248003",
+  "geo": {
+   "lat": 30.393,
+   "lng": 78.078
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -5591,6 +5663,10 @@
    }
   ],
   "mapQuery": "Bellahalli, Thanisandra Main Road, Bengaluru, Karnataka 560064",
+  "geo": {
+   "lat": 13.1011,
+   "lng": 77.6349
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -5948,6 +6024,10 @@
    }
   ],
   "mapQuery": "Sector Pi-1, Greater Noida, Uttar Pradesh 201306",
+  "geo": {
+   "lat": 28.4708,
+   "lng": 77.5391
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -6287,6 +6367,10 @@
    }
   ],
   "mapQuery": "Sector 22D, Yamuna Expressway, Greater Noida, Uttar Pradesh",
+  "geo": {
+   "lat": 28.334,
+   "lng": 77.559
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -6587,6 +6671,10 @@
    }
   ],
   "mapQuery": "Nimbekaipura, Budigere Cross, Bengaluru, Karnataka 560049",
+  "geo": {
+   "lat": 13.0462,
+   "lng": 77.7504
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -6927,6 +7015,10 @@
    }
   ],
   "mapQuery": "Piramal Aranya, 593 E.S. Patanwala Marg, Byculla East, Mumbai, Maharashtra 400010",
+  "geo": {
+   "lat": 18.9737,
+   "lng": 72.8368
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -7263,6 +7355,10 @@
    }
   ],
   "mapQuery": "Sector 150, Noida, Uttar Pradesh 201310",
+  "geo": {
+   "lat": 28.437,
+   "lng": 77.481
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -7598,6 +7694,10 @@
    }
   ],
   "mapQuery": "Lal Bagh Main Road, Sudhama Nagar, Bengaluru, Karnataka 560027",
+  "geo": {
+   "lat": 12.9555,
+   "lng": 77.588
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -7973,6 +8073,10 @@
    }
   ],
   "mapQuery": "Hagadur, Immadihalli Main Road, Whitefield, Bengaluru, Karnataka 560066",
+  "geo": {
+   "lat": 12.9614,
+   "lng": 77.7477
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -8295,6 +8399,10 @@
    }
   ],
   "mapQuery": "Jaypee Greens, Pari Chowk, Greater Noida, Uttar Pradesh",
+  "geo": {
+   "lat": 28.4596,
+   "lng": 77.5216
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -8619,6 +8727,10 @@
    }
   ],
   "mapQuery": "Jaypee Greens, Pari Chowk, Greater Noida, Uttar Pradesh",
+  "geo": {
+   "lat": 28.4596,
+   "lng": 77.5216
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {
@@ -8969,6 +9081,10 @@
    }
   ],
   "mapQuery": "Hatishala, New Town Action Area III, Bhojerhat Road, Kolkata 700135",
+  "geo": {
+   "lat": 22.557,
+   "lng": 88.4992
+  },
   "brochureUrl": "",
   "visitedOn": "",
   "images": {

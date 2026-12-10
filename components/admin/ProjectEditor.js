@@ -42,6 +42,7 @@ const BLANK = {
   nearby: [],
   faqs: [],
   mapQuery: "",
+  geo: null,
   brochureUrl: "",
   visitedOn: "",
   images: { hero: "", heroCaption: "", gallery: [], floorPlans: [], masterPlan: "", locationMap: "" },
@@ -58,11 +59,13 @@ function toForm(project) {
     descriptionText: merged.description.join("\n\n"),
     priceFrom: merged.price.from ?? "",
     priceTo: merged.price.to ?? "",
+    geoLat: merged.geo?.lat ?? "",
+    geoLng: merged.geo?.lng ?? "",
   };
 }
 
 function fromForm(form) {
-  const { websitesText, typologyText, amenitiesText, descriptionText, priceFrom, priceTo, ...rest } = form;
+  const { websitesText, typologyText, amenitiesText, descriptionText, priceFrom, priceTo, geoLat, geoLng, ...rest } = form;
   return {
     ...rest,
     websites: lines(websitesText),
@@ -70,6 +73,7 @@ function fromForm(form) {
     amenities: lines(amenitiesText),
     description: descriptionText.split(/\n\s*\n/).map((item) => item.trim()).filter(Boolean),
     price: { ...rest.price, from: priceFrom === "" ? null : priceFrom, to: priceTo === "" ? null : priceTo },
+    geo: String(geoLat).trim() === "" || String(geoLng).trim() === "" ? null : { lat: geoLat, lng: geoLng },
   };
 }
 
@@ -181,6 +185,8 @@ export default function ProjectEditor({ project, areas }) {
         <Text label="State" {...bind("state")} />
         <Choice label="Area page" hint="Lists the project on this area page." options={areaOptions} {...bind("area")} />
         <Text label="Google Maps search" hint="What to search on the map, e.g. Sector 150, Noida" wide {...bind("mapQuery")} />
+        <Text label="Map pin latitude" hint="Places the project on the search map, e.g. 28.4370. In Google Maps, right-click the spot and copy the two numbers." inputMode="decimal" placeholder="28.4370" {...bind("geoLat")} />
+        <Text label="Map pin longitude" hint="e.g. 77.4810. Leave both empty to keep the project off the map." inputMode="decimal" placeholder="77.4810" {...bind("geoLng")} />
         <Repeater label="Location advantages" fields={[{ key: "place", label: "Place" }, { key: "distance", label: "Distance or time" }]} addLabel="Add place" {...bindList("nearby")} />
       </Section>
 

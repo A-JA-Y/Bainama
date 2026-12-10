@@ -1,11 +1,13 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Building, CalendarCheck, MapPin } from "lucide-react";
+import MiniMap from "@/components/map/MiniMap";
 import ProjectGallery from "@/components/project/ProjectGallery";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import LeadForm from "@/components/site/LeadForm";
 import { getArea } from "@/data/content/areas";
 import { formatDate, formatInr, formatNumber } from "@/lib/format";
+import { listingCoords } from "@/lib/geo";
 import {
   AUTHORITIES,
   CLOSED_LISTING_GRACE_DAYS,
@@ -74,6 +76,7 @@ export default async function ListingPage({ params }) {
   const authority = AUTHORITIES.find((item) => item.value === listing.authority)?.label;
   const rate = listingRatePerSqm(listing);
   const closed = listing.status !== "live";
+  const centre = listingCoords(listing);
   const graceEnds = closed && listing.statusChangedAt ? new Date(new Date(listing.statusChangedAt).getTime() + CLOSED_LISTING_GRACE_DAYS * 86400000) : null;
   const images = (listing.photos || []).map((photo, index) => ({ src: photo.src, alt: photo.alt || `${title}, photo ${index + 1}` }));
   const yesNo = { yes: "Yes", no: "No", unknown: "Not confirmed" };
@@ -181,6 +184,18 @@ export default async function ListingPage({ params }) {
                   {listing.description.split(/\n{2,}/).map((paragraph) => (
                     <p key={paragraph.slice(0, 40)}>{paragraph}</p>
                   ))}
+                </div>
+              </section>
+            ) : null}
+
+            {centre ? (
+              <section className="p-section" aria-labelledby="location-title">
+                <h2 id="location-title" className="p-section__head">
+                  Location
+                </h2>
+                <div className="p-section__body">
+                  <p className="muted">{location}. The circle shows the neighbourhood; we share the exact address before the site visit.</p>
+                  <MiniMap lat={centre.lat} lng={centre.lng} zoom={area ? 14 : 12} radius={area ? 700 : 2500} label={`Approximate location in ${area?.name || listing.city}`} />
                 </div>
               </section>
             ) : null}

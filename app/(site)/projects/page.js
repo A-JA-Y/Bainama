@@ -1,11 +1,13 @@
 import Link from "next/link";
-import { ArrowRight, X } from "lucide-react";
+import { ArrowRight, Sparkles, X } from "lucide-react";
+import PropertyMap from "@/components/map/PropertyMap";
 import FaqList from "@/components/site/FaqList";
 import PageHero from "@/components/site/PageHero";
 import ProjectCard from "@/components/site/ProjectCard";
 import { CITIES, PROJECT_STATUSES, bhkOptions, citySlug, developersFrom, filterProjects } from "@/lib/catalog";
 import { formatInr, plural, slugify } from "@/lib/format";
 import { getProjects } from "@/lib/projects";
+import { mapPins } from "@/lib/search-index";
 import { pageMetadata } from "@/lib/seo";
 
 const TITLE = "New projects in Noida, Greater Noida and other cities";
@@ -54,6 +56,7 @@ export default async function ProjectsPage({ searchParams }) {
   const statuses = PROJECT_STATUSES.filter((status) => projects.some((project) => project.status === status));
   const bhks = bhkOptions(projects);
   const active = FILTER_KEYS.filter((key) => filters[key]);
+  const pins = mapPins({ projects: results });
   const labelFor = {
     q: (value) => `“${value}”`,
     city: (value) => cities.find((city) => city.slug === value)?.name || value,
@@ -173,9 +176,14 @@ export default async function ProjectsPage({ searchParams }) {
                 </Link>
               </div>
             ) : (
-              <Link className="text-link" href="/projects/upcoming">
-                Upcoming projects tracker <ArrowRight size={16} aria-hidden="true" />
-              </Link>
+              <div className="chip-row">
+                <Link className="text-link" href="/search">
+                  <Sparkles size={16} aria-hidden="true" /> Or just ask: search by question
+                </Link>
+                <Link className="text-link" href="/projects/upcoming">
+                  Upcoming projects tracker <ArrowRight size={16} aria-hidden="true" />
+                </Link>
+              </div>
             )}
           </div>
 
@@ -199,6 +207,14 @@ export default async function ProjectsPage({ searchParams }) {
               </div>
             </div>
           )}
+
+          {pins.length ? (
+            <div className="hub-block" id="map">
+              <h2>{active.length ? "These projects on the map" : "Projects on the map"}</h2>
+              <PropertyMap pins={pins} className="map-box--wide" label="Map of these projects" />
+              <p className="map-note">Pins show the locality, not the exact plot. Select a pin to open the project.</p>
+            </div>
+          ) : null}
         </div>
       </section>
 

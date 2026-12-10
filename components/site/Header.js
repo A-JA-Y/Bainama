@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ChevronDown, Phone } from "lucide-react";
+import { ChevronDown, Phone, Search } from "lucide-react";
 import Logo from "@/components/site/Logo";
 import MobileNav from "@/components/site/MobileNav";
 import ShortlistLink from "@/components/site/ShortlistLink";
@@ -39,6 +39,9 @@ export default function Header({ settings, projects }) {
           </ul>
         </nav>
         <div className="header-actions">
+          <Link href="/search" className="icon-btn" aria-label="Search property" title="Search property">
+            <Search size={20} aria-hidden="true" />
+          </Link>
           <ShortlistLink />
           {settings.phone ? (
             <a className="btn btn--phone" href={`tel:${settings.phone}`}>

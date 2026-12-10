@@ -53,8 +53,12 @@ export default async function PrivacyPage() {
 
             <h2>Other services on our pages</h2>
             <p>
-              Some pages show a Google Maps map; Google receives your IP address when the map loads and its own privacy policy applies. Links to
-              WhatsApp open WhatsApp, which is governed by its own terms.
+              Some pages show a Google Maps map; Google receives your IP address when the map loads and its own privacy policy applies. Other
+              maps load their map images from Esri, which receives your IP address in the same way. When you use the search box, the words you
+              type or speak are sent to Groq, an AI service, so that it can work out what you are looking for; we send only the question, not
+              your name, IP address or contact details, so please do not put personal details in a search. Speaking a search uses your
+              browser&apos;s own speech recognition, which may send the audio to your browser&apos;s maker. Links to WhatsApp open WhatsApp, which
+              is governed by its own terms.
             </p>
 
             <h2>How long we keep it</h2>

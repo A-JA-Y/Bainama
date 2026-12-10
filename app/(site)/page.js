@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, CalendarCheck, Handshake, MapPin, Search, ShieldCheck } from "lucide-react";
+import { ArrowRight, BadgeCheck, CalendarCheck, Handshake, MapPin, ShieldCheck } from "lucide-react";
+import AskBar from "@/components/search/AskBar";
 import Carousel from "@/components/site/Carousel";
 import Img from "@/components/site/Img";
 import ListingCard from "@/components/site/ListingCard";
@@ -8,16 +9,16 @@ import ProjectCard from "@/components/site/ProjectCard";
 import { AREAS } from "@/data/content/areas";
 import { GUIDES } from "@/data/content/guides";
 import { placePhoto } from "@/data/content/photos";
-import { CITIES, UPCOMING_STATUSES, developersFrom } from "@/lib/catalog";
+import { UPCOMING_STATUSES, developersFrom } from "@/lib/catalog";
 import { plural } from "@/lib/format";
 import { getPublicListings } from "@/lib/listings";
 import { cityLinks } from "@/lib/nav";
 import { getProjects } from "@/lib/projects";
 import { DEFAULT_DESCRIPTION, SITE_NAME } from "@/lib/seo";
 import { areaItems } from "@/lib/site-plan";
-import { slugify } from "@/lib/format";
 
 const TITLE = "Property in Noida & Greater Noida: new projects, verified";
+const ASK_EXAMPLES = ["Noida mein 3 BHK, 3 crore tak", "Villa in Bengaluru", "Ready to move flats in Mumbai"];
 
 export const metadata = {
   title: { absolute: `${TITLE} | ${SITE_NAME}` },
@@ -33,7 +34,6 @@ export default async function HomePage() {
   const upcoming = projects.filter((project) => UPCOMING_STATUSES.includes(project.status) && !project.featured);
   const developers = developersFrom(projects);
   const cities = cityLinks(projects);
-  const types = [...new Set(projects.map((project) => project.propertyType))].filter(Boolean);
   const liveListings = listings.filter((listing) => listing.status === "live").slice(0, 4);
   const homesImage = (projects.find((project) => project.slug === "prestige-sector-150-noida") || featured[0] || projects[0])?.images.hero;
   const expertise = [
@@ -61,39 +61,9 @@ export default async function HomePage() {
             <h1 id="home-title">Property in Noida &amp; Greater Noida, verified on the ground</h1>
             <p className="hero-card__lede">
               {plural(projects.length, "project")} from {plural(developers.length, "developer")}, each with its RERA status and the date its
-              price was checked, plus an advisor to arrange the site visit.
+              price was checked, plus an advisor to arrange the site visit. Ask for what you need in English, Hindi or Hinglish.
             </p>
-            <form className="hero-search" action="/projects" method="get" role="search">
-              <div className="hero-search__query">
-                <label htmlFor="hero-q">Search</label>
-                <input id="hero-q" name="q" type="search" placeholder="Project, developer or locality" />
-              </div>
-              <div>
-                <label htmlFor="hero-city">City</label>
-                <select id="hero-city" name="city" defaultValue="">
-                  <option value="">All cities</option>
-                  {CITIES.filter((city) => cities.some((link) => link.label === city.name)).map((city) => (
-                    <option key={city.slug} value={city.slug}>
-                      {city.name}
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <div>
-                <label htmlFor="hero-type">Property type</label>
-                <select id="hero-type" name="type" defaultValue="">
-                  <option value="">Any type</option>
-                  {types.map((type) => (
-                    <option key={type} value={slugify(type)}>
-                      {type}
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <button type="submit" className="btn btn--gold btn--lg">
-                <Search size={18} aria-hidden="true" /> Search
-              </button>
-            </form>
+            <AskBar id="hero-q" tone="dark" examples={ASK_EXAMPLES} />
             <p className="hero-card__subhead">Explore by location</p>
             <div className="location-grid">
               {cities.slice(0, 8).map((city) => (

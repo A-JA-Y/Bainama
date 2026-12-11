@@ -1859,6 +1859,8 @@ a.chip:hover,
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
   color: var(--ink);
   isolation: isolate;
+  /* Lets the badges below ask how wide the card is, not how wide the screen is. */
+  container-type: inline-size;
   transition: box-shadow 0.2s ease;
 }
 
@@ -1892,6 +1894,25 @@ a.chip:hover,
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
+}
+
+/* A card narrower than 260px (a row of cards on a small phone) has no room beside the buttons
+   for a status as long as "Under construction", so the badges move down below the buttons. */
+@container (max-width: 260px) {
+  .project-card__badges {
+    top: 60px;
+    right: 12px;
+  }
+}
+
+/* At 192px (the narrowest related-projects card) the full-size status is wider than the card's
+   free width and would wrap to two lines, so the badges get a little smaller. */
+@container (max-width: 220px) {
+  .project-card__badges .badge {
+    padding: 3px 8px;
+    font-size: 0.68rem;
+    letter-spacing: 0.02em;
+  }
 }
 
 .project-card__body {

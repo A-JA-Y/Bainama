@@ -22,7 +22,7 @@ export default function MiniMap({ lat, lng, zoom = 14, radius = 700, label, clas
         map = L.map(element, { scrollWheelZoom: false, dragging: !window.matchMedia("(pointer: coarse)").matches });
         addTiles(L, map);
         map.setView([lat, lng], zoom);
-        L.circle([lat, lng], { radius, color: "#12594c", weight: 2, fillColor: "#12594c", fillOpacity: 0.12 }).addTo(map);
+        L.circle([lat, lng], { radius, color: "#f36f21", weight: 2, fillColor: "#f36f21", fillOpacity: 0.12 }).addTo(map);
       });
     });
     return () => {

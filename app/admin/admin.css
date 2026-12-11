@@ -90,7 +90,7 @@
 }
 
 .a-nav__link.is-active {
-  background: rgba(205, 176, 122, 0.18);
+  background: rgba(255, 166, 102, 0.18);
   color: #fff;
   box-shadow: inset 3px 0 0 var(--gold-400);
 }
@@ -453,7 +453,7 @@
 }
 
 .a-repeater__fields--2:has(textarea) {
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 /* Save bar */
@@ -839,7 +839,7 @@
 
 @media (max-width: 900px) {
   .a-shell {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .a-side {
@@ -883,7 +883,7 @@
   .a-columns,
   .a-repeater__fields--2,
   .a-repeater__fields--3 {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .a-stats {

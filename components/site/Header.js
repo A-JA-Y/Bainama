@@ -1,66 +1,42 @@
 import Link from "next/link";
-import { ChevronDown, Phone, Search } from "lucide-react";
+import { Headset, Phone, Search } from "lucide-react";
 import Logo from "@/components/site/Logo";
-import MobileNav from "@/components/site/MobileNav";
+import NavDrawer from "@/components/site/NavDrawer";
 import ShortlistLink from "@/components/site/ShortlistLink";
 import { buildNav } from "@/lib/nav";
 
+/**
+ * The navy bar. It is the same at every width: menu button and logo on the left,
+ * search, shortlist and an advisor on the right. Wide screens add two worded links.
+ */
 export default function Header({ settings, projects }) {
   const nav = buildNav(projects);
   return (
     <header className="site-header">
       <div className="container site-header__inner">
-        <Logo />
-        <nav className="main-nav" aria-label="Main">
-          <ul className="main-nav__list">
-            {nav.map((item) =>
-              item.href ? (
-                <li key={item.label} className="main-nav__item">
-                  <Link href={item.href} className="main-nav__link">
-                    {item.label}
-                  </Link>
-                </li>
-              ) : (
-                <li key={item.label} className="main-nav__item">
-                  <Link href={item.groups[0].links[0]?.href || "/"} className="main-nav__link">
-                    {item.label}
-                    <ChevronDown className="main-nav__caret" aria-hidden="true" />
-                  </Link>
-                  <div
-                    className={`main-nav__panel${item.wide ? " main-nav__panel--wide" : ""}${item.alignRight ? " main-nav__panel--right" : ""}`}
-                  >
-                    {item.groups.map((group) => (
-                      <div key={group.title || item.label} className="main-nav__group">
-                        {group.title ? <p className="main-nav__group-title">{group.title}</p> : null}
-                        {group.links.map((link) => (
-                          <Link key={link.href} href={link.href}>
-                            {link.label}
-                            {link.note ? <small>{link.note}</small> : null}
-                          </Link>
-                        ))}
-                      </div>
-                    ))}
-                  </div>
-                </li>
-              ),
-            )}
-          </ul>
-        </nav>
-        <div className="header-actions">
-          <Link href="/search" className="icon-btn" aria-label="Search property" title="Search property">
-            <Search size={20} aria-hidden="true" />
+        <div className="header-group header-group--left">
+          <NavDrawer nav={nav} phone={settings.phone} />
+          <Logo light />
+        </div>
+        <div className="header-group header-group--right">
+          <Link className="header-cta" href="/list-your-property">
+            List your property
           </Link>
-          <ShortlistLink />
           {settings.phone ? (
-            <a className="btn btn--phone" href={`tel:${settings.phone}`}>
-              <Phone size={17} aria-hidden="true" />
-              <span>{settings.phone}</span>
+            <a className="header-phone" href={`tel:${settings.phone}`}>
+              <Phone size={18} strokeWidth={1.75} aria-hidden="true" />
+              {settings.phone}
             </a>
           ) : null}
-          <Link className="btn btn--gold btn--cta-wide" href="/contact">
-            Talk to an advisor
+          <Link href="/search" className="icon-btn" aria-label="Search property" title="Search property">
+            <Search size={22} strokeWidth={1.75} aria-hidden="true" />
           </Link>
-          <MobileNav nav={nav} phone={settings.phone} />
+          <ShortlistLink />
+          <Link href="/contact" className="header-profile" aria-label="Talk to an advisor" title="Talk to an advisor">
+            <span>
+              <Headset size={18} strokeWidth={1.75} aria-hidden="true" />
+            </span>
+          </Link>
         </div>
       </div>
     </header>

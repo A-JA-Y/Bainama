@@ -2,7 +2,7 @@
 
 .project-page {
   padding: 22px 0 28px;
-  background: #eef1f0;
+  background: #eef0f4;
 }
 
 /* ---------- Heading block ---------- */
@@ -13,10 +13,18 @@
 
 .p-head__row {
   display: flex;
+  /* When the title and the developer badge cannot share a line (a narrow phone),
+     the badge drops below the title instead of running off the screen. */
+  flex-wrap: wrap;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 24px;
+  gap: 14px clamp(12px, 3vw, 24px);
   margin-top: 14px;
+}
+
+/* No min-width: 0 here. The title keeps room for its longest word, so the badge is what wraps. */
+.p-head__row > :first-child {
+  flex: 1 1 170px;
 }
 
 .p-title {
@@ -24,6 +32,7 @@
   font-size: clamp(1.8rem, 3.4vw, 2.75rem);
   font-weight: 600;
   letter-spacing: -0.02em;
+  overflow-wrap: break-word;
 }
 
 .p-address {
@@ -49,7 +58,8 @@
 .p-dev-badge {
   display: grid;
   place-items: center;
-  min-width: 140px;
+  min-width: min(140px, 100%);
+  max-width: 100%;
   min-height: 64px;
   padding: 8px 14px;
   border-radius: 12px;
@@ -232,10 +242,10 @@
 }
 
 .p-card {
-  border: 1px solid #e3e9e7;
+  border: 1px solid #e2e8f0;
   border-radius: 16px;
   background: #fff;
-  box-shadow: 0 6px 20px rgba(11, 59, 51, 0.06);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
 }
 
 .p-price__top {
@@ -345,6 +355,7 @@
   font-size: 0.93rem;
   font-weight: 600;
   line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 
 .p-asof {
@@ -386,13 +397,13 @@
 
 @media (max-width: 1100px) {
   .p-overview {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media (max-width: 600px) {
   .p-price__top {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     padding: 20px 18px;
   }
 
@@ -439,7 +450,7 @@
   gap: 2px;
   overflow-x: auto;
   padding: 4px;
-  border: 1px solid #e3e9e7;
+  border: 1px solid #e2e8f0;
   border-radius: 14px;
   background: #fff;
   box-shadow: var(--shadow-sm);
@@ -513,10 +524,10 @@
 
 .p-section {
   overflow: hidden;
-  border: 1px solid #e3e9e7;
+  border: 1px solid #e2e8f0;
   border-radius: 16px;
   background: #fff;
-  box-shadow: 0 6px 20px rgba(11, 59, 51, 0.06);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
   /* The page already keeps the header clear (scroll-padding-top); this adds the height of the section tabs. */
   scroll-margin-top: 74px;
 }
@@ -632,7 +643,7 @@
 
 @media (max-width: 640px) {
   .spec-list {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -756,6 +767,9 @@
 
 .rera__facts {
   flex: 1 1 320px;
+  /* The long registration numbers wrap inside the box; without this they stretch it past the card. */
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .rera__label {
@@ -882,8 +896,12 @@
 .builder__stats dd {
   margin: 0;
   color: var(--brand-700);
-  font-size: 1.7rem;
+  /* "1,000,000+" has to fit half of a phone card. */
+  font-size: clamp(1.3rem, 5.6vw, 1.7rem);
   font-weight: 600;
+  overflow-wrap: anywhere;
+  /* "700,000+ / sq ft", not "700,000+ sq / ft". */
+  text-wrap: balance;
 }
 
 .builder__stats dt {
@@ -897,7 +915,7 @@
 
 @media (max-width: 640px) {
   .builder {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -950,12 +968,17 @@
   border-radius: 8px;
   background: var(--bg-soft);
   font-size: 0.88rem;
+  overflow-wrap: anywhere;
 }
 
+/* A short distance never shrinks, so "15 km" stays on one line. A long one ("Adjacent (southern
+   boundary)") is held to a little over half the row and wraps, so it never runs out of the tile. */
 .nearby strong {
-  flex-shrink: 0;
+  flex: 0 0 auto;
+  max-width: 55%;
   color: var(--brand-700);
   font-weight: 600;
+  text-align: right;
 }
 
 .p-locmap {
@@ -974,7 +997,7 @@
 
 @media (max-width: 640px) {
   .nearby {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .p-map {
@@ -1004,7 +1027,7 @@
 
 @media (max-width: 760px) {
   .download {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -1067,7 +1090,7 @@
 
 @media (max-width: 1100px) {
   .p-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .p-aside {
@@ -1106,7 +1129,7 @@
 
 @media (max-width: 640px) {
   .p-reasons ul {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -1144,13 +1167,15 @@
 
 @media (max-width: 700px) {
   .emi {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 18px 0;
   }
 }
 
 .emi .field input[type="range"] {
   min-height: auto;
+  /* The browser gives a slider a 2px margin, which pushed it 2px out of the card. */
+  margin: 0;
   padding: 0;
   border: 0;
   accent-color: var(--brand-700);
@@ -1278,7 +1303,7 @@
 .p-related {
   margin-top: 32px;
   overflow: hidden;
-  border: 1px solid #e3e9e7;
+  border: 1px solid #e2e8f0;
   border-radius: 16px;
   background: #fff;
   padding: 0;
@@ -1329,7 +1354,7 @@
     padding: 10px 20px calc(10px + env(safe-area-inset-bottom));
     border-top: 1px solid var(--line);
     background: rgba(255, 255, 255, 0.97);
-    box-shadow: 0 -6px 20px rgba(11, 59, 51, 0.1);
+    box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.1);
     transition: transform 0.25s ease, visibility 0.25s ease;
   }
 
@@ -1352,7 +1377,8 @@
   .p-cta__price strong {
     overflow: hidden;
     color: var(--brand-800);
-    font-size: 1.02rem;
+    /* "₹1.35 Cr* Onwards" has to fit beside the button on a 360px phone. */
+    font-size: clamp(0.92rem, 4.2vw, 1.02rem);
     font-weight: 700;
     text-overflow: ellipsis;
     white-space: nowrap;

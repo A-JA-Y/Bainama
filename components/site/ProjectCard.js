@@ -1,10 +1,15 @@
 import Link from "next/link";
-import { Building2, CalendarCheck, MapPin } from "lucide-react";
+import { Building2, MapPin } from "lucide-react";
 import CompareButton from "@/components/compare/CompareButton";
 import Img from "@/components/site/Img";
 import ShortlistButton from "@/components/site/ShortlistButton";
 import { projectPath } from "@/lib/catalog";
 
+/**
+ * A project as a card: photo on top with its tags, then the name, the place,
+ * a box with the price and the possession date, and one button.
+ * The name is the link and it covers the whole card, so the button is only a picture of one.
+ */
 export default function ProjectCard({ project, eager = false, sizes = "(max-width: 640px) 90vw, (max-width: 1000px) 46vw, 400px", headingLevel = 3 }) {
   const Heading = `h${headingLevel}`;
   const location = [project.locality, project.city].filter(Boolean).join(", ");
@@ -22,9 +27,8 @@ export default function ProjectCard({ project, eager = false, sizes = "(max-widt
         <Heading className="project-card__title">
           <Link href={projectPath(project)}>{project.name}</Link>
         </Heading>
-        <p className="project-card__price">{project.price.display}</p>
         {location ? (
-          <p className="project-card__row">
+          <p className="project-card__row project-card__row--place">
             <MapPin size={15} aria-hidden="true" /> {location}
           </p>
         ) : null}
@@ -33,11 +37,23 @@ export default function ProjectCard({ project, eager = false, sizes = "(max-widt
             <Building2 size={15} aria-hidden="true" /> {kind}
           </p>
         ) : null}
-        {project.possession ? (
-          <p className="project-card__row">
-            <CalendarCheck size={15} aria-hidden="true" /> Possession: {project.possession}
-          </p>
-        ) : null}
+        <div className="project-card__foot">
+          <dl className="project-card__stats">
+            <div>
+              <dt>Price</dt>
+              <dd>{project.price.display}</dd>
+            </div>
+            {project.possession ? (
+              <div>
+                <dt>Possession</dt>
+                <dd>{project.possession}</dd>
+              </div>
+            ) : null}
+          </dl>
+          <span className="btn-outline-orange project-card__cta" aria-hidden="true">
+            View details
+          </span>
+        </div>
       </div>
       <div className="project-card__shortlist">
         <CompareButton slug={project.slug} name={project.name} />

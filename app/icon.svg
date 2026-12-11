@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
   <style>
-    .mark { fill: #0B6B4F; }
-    /* Browsers with a dark tab bar: the dark green would vanish, so draw it in white. */
+    .mark { fill: #1E2144; }
+    /* Browsers with a dark tab bar: the navy would vanish, so draw it in white. */
     @media (prefers-color-scheme: dark) { .mark { fill: #fff; } }
   </style>
   <path class="mark" fill-rule="evenodd" d="M8 4h8v12h14l10 10v18H8V4zm8 21v11h14V25H16z"/>
-  <path fill="#5FC29C" d="M30 16v10h10z"/>
+  <path fill="#F36F21" d="M30 16v10h10z"/>
 </svg>

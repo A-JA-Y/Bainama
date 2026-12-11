@@ -6,7 +6,7 @@ export default async function ReraQr({ url, label }) {
     type: "svg",
     margin: 1,
     errorCorrectionLevel: "M",
-    color: { dark: "#0b3b33", light: "#ffffff" },
+    color: { dark: "#1e2144", light: "#ffffff" },
   });
   return (
     <a className="rera-qr" href={url} target="_blank" rel="noopener noreferrer" aria-label={label}>

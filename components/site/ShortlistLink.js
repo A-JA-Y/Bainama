@@ -8,7 +8,7 @@ export default function ShortlistLink() {
   const list = useShortlist();
   return (
     <Link href="/shortlist" className="icon-btn" aria-label={`Shortlist (${list.length} saved)`}>
-      <Heart size={20} aria-hidden="true" />
+      <Heart size={22} strokeWidth={1.75} aria-hidden="true" />
       {list.length > 0 ? <span className="icon-btn__count">{list.length}</span> : null}
     </Link>
   );

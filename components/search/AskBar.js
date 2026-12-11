@@ -4,7 +4,8 @@ import { useRef, useState, useSyncExternalStore } from "react";
 import Form from "next/form";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { LoaderCircle, Mic, Search } from "lucide-react";
+import { LoaderCircle, MapPin, Mic, Search } from "lucide-react";
+import SparkleIcon from "@/components/site/SparkleIcon";
 import { MAX_QUERY_LENGTH } from "@/lib/search";
 
 const noop = () => () => {};
@@ -16,14 +17,20 @@ const speechApi = () => window.SpeechRecognition || window.webkitSpeechRecogniti
  * On its own it is a plain form that opens /search?q=... (it works without JavaScript).
  * On the search page, pass `value`, `onChange` and `onAsk` and it reports the question
  * instead of navigating.
+ *
+ * tone "hero" is the white bar on the home page. Give it `cities` ([{ slug, name }])
+ * and it adds a city picker in front of the question; the search page reads the
+ * choice from the `city` field.
  */
-export default function AskBar({ id = "ask", value, onChange, onAsk, busy = false, defaultValue = "", placeholder = "Ask: Noida mein 3 BHK, 3 crore tak", examples = [], tone = "light" }) {
+export default function AskBar({ id = "ask", value, onChange, onAsk, busy = false, defaultValue = "", placeholder = "Ask: Noida mein 3 BHK, 3 crore tak", examples = [], tone = "light", cities = [] }) {
   const router = useRouter();
   const [inner, setInner] = useState(defaultValue);
   const [listening, setListening] = useState(false);
   const recognition = useRef(null);
+  const cityField = useRef(null);
   const canSpeak = useSyncExternalStore(noop, () => Boolean(speechApi()), () => false);
   const text = value ?? inner;
+  const hero = tone === "hero";
 
   const setText = (next) => {
     setInner(next);
@@ -31,8 +38,12 @@ export default function AskBar({ id = "ask", value, onChange, onAsk, busy = fals
   };
   const ask = (question) => {
     const q = question.trim();
-    if (onAsk) onAsk(q);
-    else if (q) router.push(`/search?q=${encodeURIComponent(q)}`);
+    if (onAsk) {
+      onAsk(q);
+      return;
+    }
+    const city = cityField.current?.value || "";
+    if (q || city) router.push(`/search?q=${encodeURIComponent(q)}${city ? `&city=${encodeURIComponent(city)}` : ""}`);
   };
 
   function speak() {
@@ -80,7 +91,21 @@ export default function AskBar({ id = "ask", value, onChange, onAsk, busy = fals
           }}
         >
           <div className="ask__field">
-            <Search className="ask__icon" size={20} aria-hidden="true" />
+            {cities.length ? (
+              <label className="ask__city">
+                <MapPin size={18} strokeWidth={1.75} aria-hidden="true" />
+                <span className="visually-hidden">City</span>
+                <select name="city" ref={cityField} defaultValue="">
+                  <option value="">All cities</option>
+                  {cities.map((city) => (
+                    <option key={city.slug} value={city.slug}>
+                      {city.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            ) : null}
+            <Search className="ask__icon" size={20} strokeWidth={1.75} aria-hidden="true" />
             <label className="visually-hidden" htmlFor={id}>
               Search property
             </label>
@@ -97,12 +122,12 @@ export default function AskBar({ id = "ask", value, onChange, onAsk, busy = fals
             />
             {canSpeak ? (
               <button type="button" className={`ask__mic${listening ? " is-on" : ""}`} onClick={speak} aria-pressed={listening} aria-label={listening ? "Stop listening" : "Speak your search"} title={listening ? "Stop listening" : "Speak your search"}>
-                <Mic size={20} aria-hidden="true" />
+                <Mic size={20} strokeWidth={1.75} aria-hidden="true" />
               </button>
             ) : null}
             <button type="submit" className="btn btn--gold ask__go" aria-label="Search" disabled={busy}>
-              {busy ? <LoaderCircle className="ask__spin" size={18} aria-hidden="true" /> : <Search size={18} aria-hidden="true" />}
-              <span>Search</span>
+              {busy ? <LoaderCircle className="ask__spin" size={18} aria-hidden="true" /> : hero ? <SparkleIcon size={14} /> : <Search size={18} aria-hidden="true" />}
+              <span>{hero ? "Ask" : "Search"}</span>
             </button>
           </div>
         </Form>

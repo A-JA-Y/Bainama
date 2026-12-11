@@ -1,11 +1,11 @@
 import Link from "next/link";
 
-/** The Bainama mark. `light` draws it in white, for dark backgrounds. */
+/** The Bainama mark: navy with an orange corner. `light` draws it in white, for the navy bar. */
 export function LogoMark({ className = "logo__mark", light = false }) {
   return (
     <svg className={className} viewBox="0 0 48 48" aria-hidden="true">
-      <path fill={light ? "#fff" : "#0B6B4F"} fillRule="evenodd" d="M8 4h8v12h14l10 10v18H8V4zm8 21v11h14V25H16z" />
-      <path fill="#5FC29C" d="M30 16v10h10z" />
+      <path fill={light ? "#fff" : "#1E2144"} fillRule="evenodd" d="M8 4h8v12h14l10 10v18H8V4zm8 21v11h14V25H16z" />
+      <path fill="#F36F21" d="M30 16v10h10z" />
     </svg>
   );
 }

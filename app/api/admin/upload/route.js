@@ -1,9 +1,7 @@
 import { randomBytes } from "node:crypto";
-import { mkdir, writeFile } from "node:fs/promises";
-import path from "node:path";
 import sharp from "sharp";
 import { withAdmin } from "@/lib/admin-api";
-import { dataDir } from "@/lib/store";
+import { saveMedia } from "@/lib/storage";
 
 const MAX_UPLOAD_BYTES = 10 * 1024 * 1024;
 
@@ -11,8 +9,8 @@ const MAX_UPLOAD_BYTES = 10 * 1024 * 1024;
  * POST /api/admin/upload (multipart, field "file").
  * Images are decoded, auto-rotated, resized to at most 2000 px and saved as WebP
  * without metadata (so phone GPS data never reaches the site). PDFs (brochures)
- * are stored as they are. Files go to <data dir>/media/YYYY/MM/ and are served by
- * the /media route.
+ * are stored as they are. Files go to Amazon S3 when S3_BUCKET is set (see lib/storage.js),
+ * otherwise to <data dir>/media/YYYY/MM/ and are served by the /media route.
  */
 export async function POST(request) {
   return withAdmin(request, async () => {
@@ -23,15 +21,12 @@ export async function POST(request) {
 
     const bytes = Buffer.from(await file.arrayBuffer());
     const now = new Date();
-    const folder = [String(now.getUTCFullYear()), String(now.getUTCMonth() + 1).padStart(2, "0")];
+    const folder = `${now.getUTCFullYear()}/${String(now.getUTCMonth() + 1).padStart(2, "0")}`;
     const id = randomBytes(9).toString("base64url").replace(/[^A-Za-z0-9]/g, "x");
-    const directory = path.join(dataDir(), "media", ...folder);
-    await mkdir(directory, { recursive: true });
 
     if (bytes.subarray(0, 5).toString("latin1") === "%PDF-") {
-      const name = `${id}.pdf`;
-      await writeFile(path.join(directory, name), bytes);
-      return Response.json({ src: `/media/${folder.join("/")}/${name}`, kind: "pdf" }, { status: 201 });
+      const src = await saveMedia({ name: `${folder}/${id}.pdf`, body: bytes, contentType: "application/pdf" });
+      return Response.json({ src, kind: "pdf" }, { status: 201 });
     }
 
     let output;
@@ -44,11 +39,7 @@ export async function POST(request) {
     } catch {
       return Response.json({ error: "That file is not an image we can read. Use JPG, PNG, WebP or AVIF, or a PDF." }, { status: 400 });
     }
-    const name = `${id}.webp`;
-    await writeFile(path.join(directory, name), output.data);
-    return Response.json(
-      { src: `/media/${folder.join("/")}/${name}`, kind: "image", width: output.info.width, height: output.info.height },
-      { status: 201 },
-    );
+    const src = await saveMedia({ name: `${folder}/${id}.webp`, body: output.data, contentType: "image/webp" });
+    return Response.json({ src, kind: "image", width: output.info.width, height: output.info.height }, { status: 201 });
   });
 }

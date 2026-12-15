@@ -31,7 +31,10 @@ export function proxy(request) {
   const { pathname, search } = request.nextUrl;
   if ((pathname === "/admin" || pathname.startsWith("/admin/")) && pathname !== "/admin/login") {
     if (!verifySessionToken(request.cookies.get(SESSION_COOKIE)?.value)) {
-      const url = new URL("/admin/login", request.url);
+      // Behind nginx, build the address from the forwarded host so the redirect never points at localhost:3000.
+      const host = request.headers.get("x-forwarded-host") || request.headers.get("host");
+      const proto = (request.headers.get("x-forwarded-proto") || "").split(",")[0].trim() || request.nextUrl.protocol.replace(":", "");
+      const url = new URL("/admin/login", host ? `${proto}://${host}` : request.url);
       url.searchParams.set("next", `${pathname}${search}`);
       return NextResponse.redirect(url);
     }

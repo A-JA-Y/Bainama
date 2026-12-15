@@ -6,13 +6,13 @@ A Next.js marketplace for new residential projects and commercial property in No
 - **Home page**: the search box, featured projects, commercial property types, live listings (once there are some), upcoming launches, developers and guides.
 - **Project pages** (`/projects/<slug>`): gallery, overview, price list, floor plans, amenities, location, RERA, developer, FAQs, EMI calculator and an enquiry form.
 - **Commercial hubs** (`/commercial-property`, `/factories`, `/warehouses`, `/plots`, `/homes`) and their spoke pages, **area pages** (`/areas/<area>`), **guides** (`/guides/<topic>`), **developers**, **upcoming projects**, single **listings** (`/listing/<id>-<type>-<area>`) and the trust pages (about, how we verify, contact, list your property, privacy).
-- **Admin** (`/admin`): projects, commercial listings, image and brochure uploads, enquiries (with CSV export), site settings and the site plan.
+- **Admin** (`/admin`): projects, properties (residential, commercial, industrial, land), image and brochure uploads (to Amazon S3), enquiries (with CSV export), site settings and the site plan.
 
 The page list, URLs, keywords and launch gates come from the site structure plan (`lib/site-plan.js`, `data/content/*.js`).
 
 ## Run locally
 
-Requires Node.js 20.9 or newer.
+Requires Node.js 20.9 or newer and a MongoDB database (local, or a free Atlas cluster) for listings.
 
 ```bash
 npm install
@@ -26,7 +26,7 @@ cp .env.example .env.local
 npm run hash-password
 ```
 
-Paste the two lines it prints into `.env.local`, set `BAINAMA_ADMIN_EMAIL`, then start the app:
+Paste the two lines it prints into `.env.local`, set `BAINAMA_ADMIN_EMAIL` and `MONGODB_URI`, then start the app:
 
 ```bash
 npm run dev
@@ -48,12 +48,21 @@ npm run build
 
 | Variable | Required | What it does |
 | --- | --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | Yes (production) | Public address, e.g. `https://bainama.in`. Used for canonical links, the sitemap, social previews and the admin same-origin check. Read at **build** time. |
 | `BAINAMA_ADMIN_EMAIL` | Yes | Email used to sign in to `/admin`. |
 | `BAINAMA_ADMIN_PASSWORD_HASH` | Yes (production) | scrypt hash of the admin password, from `npm run hash-password`. |
 | `BAINAMA_ADMIN_SESSION_SECRET` | Yes (production) | 32+ random characters that sign the admin session cookie. `npm run hash-password` prints one. Changing it signs everyone out. |
 | `BAINAMA_ADMIN_PASSWORD` | No | Plain-text password, accepted instead of the hash for local development only. Do not use it on a server. |
-| `BAINAMA_DATA_DIR` | Recommended | Folder for saved data and uploads. Defaults to `./storage`. Point it at a persistent disk in production. |
-| `NEXT_PUBLIC_SITE_URL` | Yes (production) | Public address, e.g. `https://bainama.in`. Used for canonical links, the sitemap and social previews. |
+| `BAINAMA_COOKIE_SECURE` | No | `true`/`false` forces the session cookie's `Secure` flag. By default it follows `X-Forwarded-Proto`, so sign-in works over https behind nginx and over plain http while testing. |
+| `MONGODB_URI` | Yes | MongoDB connection string. Properties (listings) are stored here. Needed during `npm run build` as well. |
+| `MONGODB_DB` | No | Database name, when the URI does not include one. |
+| `S3_BUCKET` | Production | Turns on Amazon S3 for image and PDF uploads. Empty = uploads are saved on the server's disk. |
+| `AWS_REGION` | With S3 | Bucket region, e.g. `ap-south-1`. |
+| `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY` | With S3 | An IAM user allowed only `s3:PutObject` on the bucket. Leave both empty to use an EC2 instance role. |
+| `S3_PUBLIC_URL` | With S3 | Where browsers load files from: a CloudFront domain, or `https://<bucket>.s3.<region>.amazonaws.com`. |
+| `S3_KEY_PREFIX` | No | Folder inside the bucket. Defaults to `media`. |
+| `S3_ENDPOINT` | No | Only for S3-compatible stores (Cloudflare R2, MinIO). |
+| `BAINAMA_DATA_DIR` | Recommended | Folder for projects, enquiries, settings and (without S3) uploads. Defaults to `./storage`. Point it at a persistent folder in production. |
 | `GROQ_API_KEY` | No | Turns on AI search. Create a free key at https://console.groq.com/keys. Without it the search box uses the built-in reader, which understands the common phrasings but not free-form questions. |
 | `GROQ_MODEL` | No | The Groq model that reads search questions. Defaults to `openai/gpt-oss-20b`. |
 | `BAINAMA_STAGING_PASSWORD` | No | When set, the whole site asks for this password (HTTP Basic auth, any username) and tells search engines not to index it. Use it on a staging copy. |
@@ -72,15 +81,65 @@ Admin sessions last 8 hours. Five failed sign-ins from one address pause sign-in
 
 ## Where data lives
 
-- `data/seed/projects.json` holds the starting catalogue (29 projects from the 31 websites supplied; two pairs of domains were the same project). `data/seed/listings.json` starts empty.
-- The first time something is saved (an admin change or a visitor's enquiry), the site writes its own copy to `BAINAMA_DATA_DIR` (`projects.json`, `listings.json`, `leads.json`, `settings.json`) and reads from there afterwards. The seed files are not changed.
-- Uploaded images are resized and converted to WebP and, with PDF brochures, saved under `BAINAMA_DATA_DIR/media/`. They are served from `/media/...`.
-- Project images taken from the project websites are in `public/projects/<slug>/`.
-- Area, hub and guide text is in `data/content/`.
+- **Properties (listings)** are in **MongoDB**, in the `properties` collection, defined in `models/Property.js` (the page and admin code use the flat shape from `lib/property-mapper.js`). Public listing numbers come from a `counters` document, so a number is never reused.
+- **Images and PDF brochures** uploaded in the admin go to **Amazon S3** when `S3_BUCKET` is set (resized to WebP, at most 2000 px, metadata stripped) and the database stores their public URL. Without S3 they are saved under `BAINAMA_DATA_DIR/media/` and served from `/media/...`. Uploads that are already stored under `/media/` keep working after you switch to S3.
+- **Projects, enquiries (leads) and site settings** are still JSON files: the first time something is saved the site writes `projects.json`, `leads.json` and `settings.json` to `BAINAMA_DATA_DIR` and reads from there afterwards. `data/seed/projects.json` is the starting catalogue (29 projects from the 31 websites supplied; two pairs of domains were the same project) and is never changed. Back up `BAINAMA_DATA_DIR` regularly.
+- Project images taken from the project websites are in `public/projects/<slug>/`. Area, hub and guide text is in `data/content/`.
 
-This is file storage for **one server with a persistent disk** (a VPS, or a container with a mounted volume). It will lose data on hosts whose filesystem is temporary or read-only, and it is not safe to run several instances at once. Back up `BAINAMA_DATA_DIR` regularly. Move to a database before scaling out.
+Run **one** server process (the JSON files and the sign-in throttling are per process). Run `npm run build` with the same environment as the live site, with MongoDB running: pages are generated from it, and they refresh within 10 minutes, or at once on the next admin save.
 
-Run `npm run build` with the same `BAINAMA_DATA_DIR` as the live site. Pages prerendered without it start from the seed data; they catch up within 10 minutes, or at once on the next admin save.
+### Property types
+
+Every property has a broad class (`propertyType`) and a specific type (`category`), both set in Admin → Listings:
+
+| Class | Types |
+| --- | --- |
+| Residential | flat / apartment, builder floor, penthouse, studio, house / villa, residential plot |
+| Commercial | office, IT / ITES, coworking, shop, showroom, commercial plot, hospital / clinic, institutional |
+| Industrial | factory, warehouse, shed, industrial plot, cold storage |
+| Others | agricultural land, farm house |
+
+The list lives in `lib/listing-schema.js` (`LISTING_TYPES`). Beyond the original fields a property can now record: bedrooms, bathrooms, balconies, furnishing, facing, floor, parking, possession status and date, ownership, RERA number, road width, area in sq ft / sq yd / sq m / acre (always converted to sq m too), maintenance and security deposit, negotiable price, amenities, tags, a brochure PDF, a video link, a linked project, a pincode and a landmark. Status can be Draft (hidden), Live, Leased or Sold. Residential types appear in search and on area pages; the commercial hubs (`/factories`, `/warehouses`, …) list only their own types.
+
+## Deploy on a VPS
+
+These steps assume Ubuntu 22.04 or newer with a domain (`bainama.in`) pointing at the server.
+
+1. **Install the basics**: Node.js 20.9+ (22 LTS is fine), nginx, certbot, pm2 (`npm i -g pm2`), and MongoDB, or use a free MongoDB Atlas cluster instead (allow the VPS's IP address in Atlas → Network Access).
+2. **MongoDB on the same VPS** (skip for Atlas): install MongoDB Community, then create a user for the app:
+   ```bash
+   mongosh --eval 'db.getSiblingDB("bainama").createUser({user:"bainama",pwd:"CHOOSE-A-LONG-PASSWORD",roles:[{role:"readWrite",db:"bainama"}]})'
+   ```
+   Turn on `security.authorization: enabled` in `/etc/mongod.conf` and keep `bindIp: 127.0.0.1`. The connection string is then `mongodb://bainama:CHOOSE-A-LONG-PASSWORD@127.0.0.1:27017/bainama?authSource=bainama`.
+3. **S3 bucket for images**:
+   - Create a bucket in your region (for example `bainama-media`, `ap-south-1`). Under *Permissions → Block public access* allow public bucket policies, then add this bucket policy so browsers can read the uploaded files:
+     ```json
+     {"Version":"2012-10-17","Statement":[{"Effect":"Allow","Principal":"*","Action":"s3:GetObject","Resource":"arn:aws:s3:::bainama-media/media/*"}]}
+     ```
+   - Create an IAM user for the site with only this policy, and create an access key for it:
+     ```json
+     {"Version":"2012-10-17","Statement":[{"Effect":"Allow","Action":"s3:PutObject","Resource":"arn:aws:s3:::bainama-media/media/*"}]}
+     ```
+   - Optional but recommended: put CloudFront in front of the bucket and use its domain as `S3_PUBLIC_URL`.
+4. **Get the code and settings on the server**:
+   ```bash
+   sudo mkdir -p /var/www/bainama /var/lib/bainama && sudo chown -R $USER /var/www/bainama /var/lib/bainama
+   git clone <your repository> /var/www/bainama && cd /var/www/bainama
+   cp .env.example .env.production
+   npm run hash-password
+   ```
+   Paste the two lines `hash-password` prints, and fill in `MONGODB_URI`, `S3_BUCKET`, `AWS_REGION`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `S3_PUBLIC_URL` and `NEXT_PUBLIC_SITE_URL=https://bainama.in` in `.env.production`. Restrict the file with `chmod 600 .env.production`.
+5. **Build and start**:
+   ```bash
+   npm ci && npm run build
+   pm2 start deploy/ecosystem.config.cjs && pm2 save && pm2 startup
+   ```
+6. **nginx and https**: copy `deploy/nginx-bainama.conf` to `/etc/nginx/sites-available/bainama.in`, link it into `sites-enabled`, run `certbot --nginx -d bainama.in -d www.bainama.in`, then `nginx -t && systemctl reload nginx`. The file passes the `Host` and `X-Forwarded-*` headers the admin sign-in relies on and raises the upload limit to 12 MB.
+7. **Check**: open `https://bainama.in/admin`, sign in with `BAINAMA_ADMIN_EMAIL` and your password, add a listing with a photo, and confirm the photo's address starts with your `S3_PUBLIC_URL`.
+
+To update later: `git pull && npm ci && npm run build && pm2 restart bainama`.
+
+**If sign-in fails**: "Admin sign-in is not set up" means one of the three `BAINAMA_ADMIN_*` values is missing in the environment the server started with (restart pm2 after editing the file). "Cross-site request blocked" means nginx is not passing `Host` / `X-Forwarded-Host`, or `NEXT_PUBLIC_SITE_URL` does not match the address you browse to. Being sent back to the login page after a correct password usually means the cookie was refused: check that nginx sends `X-Forwarded-Proto` or set `BAINAMA_COOKIE_SECURE`.
 
 ## Before launch
 

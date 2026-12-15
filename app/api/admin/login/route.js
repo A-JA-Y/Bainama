@@ -7,6 +7,7 @@ import {
   isSameOrigin,
   loginBlocked,
   recordLoginFailure,
+  secureCookieFor,
   sessionCookie,
   verifyCredentials,
 } from "@/lib/auth";
@@ -27,7 +28,7 @@ export async function POST(request) {
     return NextResponse.json({ error: "That email and password do not match." }, { status: 401 });
   }
   clearLoginFailures(ip);
-  const cookie = sessionCookie(config.email);
+  const cookie = sessionCookie(config.email, { secure: secureCookieFor(request) });
   const response = NextResponse.json({ ok: true });
   response.cookies.set(cookie.name, cookie.value, cookie.options);
   return response;

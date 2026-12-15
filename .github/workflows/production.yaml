@@ -30,8 +30,9 @@ jobs:
           port: ${{ secrets.SERVER_PORT }}
           script: |
             cd ~/Bainama
-            echo test
+          
             git pull origin main
+            nvm use 24.24.0
             pm2 delete 0 || true 
             rm -rf ./.next
           

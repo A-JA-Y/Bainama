@@ -32,8 +32,10 @@ jobs:
             cd ~/Bainama
             echo test
             git pull origin main
+            pm2 delete 0 || true 
             rm -rf ./.next
-            pm2 delete all
-            npm ci
+          
+            npm install 
             npm run build
-            pm2 start "npm run start" --name baianama
+            pm2 start "npm run start" --name bainama
+            pm2 save

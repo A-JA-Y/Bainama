@@ -29,11 +29,11 @@ jobs:
           password: ${{ secrets.SERVER_SSH_KEY }}
           port: ${{ secrets.SERVER_PORT }}
           script: |
-            cd ~/Ba*
+            cd ~/Bainama
             echo test
             git pull origin main
             rm -rf ./.next
             pm2 delete all
-            npm install
+            npm ci
             npm run build
-            pm2 start "npm run start" --name "baianama"
+            pm2 start "npm run start" --name baianama

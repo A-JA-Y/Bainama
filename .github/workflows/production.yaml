@@ -30,7 +30,9 @@ jobs:
           port: ${{ secrets.SERVER_PORT }}
           script: |
             cd ~/Ba*
+            echo test
             git pull origin main
+            rm -rf ./.next
             pm2 delete all
             npm install
             npm run build

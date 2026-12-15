@@ -8,35 +8,36 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - name: Set up Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
       - name: Install dependencies
-        run: npm install
+        run: npm ci
       - name: Build project
         run: npm run build
-  
+
   deploy_server:
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - uses: appleboy/ssh-action@v1.2.0
+      - name: Deploy over SSH
+        uses: appleboy/ssh-action@v1.2.0
         with:
           host: ${{ secrets.SERVER_HOST }}
           username: ${{ secrets.SERVER_USER }}
-          password: ${{ secrets.SERVER_SSH_KEY }}
+          key: ${{ secrets.SERVER_SSH_KEY }}
           port: ${{ secrets.SERVER_PORT }}
+          script_stop: true
           script: |
+            set -e
+            echo "Node: $(node -v)"
             cd ~/Bainama
-          
             git pull origin main
-            node -v
-            pm2 delete 0 || true 
             rm -rf ./.next
-          
-            npm install 
+            npm install
             npm run build
-            pm2 start "npm run start" --name bainama
+            pm2 delete bainama || true
+            pm2 start npm --name "bainama" -- run start
             pm2 save

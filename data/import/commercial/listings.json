@@ -1,0 +1,530 @@
+{
+  "name": "Commercial property for sale in Noida",
+  "note": "Imported once into the database by `npm run import:listings`. After that the listings are edited in the admin, not here.",
+  "defaults": {
+    "deal": "sale",
+    "city": "Noida",
+    "status": "live",
+    "dateVerified": "",
+    "possession": ""
+  },
+  "listings": [
+    {
+      "ref": "W-008",
+      "title": "Commercial Building for Sale in Sector 132 Noida | 1800 Sq Mtr",
+      "type": "commercial-building",
+      "locality": "Sector 132",
+      "price": 600000000,
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial01.jpg"
+      ]
+    },
+    {
+      "ref": "W-007",
+      "title": "Commercial Building for Sale in Sector 142 Noida | 65,000 Sq Ft",
+      "type": "commercial-building",
+      "locality": "Sector 142",
+      "price": 550000000,
+      "coveredArea": 65000,
+      "coveredAreaUnit": "sqft",
+      "photos": [
+        "commercial02.jpg",
+        "commercial03.jpg"
+      ]
+    },
+    {
+      "ref": "W-006",
+      "title": "Commercial Building in Sector 142 Noida | 2000 Sq Mtr",
+      "type": "commercial-building",
+      "locality": "Sector 142",
+      "price": 600000000,
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial04.jpg",
+        "commercial05.jpg"
+      ]
+    },
+    {
+      "ref": "V-244",
+      "title": "Commercial Building for Sale Near Noida Expressway – Sector 132, Noida",
+      "type": "commercial-building",
+      "locality": "Sector 132",
+      "price": 647000000,
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial06.jpg",
+        "commercial07.jpg"
+      ]
+    },
+    {
+      "ref": "V-238",
+      "title": "Commercial Building for Sale in Sector 132, Noida",
+      "type": "commercial-building",
+      "locality": "Sector 132",
+      "price": 998000000,
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial08.jpg",
+        "commercial09.jpg"
+      ]
+    },
+    {
+      "ref": "V-237",
+      "title": "Large Commercial Building for Sale in Sector 135, Noida",
+      "type": "commercial-building",
+      "locality": "Sector 135",
+      "area": "sector-135-noida",
+      "price": 895000000,
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial10.jpg",
+        "commercial11.jpg"
+      ]
+    },
+    {
+      "ref": "V-235",
+      "title": "Premium Commercial Building for Sale in Sector 142, Noida",
+      "type": "commercial-building",
+      "locality": "Sector 142",
+      "price": 647000000,
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial12.jpg",
+        "commercial13.jpg"
+      ]
+    },
+    {
+      "ref": "V-234",
+      "title": "Commercial Building for Sale Near Noida Expressway – Sector 142",
+      "type": "commercial-building",
+      "locality": "Sector 142",
+      "price": 706000000,
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial14.jpg",
+        "commercial15.jpg"
+      ]
+    },
+    {
+      "ref": "V-233",
+      "title": "2,100 sq. m. Commercial Building for Sale in Sector 142, Noida",
+      "type": "commercial-building",
+      "locality": "Sector 142",
+      "price": 649000000,
+      "plotArea": 2100,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial16.jpg",
+        "commercial17.jpg"
+      ]
+    },
+    {
+      "ref": "V-232",
+      "title": "Fully Furnished Commercial Building for Sale in Sector 136, Noida",
+      "type": "commercial-building",
+      "locality": "Sector 136",
+      "price": 358000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial18.jpg",
+        "commercial19.jpg"
+      ]
+    },
+    {
+      "ref": "V-231",
+      "title": "Multi-Storey Commercial Building for Sale in Sector 136, Noida",
+      "type": "commercial-building",
+      "locality": "Sector 136",
+      "price": 335000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial20.jpg",
+        "commercial21.jpg"
+      ]
+    },
+    {
+      "ref": "V-230",
+      "title": "Commercial Building for Sale in Sector 136, Noida",
+      "type": "commercial-building",
+      "locality": "Sector 136",
+      "price": 339000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial22.jpg",
+        "commercial23.jpg"
+      ]
+    },
+    {
+      "ref": "V-229",
+      "title": "Commercial Building for Sale in Sector 136, Noida, with 1,000 Sq. Mtr. Area",
+      "type": "commercial-building",
+      "locality": "Sector 136",
+      "price": 318000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page201.jpg",
+        "commercial-page202.jpg"
+      ]
+    },
+    {
+      "ref": "V-228",
+      "title": "Premium IT Building for Sale in Sector 136, Noida",
+      "type": "it-ites",
+      "locality": "Sector 136",
+      "price": 320000000,
+      "plotArea": 1012,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page203.jpg",
+        "commercial-page204.jpg"
+      ]
+    },
+    {
+      "ref": "X-008",
+      "title": "IT/ITES Building for Sale in Sector 136, Noida",
+      "type": "it-ites",
+      "locality": "Sector 136",
+      "price": 320000000,
+      "plotArea": 1012,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page206.jpg",
+        "commercial-page205.jpg"
+      ]
+    },
+    {
+      "ref": "H-138",
+      "title": "Commercial Building for Sale in Noida Sector 136",
+      "type": "commercial-building",
+      "locality": "Sector 136",
+      "price": 580000000,
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page207.jpg"
+      ]
+    },
+    {
+      "ref": "H-137",
+      "title": "IT Commercial Building For Sale in Noida",
+      "type": "it-ites",
+      "locality": "Sector 136",
+      "price": 600000000,
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page208.jpg"
+      ]
+    },
+    {
+      "ref": "H-136",
+      "title": "Commercial Office Building for Sale in Noida Sector 136",
+      "type": "office",
+      "locality": "Sector 136",
+      "price": 305000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page209.jpg"
+      ]
+    },
+    {
+      "ref": "H-135",
+      "title": "IT/ITES Commercial Office Building for Sale in Noida Sector 136",
+      "type": "office",
+      "locality": "Sector 136",
+      "price": 329900000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page210.jpg"
+      ]
+    },
+    {
+      "ref": "Y-017",
+      "title": "Commercial Building For Sale",
+      "type": "commercial-building",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "price": 170000000,
+      "plotArea": 60,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page211.jpg",
+        "commercial-page212.jpg"
+      ]
+    },
+    {
+      "ref": "Y-016",
+      "title": "Commercial Building For Sale",
+      "type": "commercial-building",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "price": 55000000,
+      "plotArea": 48,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page213.jpg"
+      ]
+    },
+    {
+      "ref": "Y-015",
+      "title": "Commercial Space For Sale in Noida",
+      "type": "retail",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "price": 54000000,
+      "coveredArea": 450,
+      "coveredAreaUnit": "sqft",
+      "photos": [
+        "commercial-page214.jpg",
+        "commercial-page215.jpg"
+      ]
+    },
+    {
+      "ref": "Y-014",
+      "title": "Commercial Building For Sale",
+      "type": "commercial-building",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "price": 175000000,
+      "plotArea": 90,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page216.jpg",
+        "commercial-page217.jpg"
+      ]
+    },
+    {
+      "ref": "Y-013",
+      "title": "Commercial Building For Sale",
+      "type": "commercial-building",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "price": 162500000,
+      "plotArea": 55,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page218.jpg",
+        "commercial-page219.jpg"
+      ]
+    },
+    {
+      "ref": "Y-012",
+      "title": "Commercial Building For Sale",
+      "type": "commercial-building",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "price": 160000000,
+      "plotArea": 60,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page301.jpg"
+      ]
+    },
+    {
+      "ref": "S-016",
+      "title": "Commercial Building For Sale",
+      "type": "commercial-building",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "price": 100000000,
+      "plotArea": 48,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page302.jpg",
+        "commercial-page303.jpg"
+      ]
+    },
+    {
+      "ref": "H-071",
+      "title": "Commercial Office for Sale",
+      "type": "office",
+      "locality": "Sector 62",
+      "area": "sector-62-noida",
+      "price": 240000000,
+      "coveredArea": 30267,
+      "coveredAreaUnit": "sqft",
+      "photos": [
+        "commercial-page304.jpg"
+      ]
+    },
+    {
+      "ref": "H-055",
+      "title": "ITES Building For Sale in Noida",
+      "type": "it-ites",
+      "locality": "Sector 153",
+      "price": 290000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page305.jpg"
+      ]
+    },
+    {
+      "ref": "H-054",
+      "title": "IT Commercial Building For Sale",
+      "type": "it-ites",
+      "locality": "Sector 153",
+      "price": 230000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page306.jpg"
+      ]
+    },
+    {
+      "ref": "H-053",
+      "title": "IT/ITES Commercial Plot For Sale",
+      "type": "commercial-plot",
+      "locality": "Sector 153",
+      "price": 135000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "possession": "vacant_plot",
+      "photos": [
+        "commercial-page307.jpg"
+      ]
+    },
+    {
+      "ref": "H-052",
+      "title": "IT Building For Sale in Noida",
+      "type": "it-ites",
+      "locality": "Sector 126",
+      "price": 3350000000,
+      "plotArea": 10000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page308.jpg"
+      ]
+    },
+    {
+      "ref": "H-051",
+      "title": "ITES Building For Sale in Noida",
+      "type": "it-ites",
+      "locality": "Sector 127",
+      "price": 1250000000,
+      "plotArea": 5000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page309.jpg"
+      ]
+    },
+    {
+      "ref": "H-045",
+      "title": "IT Building For Sale in Noida",
+      "type": "it-ites",
+      "locality": "Sector 135",
+      "area": "sector-135-noida",
+      "price": 900000000,
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page310.jpg"
+      ]
+    },
+    {
+      "ref": "H-031",
+      "title": "IT Building for Sale in Noida",
+      "type": "it-ites",
+      "locality": "Sector 136",
+      "price": 290000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page311.jpg",
+        "commercial-page312.jpg"
+      ]
+    },
+    {
+      "ref": "H-030",
+      "title": "ITES Building for Sale in Noida",
+      "type": "it-ites",
+      "locality": "Sector 136",
+      "price": 580000000,
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page313.jpg",
+        "commercial-page314.jpg"
+      ]
+    },
+    {
+      "ref": "H-014",
+      "title": "Corporate Building for Sale in Sector 153, Noida",
+      "type": "commercial-building",
+      "locality": "Sector 153",
+      "price": 220000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": [
+        "commercial-page315.jpg"
+      ]
+    },
+    {
+      "ref": "H-006",
+      "title": "IT/ITES Corporate Building For Sale in Noida",
+      "type": "it-ites",
+      "locality": "Sector 136",
+      "price": 320000000,
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "photos": []
+    },
+    {
+      "ref": "T-3071",
+      "title": "IT/ITES Building for Sale in Noida",
+      "type": "it-ites",
+      "locality": "Sector 135",
+      "area": "sector-135-noida",
+      "price": 1000000000,
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "photos": []
+    },
+    {
+      "ref": "T-3070",
+      "title": "IT/ITES Commercial Building for Sale",
+      "type": "it-ites",
+      "locality": "Sector 135",
+      "area": "sector-135-noida",
+      "price": 1330000000,
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "photos": []
+    },
+    {
+      "ref": "T-3065",
+      "title": "IT Commercial Building for Sale in Noida",
+      "type": "it-ites",
+      "locality": "Sector 135",
+      "area": "sector-135-noida",
+      "price": 500000000,
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "photos": []
+    },
+    {
+      "ref": "T-3063",
+      "title": "IT/ITES Commercial Building for Sale",
+      "type": "it-ites",
+      "locality": "Sector 136",
+      "price": 490000000,
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "photos": []
+    }
+  ]
+}

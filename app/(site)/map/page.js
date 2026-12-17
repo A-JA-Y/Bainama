@@ -7,7 +7,7 @@ import { getSearchIndex } from "@/lib/search-index";
 import { pageMetadata } from "@/lib/seo";
 
 const TITLE = "Map view: every property on the map";
-const DESCRIPTION = "All projects and verified listings on Bainama on one map, with prices on the pins. Zoom into a city or sector and select a pin to open the property.";
+const DESCRIPTION = "All projects and listings on Bainama on one map, with prices on the pins. Zoom into a city or sector and select a pin to open the property.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/map" });
 export const revalidate = 600;

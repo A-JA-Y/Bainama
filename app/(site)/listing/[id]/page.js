@@ -236,10 +236,16 @@ export default async function ListingPage({ params }) {
                 <p className="p-minor" style={{ marginTop: 12 }}>
                   {listing.dateVerified ? (
                     <>
-                      <CalendarCheck size={14} aria-hidden="true" /> Facts recorded at our site visit on {formatDate(listing.dateVerified)}.{" "}
+                      <CalendarCheck size={16} aria-hidden="true" style={{ display: "inline", verticalAlign: "-2px" }} /> Facts recorded at our
+                      site visit on {formatDate(listing.dateVerified)}. Confirm dues, the lease deed and permissions with the authority before you
+                      pay.
                     </>
-                  ) : null}
-                  Confirm dues, the lease deed and permissions with the authority before you pay.
+                  ) : (
+                    <>
+                      Our team has not visited this property yet. Confirm these facts at your own visit, and the dues, lease deed and permissions
+                      with the authority, before you pay.
+                    </>
+                  )}
                 </p>
               </div>
             </section>

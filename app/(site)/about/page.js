@@ -11,7 +11,7 @@ import { getSettings } from "@/lib/settings";
 
 const TITLE = "About Bainama";
 const DESCRIPTION =
-  "Bainama helps buyers and businesses find property in Noida, Greater Noida and on the Yamuna Expressway: factories, warehouses, offices, plots and new residential projects, checked before they are listed.";
+  "Bainama helps buyers and businesses find property in Noida, Greater Noida and on the Yamuna Expressway: factories, warehouses, offices, plots and new residential projects. Each page shows what we have checked, and when.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/about" });
 
@@ -45,7 +45,7 @@ export default async function AboutPage() {
             <h2>How we work</h2>
             <ul>
               <li>One advisor stays with you from the first call to the registry.</li>
-              <li>Commercial listings are inspected in person before they go online, and carry the date they were verified.</li>
+              <li>A commercial listing carries the date we inspected it in person. One without that date has not been visited yet.</li>
               <li>Prices carry the date they were recorded; we do not estimate prices a developer has not published.</li>
               <li>Leased and sold property is marked for 30 days, then taken down.</li>
             </ul>

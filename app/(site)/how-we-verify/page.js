@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/seo";
 
 const TITLE = "How we verify property on Bainama";
 const DESCRIPTION =
-  "What Bainama checks before a listing or project goes online: site visits and recorded facts for commercial property, RERA numbers and dated prices for new projects, and what happens when a property is leased or sold.";
+  "What Bainama checks and how each check shows on a page: site visits and the verified date for commercial property, RERA numbers and dated prices for new projects, and what happens when a property is leased or sold.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/how-we-verify" });
 
@@ -15,10 +15,10 @@ export default function HowWeVerifyPage() {
       <section className="section section--tight">
         <div className="container content-grid">
           <div className="prose">
-            <h2 style={{ marginTop: 0 }}>Commercial listings: inspected in person</h2>
+            <h2 style={{ marginTop: 0 }}>Commercial listings: verified at a site visit</h2>
             <p>
-              Every factory, warehouse, shed, office, shop and plot on Bainama is visited by our team before it is published. At the visit we
-              record the facts buyers and tenants ask about first, and the date of the visit is shown on the listing as “verified”.
+              When our team visits a factory, warehouse, shed, office, shop or plot, we record the facts buyers and tenants ask about first.
+              The listing then shows the date of that visit as “verified”.
             </p>
             <ol className="steps">
               <li>Property type, deal (sale, rent or pre-leased) and the exact area or sector.</li>
@@ -28,6 +28,10 @@ export default function HowWeVerifyPage() {
               <li>An estimate of the authority&apos;s transfer charges, and whether the building has a fire NOC.</li>
               <li>The asking price or rent, and our own photographs of the property.</li>
             </ol>
+            <p>
+              A listing with no verified date has not been visited by our team yet. Its details and photographs are as we received them, so
+              confirm them at your own site visit before you decide.
+            </p>
             <p>
               When a property is leased or sold we mark it on its page straight away. The page stays up for 30 days so that anyone who saved it can
               see what happened, and then it is removed and redirects to the area page, where you can see what is still available.

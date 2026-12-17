@@ -20,7 +20,7 @@ export default function ListYourPropertyPage() {
           <div className="card">
             <h2>Tell us about the property</h2>
             <p className="muted small" style={{ margin: "6px 0 16px" }}>
-              We will call you to arrange a visit. A listing goes online only after our team has seen the property and recorded its details.
+              We will call you to arrange a visit. Once our team has seen the property and recorded its details, the listing shows the date we verified it.
             </p>
             <LeadForm
               source="list-property"

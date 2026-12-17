@@ -25,11 +25,11 @@ export const HUBS = [
     photo: "sector-62-offices",
     source: { kind: "listings", types: COMMERCIAL, deals: ["sale", "rent", "pre-leased"], cities: NOIDA },
     intro:
-      "Bainama lists offices, coworking seats, shops and pre-leased commercial property in Noida that our team has inspected in person. Every listing shows the covered area, the authority that leased the land, the years left on the lease and the date we last verified it, so you can shortlist before you travel.",
+      "Bainama lists offices, coworking seats, shops and pre-leased commercial property in Noida. Each listing shows the size, the price or rent and the location, so you can shortlist before you travel. Once our team has inspected a property in person, its listing also shows the date we verified it.",
     faqs: [
       {
         q: "Is commercial property in Noida freehold or leasehold?",
-        a: "Almost all land in Noida is allotted by the Noida Authority on a long lease, so buyers acquire leasehold rights rather than freehold ownership. Each Bainama listing shows the allotting authority and, where we could verify it, the years left on the lease.",
+        a: "Almost all land in Noida is allotted by the Noida Authority on a long lease, so buyers acquire leasehold rights rather than freehold ownership. Where we have them, a Bainama listing shows the allotting authority and the years left on the lease.",
       },
       {
         q: "What should I check before buying an office or shop in Noida?",
@@ -41,7 +41,7 @@ export const HUBS = [
       },
       {
         q: "How current are the prices and rents?",
-        a: "Every listing carries the date we last verified it. When a property is leased or sold we mark it for 30 days and then take it down, so the list only shows space that is actually available.",
+        a: "A listing our team has inspected carries the date we verified it. One without a date has not been checked by us yet, so confirm the price or rent before you plan a visit. When a property is leased or sold we mark it for 30 days and then take it down.",
       },
       {
         q: "Is GST charged on commercial rent?",
@@ -59,7 +59,7 @@ export const HUBS = [
         when: "Launch",
         source: { kind: "listings", types: ["coworking"], deals: ["rent"], cities: NOIDA },
         intro:
-          "Coworking desks, cabins and managed offices in Noida that Bainama has visited, with the seat count, the monthly price per seat and what the price includes. Most operators cluster in Sector 62, Sector 63 and the expressway sectors.",
+          "Coworking desks, cabins and managed offices in Noida, with the seat count, the monthly price per seat and what the price includes where we have them. Most operators cluster in Sector 62, Sector 63 and the expressway sectors.",
         faqs: [
           {
             q: "What does a coworking seat in Noida usually include?",
@@ -85,11 +85,11 @@ export const HUBS = [
         when: "Launch",
         source: { kind: "listings", types: ["office", "it-ites"], deals: ["sale", "rent", "pre-leased"], cities: NOIDA },
         intro:
-          "Office space for rent and sale in Noida, inspected by Bainama: carpet and covered area, floor, power backup, parking and the lease terms the owner expects. Sector 62, Sector 63 and the expressway sectors hold most of the stock.",
+          "Office space for rent and sale in Noida, with the area and the asking price or rent on each listing, and the date we verified it once our team has inspected it. Sector 62, Sector 63 and the expressway sectors hold most of the stock.",
         faqs: [
           {
             q: "What lease terms are common for offices in Noida?",
-            a: "Commercial leases usually include a security deposit, a lock-in period and a periodic rent escalation. These are negotiated per deal; we record the owner's expectations on each listing.",
+            a: "Commercial leases usually include a security deposit, a lock-in period and a periodic rent escalation. These are negotiated per deal; where we know the owner's expectations, we note them on the listing.",
           },
           {
             q: "Should I rent a furnished or bare-shell office?",
@@ -179,7 +179,7 @@ export const HUBS = [
     photo: "industrial-shed",
     source: { kind: "listings", types: FACTORY, deals: ["sale"], cities: NOIDA },
     intro:
-      "Factories for sale in Noida with the facts manufacturers ask for first: plot and covered area, sanctioned power load in kVA, floor height, building age, fire NOC status and the years left on the industrial lease. Every listing was inspected by Bainama and shows the date it was verified.",
+      "Factories for sale in Noida with the facts manufacturers ask for first: the plot or covered area, the price and the location. Once our team has inspected a factory, its listing also shows the date we verified it and what we recorded: sanctioned power load in kVA, floor height, building age, fire NOC status and the years left on the industrial lease.",
     faqs: [
       {
         q: "How does a factory sale work in Noida?",
@@ -213,11 +213,11 @@ export const HUBS = [
         when: "Launch",
         source: { kind: "listings", types: FACTORY, deals: ["rent"], cities: NOIDA },
         intro:
-          "Factories and industrial sheds for rent in Noida with monthly rent, covered area, power load, floor height and loading access, all checked at a site visit. Renting is the faster route for most MSMEs because it avoids the authority transfer process.",
+          "Factories and industrial sheds for rent in Noida, with the rent and the area on each listing. Once our team has made a site visit, the listing also shows the power load, floor height and loading access we recorded. Renting is the faster route for most MSMEs because it avoids the authority transfer process.",
         faqs: [
           {
             q: "What deposit do factory owners in Noida ask for?",
-            a: "Most ask for a refundable security deposit of a few months' rent plus the first month in advance; the exact figure is negotiated and recorded on the listing.",
+            a: "Most ask for a refundable security deposit of a few months' rent plus the first month in advance; the exact figure is negotiated, and shown on the listing when we know it.",
           },
           {
             q: "Do I need the authority's permission to rent a factory?",
@@ -235,7 +235,7 @@ export const HUBS = [
         when: "Launch",
         source: { kind: "listings", types: FACTORY, deals: ["rent"], cities: GREATER_NOIDA },
         intro:
-          "Factories and sheds for rent in Greater Noida's industrial areas (Ecotech, Kasna and Surajpur), with the rent, area, power load and floor height verified on site.",
+          "Factories and sheds for rent in Greater Noida's industrial areas (Ecotech, Kasna and Surajpur), with the rent and area on each listing. A listing shows the date we verified it once our team has visited.",
         faqs: [
           {
             q: "Which Greater Noida areas have the most factories for rent?",
@@ -276,7 +276,7 @@ export const HUBS = [
     photo: "logistics-warehouse",
     source: { kind: "listings", types: ["warehouse"], deals: ["rent"], cities: NOIDA },
     intro:
-      "Warehouses and godowns for rent in Noida, checked by Bainama for covered area, clear height, loading docks, truck access, power and fire NOC. Each listing shows the monthly rent and the date we last verified it.",
+      "Warehouses and godowns for rent in Noida, with the rent and the area on each listing. Once our team has inspected a warehouse, its listing also shows the date we verified it and what we recorded: clear height, loading docks, truck access, power and fire NOC.",
     faqs: [
       {
         q: "What should a warehouse listing tell me?",
@@ -288,11 +288,11 @@ export const HUBS = [
       },
       {
         q: "Do warehouse rents include maintenance?",
-        a: "Usually not. Ask about maintenance charges, electricity, security and who pays property tax; we note the owner's terms on each listing.",
+        a: "Usually not. Ask about maintenance charges, electricity, security and who pays property tax; where we know the owner's terms, we note them on the listing.",
       },
       {
         q: "Can I get a small warehouse?",
-        a: "Yes. Our small-warehouse page lists compact godowns for MSMEs and e-commerce sellers once we have three or more verified units.",
+        a: "Yes. Our small-warehouse page lists compact godowns for MSMEs and e-commerce sellers once we have three or more units listed.",
       },
     ],
     spokes: [
@@ -307,7 +307,7 @@ export const HUBS = [
         gate: "listings3",
         source: { kind: "listings", types: ["warehouse"], deals: ["rent"], cities: NOIDA, maxCoveredAreaSqm: 1000 },
         intro:
-          "Compact warehouses and godowns in Noida (up to about 1,000 sq m covered) for MSMEs, distributors and online sellers, with rent and loading access verified.",
+          "Compact warehouses and godowns in Noida (up to about 1,000 sq m covered) for MSMEs, distributors and online sellers, with the rent and area on each listing.",
         faqs: [
           {
             q: "What counts as a small warehouse?",
@@ -324,7 +324,7 @@ export const HUBS = [
         kd: null,
         when: "Days 1-30",
         source: { kind: "listings", types: ["warehouse"], deals: ["rent"], cities: GREATER_NOIDA },
-        intro: "Warehouses for rent in Greater Noida, verified for area, clear height, docks and truck access.",
+        intro: "Warehouses for rent in Greater Noida, with the rent and area on each listing, and the date we verified it once our team has visited.",
         faqs: [
           {
             q: "Why look for a warehouse in Greater Noida?",
@@ -396,7 +396,7 @@ export const HUBS = [
         gate: "plots",
         source: { kind: "listings", types: ["plot"], deals: ["sale"], cities: NOIDA, projectTypes: ["Plots"] },
         intro:
-          "Residential plots for sale in Noida's sectors, mostly on resale from Noida Authority allottees, with the lease details and transfer steps verified.",
+          "Residential plots for sale in Noida's sectors, mostly on resale from Noida Authority allottees, with the lease details shown where we have them.",
         faqs: [
           {
             q: "Can I still buy a plot from the Noida Authority?",

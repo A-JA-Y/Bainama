@@ -245,7 +245,7 @@ export default function SearchExplorer({ items, vocab, initial, aiEnabled = fals
               {!ranking.active ? plural(ranking.total, "property", "properties") : ranking.closest ? "No exact match" : plural(matches, "match", "matches")}
               <small>
                 {!ranking.active
-                  ? "New projects and verified listings on Bainama"
+                  ? "New projects and listings on Bainama"
                   : ranking.closest
                     ? matches
                       ? "Closest below"

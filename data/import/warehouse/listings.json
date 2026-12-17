@@ -1,0 +1,625 @@
+{
+  "name": "Warehouses for sale and for rent or lease",
+  "note": "Imported once into the database by `npm run import:listings`. After that the listings are edited in the admin, not here.",
+  "defaults": {
+    "status": "live",
+    "dateVerified": "",
+    "possession": ""
+  },
+  "listings": [
+    {
+      "ref": "Y-137",
+      "title": "Premium RCC and Warehouse in Sector 80 Noida",
+      "type": "warehouse",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 5100,
+      "plotAreaUnit": "sqm",
+      "price": 484500000,
+      "photos": [
+        "y-137-01.webp",
+        "y-137-02.webp",
+        "y-137-03.webp"
+      ]
+    },
+    {
+      "ref": "V-310",
+      "title": "Industrial Warehouse for Lease in Noida Phase 2 | 80,000 Sq. Ft.",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Phase 2",
+      "area": "noida-phase-2",
+      "coveredArea": 80000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 50,
+      "photos": [
+        "v-310-01.webp",
+        "v-310-02.webp",
+        "v-310-03.webp"
+      ]
+    },
+    {
+      "ref": "V-309",
+      "title": "Industrial Warehouse/Factory for Lease in Ecotech 1 Extension 1, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 35,
+      "photos": [
+        "v-309-01.webp",
+        "v-309-02.webp",
+        "v-309-01.webp"
+      ]
+    },
+    {
+      "ref": "V-308",
+      "title": "Buy an Industrial Warehouse in Ecotech 11 Greater Noida – 1,000 Sq. Mtr.",
+      "type": "warehouse",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 80000000,
+      "photos": [
+        "v-308-01.webp",
+        "v-308-02.webp",
+        "v-308-03.webp"
+      ]
+    },
+    {
+      "ref": "V-307",
+      "title": "Industrial Warehouse for Sale in Ecotech 11, Greater Noida | 2,000 Sq. Mtr.",
+      "type": "warehouse",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "price": 145000000,
+      "photos": [
+        "v-307-01.webp",
+        "v-307-02.webp",
+        "v-307-03.webp"
+      ]
+    },
+    {
+      "ref": "T-001",
+      "title": "Industrial Warehouse for Rent in Sector 80, Noida – 974 sq. mtr.",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 974,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 270000,
+      "photos": [
+        "t-001-01.webp",
+        "t-001-02.webp",
+        "t-001-03.webp"
+      ]
+    },
+    {
+      "ref": "V-306",
+      "title": "Industrial Warehouse for Sale in Ecotech 11, Greater Noida",
+      "type": "warehouse",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "price": 130000000,
+      "photos": [
+        "v-306-01.webp",
+        "v-306-02.webp",
+        "v-306-03.webp"
+      ]
+    },
+    {
+      "ref": "V-303",
+      "title": "Warehouse for Lease in Site 5, Greater Noida | 75,000 Sq. Ft.",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Site 5",
+      "coveredArea": 75000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-303-01.webp",
+        "v-303-02.webp",
+        "v-303-03.webp"
+      ]
+    },
+    {
+      "ref": "V-302",
+      "title": "Industrial Warehouse for Rent in Ecotech 3, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "coveredArea": 16000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 35,
+      "photos": [
+        "v-302-01.webp",
+        "v-302-02.webp",
+        "v-307-02.webp"
+      ]
+    },
+    {
+      "ref": "V-301",
+      "title": "Warehouse for Lease in Dhoom Manikpur, Dadri | 2,200 Sq. mtr.",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Dadri",
+      "locality": "Dhoom Manikpur",
+      "plotArea": 2200,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-301-01.webp",
+        "v-301-02.webp",
+        "v-301-03.webp"
+      ]
+    },
+    {
+      "ref": "V-298",
+      "title": "Industrial Warehouse for Lease in Ecotech 1 Extension, Greater Noida | 4,000 Sq. Mtr.",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-298-01.webp",
+        "v-298-02.webp",
+        "v-298-03.webp"
+      ]
+    },
+    {
+      "ref": "V-297",
+      "title": "4,000 sq. mtr. Warehouse for Lease in Ecotech 1 Extension, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-297-01.webp",
+        "v-297-02.webp",
+        "v-297-03.webp"
+      ]
+    },
+    {
+      "ref": "V-296",
+      "title": "Industrial Warehouse for Rent in Ecotech 11, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 3000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-296-01.webp",
+        "v-296-02.webp",
+        "v-296-03.webp"
+      ]
+    },
+    {
+      "ref": "V-295",
+      "title": "Storage and Distribution Warehouse for Rent in Ecotech 16, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 16",
+      "plotArea": 2100,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 40,
+      "photos": [
+        "v-295-01.webp",
+        "v-295-02.webp",
+        "v-295-03.webp"
+      ]
+    },
+    {
+      "ref": "V-294",
+      "title": "Large-Scale Warehouse for Lease in Ecotech 10, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 10",
+      "plotArea": 10000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-294-01.webp",
+        "v-294-02.webp",
+        "v-294-03.webp"
+      ]
+    },
+    {
+      "ref": "V-293",
+      "title": "Large Warehouse on a 5,000 Sq. Mtr. Plot in Sector 151, Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 151",
+      "plotArea": 5000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-293-01.webp",
+        "v-293-02.webp",
+        "v-293-03.webp"
+      ]
+    },
+    {
+      "ref": "V-292",
+      "title": "Multi-Level Warehouse Property in Ecotech 6, Greater Noida – 4,000 Sq. Mtr.",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 6",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-292-01.webp",
+        "v-292-02.webp",
+        "v-292-03.webp"
+      ]
+    },
+    {
+      "ref": "V-291",
+      "title": "Large-Scale Warehouse Rental in Ecotech 11, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-291-01.webp",
+        "v-297-02.webp",
+        "v-297-03.webp"
+      ]
+    },
+    {
+      "ref": "V-290",
+      "title": "4,000 Sq. Mtr. Warehouse for Lease in Ecotech 11, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-290-01.webp",
+        "v-290-02.webp",
+        "v-290-03.webp"
+      ]
+    },
+    {
+      "ref": "Y-132",
+      "title": "Premium Industrial Warehouse for Sale in Sector 151, Noida",
+      "type": "warehouse",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 151",
+      "plotArea": 5000,
+      "plotAreaUnit": "sqm",
+      "price": 650000000,
+      "photos": [
+        "y-132-01.webp",
+        "y-132-02.webp",
+        "y-132-02.webp"
+      ]
+    },
+    {
+      "ref": "V-289",
+      "title": "Large Warehouse for Rent in Ecotech 11, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 3000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-289-01.webp",
+        "v-289-02.webp",
+        "v-289-03.webp"
+      ]
+    },
+    {
+      "ref": "V-278",
+      "title": "5,000 Sq. Mtr. Warehouse for Rent in Ecotech 1 Extension, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 5000,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 780000,
+      "photos": [
+        "v-278-01.webp",
+        "v-278-02.webp",
+        "v-278-03.webp"
+      ]
+    },
+    {
+      "ref": "V-277",
+      "title": "15,000 Sq. Mtr. Warehouse for Rent in Ecotech 1 Extension 1, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "plotArea": 15000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-277-01.webp",
+        "v-277-02.webp",
+        "v-277-03.webp",
+        "v-277-04.webp"
+      ]
+    },
+    {
+      "ref": "Y-115",
+      "title": "Prime 3200 Sq.Mtr. Industrial Warehouse in Sector 140",
+      "type": "warehouse",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 140",
+      "plotArea": 3200,
+      "plotAreaUnit": "sqm",
+      "price": 540000000,
+      "photos": [
+        "y-115-01.webp",
+        "y-115-02.webp",
+        "y-115-03.webp"
+      ]
+    },
+    {
+      "ref": "Y-100",
+      "title": "Premium Industrial Warehouse for Sale in Sector 80, Noida",
+      "type": "warehouse",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 3000,
+      "plotAreaUnit": "sqm",
+      "price": 350000000,
+      "photos": [
+        "y-100-01.webp",
+        "y-100-02.webp",
+        "y-100-03.webp"
+      ]
+    },
+    {
+      "ref": "V-245",
+      "title": "Warehouse for Rent in Ecotech 16, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 16",
+      "coveredArea": 16000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 40,
+      "photos": [
+        "v-245-01.webp",
+        "v-245-02.webp",
+        "v-295-03.webp",
+        "v-295-02.webp"
+      ]
+    },
+    {
+      "ref": "V-129",
+      "title": "30,000 Sq. Ft. Warehouse for Lease in Ecotech 11, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "coveredArea": 30000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-129-01.webp",
+        "v-129-02.webp",
+        "v-129-03.webp",
+        "v-129-04.webp"
+      ]
+    },
+    {
+      "ref": "V-128",
+      "title": "55,000 Sq. Ft. Warehouse for Lease in Ecotech 11, Greater Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "coveredArea": 55000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 32,
+      "photos": [
+        "v-128-01.webp",
+        "v-128-02.webp",
+        "v-128-03.webp",
+        "v-128-04.webp"
+      ]
+    },
+    {
+      "ref": "V-102",
+      "title": "Grade-A Warehouse for Lease in Dhoom Manikpur, Dadri | 60,000 Sq. Ft.",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Dadri",
+      "locality": "Dhoom Manikpur",
+      "coveredArea": 60000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-102-01.webp",
+        "v-102-02.webp",
+        "v-102-03.webp",
+        "v-102-04.webp",
+        "v-102-05.webp"
+      ]
+    },
+    {
+      "ref": "V-101",
+      "title": "Grade-A Warehouse for Lease in Dhoom Manikpur, Dadri | 80,000 Sq. Ft. Ready Facility",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Dadri",
+      "locality": "Dhoom Manikpur",
+      "coveredArea": 80000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 28,
+      "photos": [
+        "v-101-01.webp",
+        "v-101-02.webp",
+        "v-101-03.webp",
+        "v-101-04.webp",
+        "v-101-05.webp",
+        "v-101-06.webp"
+      ]
+    },
+    {
+      "ref": "V-099",
+      "title": "Warehouse for Lease in Ecotech 6, Greater Noida | 14,000 Sq. Ft. Industrial Space",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 6",
+      "coveredArea": 14000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 35,
+      "photos": [
+        "v-099-01.webp",
+        "v-099-02.webp",
+        "v-099-03.webp",
+        "v-099-04.webp"
+      ]
+    },
+    {
+      "ref": "V-098",
+      "title": "Warehouse for Lease in Ecotech 16, Greater Noida | 40,000 Sq. Ft.",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 16",
+      "coveredArea": 40000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 34,
+      "photos": [
+        "v-098-01.webp",
+        "v-098-02.webp",
+        "v-098-03.webp",
+        "v-098-04.webp"
+      ]
+    },
+    {
+      "ref": "V-097",
+      "title": "Industrial Shed for Lease in Ecotech 1 Extension | 60,000 Sq. Ft. Warehouse",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "coveredArea": 60000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 32,
+      "photos": [
+        "v-097-01.webp",
+        "v-097-02.webp",
+        "v-097-03.webp",
+        "v-097-04.webp",
+        "v-097-05.webp",
+        "v-097-06.webp"
+      ]
+    },
+    {
+      "ref": "V-096",
+      "title": "Grade-A Warehouse for Lease in Dhoom Manikpur, Dadri | 2,30,000 Sq. Ft.",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Dadri",
+      "locality": "Dhoom Manikpur",
+      "coveredArea": 230000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-096-01.webp",
+        "v-096-02.webp",
+        "v-096-03.webp"
+      ]
+    },
+    {
+      "ref": "V-095",
+      "title": "Grade-A Warehouse for Lease in Faridabad | 3,01,100 sq. ft. Ready Facility",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "locality": "Sohna-Ballabgarh Road",
+      "coveredArea": 301100,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 24,
+      "photos": [
+        "v-095-01.webp",
+        "v-095-02.webp",
+        "v-095-03.webp",
+        "v-095-04.webp",
+        "v-095-05.webp",
+        "v-095-06.webp",
+        "v-095-07.webp",
+        "v-095-08.webp"
+      ]
+    },
+    {
+      "ref": "H-007",
+      "title": "Industrial Warehouse for Lease in Noida",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 68",
+      "address": "A Block, Sector 68",
+      "coveredArea": 6000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 250000,
+      "photos": [
+        "h-007-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3014",
+      "title": "Warehouse with Dock – Ecotech II",
+      "type": "warehouse",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "coveredArea": 16000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 430000,
+      "photos": [
+        "t-3014-01.webp"
+      ]
+    }
+  ]
+}

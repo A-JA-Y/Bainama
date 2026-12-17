@@ -4,6 +4,12 @@ on:
     branches: ["main"]
   workflow_dispatch:
 
+# One deploy at a time. Two at once would build in the same folder on the server,
+# and could import the same listing twice.
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -30,6 +36,11 @@ jobs:
           password: ${{ secrets.SERVER_SSH_KEY }}
           port: ${{ secrets.SERVER_PORT }}
           script_stop: true
+          # The first listing import uploads about 1,100 photos; the default limit is 10 minutes.
+          command_timeout: 30m
+          # The last line brings the listing bundles in data/import/ into MongoDB and the image storage.
+          # A listing is imported once, so on later deploys it takes a second or two. The site is already
+          # up by then: a failed import is reported in the log but does not fail the deploy.
           script: |
             set -e
             echo "Node: $(node -v)"
@@ -41,3 +52,4 @@ jobs:
             pm2 delete bainama || true
             pm2 start npm --name "bainama" -- run start
             pm2 save
+            npm run import:listings || echo "Listing import did not finish. Run it on the server: npm run import:listings"

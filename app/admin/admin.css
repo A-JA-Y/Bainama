@@ -347,6 +347,95 @@
   gap: 8px;
 }
 
+/* One choice out of a few, as a row of buttons (the listing form's Segment and Buy / Rent choices). */
+.a-pick {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.a-pick > legend {
+  margin-bottom: 6px;
+  padding: 0;
+}
+
+.a-pick__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.a-pick__option {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 16px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.a-pick__option:hover {
+  border-color: var(--brand-600);
+}
+
+.a-pick__option.is-on {
+  border-color: var(--brand-800);
+  background: var(--brand-800);
+  color: #fff;
+}
+
+.a-pick__option:focus-within {
+  outline: 2px solid var(--brand-200);
+  outline-offset: 2px;
+}
+
+.a-root .a-pick__option input {
+  position: absolute;
+  width: 1px !important;
+  height: 1px;
+  min-height: 0 !important;
+  margin: 0;
+  padding: 0 !important;
+  border: 0 !important;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* A line of the form that states something instead of asking for it. */
+.a-static {
+  color: var(--ink-2);
+  font-size: 0.92rem;
+}
+
+.a-filed {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 10px;
+  padding: 10px 14px;
+  border: 1px dashed var(--line-2);
+  border-radius: 10px;
+  background: #fafbfb;
+  font-size: 0.92rem;
+}
+
+.a-filed > span {
+  color: var(--muted);
+}
+
+.a-filed code {
+  color: var(--muted);
+  font-size: 0.8rem;
+  word-break: break-all;
+}
+
 .a-inline-input {
   flex: 1 1 220px;
   width: auto !important;
@@ -529,6 +618,69 @@
 .a-toolbar select {
   width: auto !important;
   min-width: 220px;
+}
+
+/* Tabs over a table: one per segment, each with its count. */
+.a-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.a-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 6px 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.a-tab span {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.a-tab:hover {
+  border-color: var(--brand-600);
+}
+
+.a-tab.is-on {
+  border-color: var(--brand-800);
+  background: var(--brand-800);
+  color: #fff;
+}
+
+.a-tab.is-on span {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.a-toolbar .a-search {
+  flex: 1 1 320px;
+  max-width: 460px;
+}
+
+.a-nowrap {
+  white-space: nowrap;
+}
+
+.a-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 12px;
+  font-size: 0.88rem;
 }
 
 .a-table-wrap {

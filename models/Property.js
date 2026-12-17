@@ -6,12 +6,14 @@ import {
   FURNISHINGS,
   LISTING_CITIES,
   LISTING_DEALS,
+  LISTING_SEGMENTS,
   LISTING_STATUSES,
   LISTING_TYPES,
   OWNERSHIPS,
   POSSESSION_STATUSES,
   PROPERTY_GROUPS,
   groupOf,
+  segmentOf,
   toSqm,
 } from "@/lib/listing-schema";
 
@@ -40,13 +42,18 @@ const PropertySchema = new Schema(
   {
     // Public number used in the page address (/listing/1001-factory-ecotech-3). Never reused.
     listingId: { type: Number, required: true, unique: true },
+    // The team's own reference for the property (e.g. "W-008"). Not shown on the site.
+    refCode: { type: String, trim: true, maxlength: 40, default: "", index: true },
 
     // Basic info
     title: { type: String, trim: true, maxlength: 120, default: "" }, // empty = generated title
     description: { type: String, trim: true, maxlength: 4000, default: "" },
 
-    // What it is: propertyType is the broad class, category the specific kind (see lib/listing-schema.js).
+    // What it is: category is the specific kind and purpose the deal (see lib/listing-schema.js).
+    // propertyType (the broad class) and segment (its place in the site structure: commercial,
+    // industrial, warehouse, preleased...) are worked out from those two before every save.
     propertyType: { type: String, enum: values(PROPERTY_GROUPS), required: true, index: true },
+    segment: { type: String, enum: values(LISTING_SEGMENTS), index: true },
     category: { type: String, enum: values(LISTING_TYPES), required: true, index: true },
     purpose: { type: String, enum: values(LISTING_DEALS), required: true, index: true },
 
@@ -62,12 +69,22 @@ const PropertySchema = new Schema(
       coordinates: { lat: { type: Number, min: -90, max: 90 }, lng: { type: Number, min: -180, max: 180 } },
     },
 
-    // Pricing. For rent, `price` is the monthly rent.
+    // Pricing. For rent, `price` is the monthly rent, and rentPerSqft the rate when the rent
+    // is quoted per sq ft a month instead of (or as well as) a total.
     price: { type: Number, min: 0, index: true },
+    rentPerSqft: { type: Number, min: 0 },
     priceNegotiable: { type: Boolean, default: false },
     priceNote: { type: String, trim: true, maxlength: 160, default: "" },
     maintenanceMonthly: { type: Number, min: 0 },
     securityDeposit: { type: Number, min: 0 },
+
+    // Preleased only: the sitting tenant and the lease the buyer takes over.
+    tenancy: {
+      tenant: { type: String, trim: true, maxlength: 120, default: "" }, // "Private bank", "IT company"
+      rentMonthly: { type: Number, min: 0 },
+      term: { type: String, trim: true, maxlength: 120, default: "" }, // "9 years from 2023, lock-in 3 years"
+      escalation: { type: String, trim: true, maxlength: 120, default: "" }, // "15% every 3 years"
+    },
 
     // Size
     area: { plot: AreaSchema, covered: AreaSchema },
@@ -84,7 +101,7 @@ const PropertySchema = new Schema(
     parking: { covered: { type: Number, min: 0, max: 500 }, open: { type: Number, min: 0, max: 500 } },
 
     // Building, tenure and approvals (commercial, industrial, plots)
-    propertyStatus: { type: String, enum: values(POSSESSION_STATUSES), default: "ready_to_move" },
+    propertyStatus: { type: String, enum: values(POSSESSION_STATUSES), default: "ready_to_move" }, // "" = not stated
     possessionDate: { type: String, trim: true, maxlength: 40, default: "" }, // "Dec 2027"
     buildingAgeYears: { type: Number, min: 0, max: 200 },
     ownership: { type: String, enum: [...values(OWNERSHIPS), ""], default: "" },
@@ -128,6 +145,7 @@ const PropertySchema = new Schema(
 // Keep the derived fields honest whatever the caller sends.
 PropertySchema.pre("validate", function derive() {
   this.propertyType = groupOf(this.category);
+  this.segment = segmentOf({ type: this.category, deal: this.purpose });
   for (const key of ["plot", "covered"]) {
     const area = this.area?.[key];
     if (area?.value) area.sqm = toSqm(area.value, area.unit);
@@ -139,6 +157,7 @@ PropertySchema.pre("validate", function derive() {
 
 // The listing pages' common queries.
 PropertySchema.index({ status: 1, category: 1, purpose: 1, "location.city": 1 });
+PropertySchema.index({ status: 1, segment: 1, purpose: 1, "location.city": 1 });
 PropertySchema.index({ status: 1, "location.area": 1 });
 PropertySchema.index({ status: 1, propertyType: 1, price: 1 });
 

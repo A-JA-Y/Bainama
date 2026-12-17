@@ -19,12 +19,20 @@ import {
   closedListingTarget,
   dealLabel,
   isClosedPastGrace,
-  listingHub,
+  listingBrowsePath,
+  listingLocation,
   listingPath,
   listingPrice,
   listingRatePerSqm,
+  listingSection,
   listingTitle,
+  listingYield,
+  rentRateLabel,
+  segmentInfo,
+  segmentOf,
+  segmentTypeOf,
   typeLabel,
+  typePlural,
 } from "@/lib/listing-schema";
 import { getListing } from "@/lib/listings";
 import { pageMetadata } from "@/lib/seo";
@@ -45,6 +53,16 @@ function parseId(value) {
   return match ? Number(match[1]) : null;
 }
 
+const lowerFirst = (text) => (/^[A-Z][a-z]/.test(text) ? text[0].toLowerCase() + text.slice(1) : text);
+
+/** What the listing's own list holds: "office spaces for sale", "warehouses for rent or lease", "preleased properties". */
+function moreOf(listing, segment) {
+  const typed = segment.types.length > 1 ? segmentTypeOf(segment, listing) : "";
+  const what = lowerFirst(typed ? typePlural(typed) : segment.nounPlural);
+  if (segment.value === "preleased") return typed ? `preleased ${what}` : what;
+  return `${what} ${listing.deal === "rent" ? "for rent or lease" : "for sale"}`;
+}
+
 async function load(param) {
   const id = parseId(param);
   const listing = id ? await getListing(id) : null;
@@ -58,9 +76,10 @@ export async function generateMetadata({ params }) {
   const area = getArea(listing.area);
   const title = listingTitle(listing, area?.name);
   const size = listing.coveredAreaSqm ? `${formatNumber(listing.coveredAreaSqm)} sq m covered` : `${formatNumber(listing.plotAreaSqm)} sq m plot`;
+  const verified = listing.dateVerified ? ` Verified by Bainama on ${formatDate(listing.dateVerified)}.` : "";
   return pageMetadata({
     title,
-    description: `${title}: ${size}, ${listingPrice(listing)}. Verified by Bainama on ${formatDate(listing.dateVerified)}.`,
+    description: `${title}: ${size}, ${listingPrice(listing)}, ${listingLocation(listing, area?.name)}.${verified}`,
     path: listingPath(listing),
     image: listing.photos?.[0]?.src,
     robots: listing.status === "live" ? undefined : { index: false, follow: true },
@@ -76,17 +95,22 @@ export default async function ListingPage({ params }) {
   if (`/listing/${id}` !== canonical) permanentRedirect(canonical);
 
   const area = getArea(listing.area);
-  const hub = listingHub(listing.type);
+  const section = listingSection(listing);
+  const segment = segmentInfo(segmentOf(listing));
+  const browsePath = listingBrowsePath(listing);
   const title = listingTitle(listing, area?.name);
-  const location = [listing.locality, area?.name, listing.city].filter(Boolean).join(", ");
+  const location = listingLocation(listing, area?.name);
+  const rentalYield = listingYield(listing);
   const authority = AUTHORITIES.find((item) => item.value === listing.authority)?.label;
   const rate = listingRatePerSqm(listing);
   const closed = listing.status !== "live";
+  // The map shows a neighbourhood, so it is drawn only for a listing filed under one of the area pages.
   const centre = listingCoords(listing);
   const graceEnds = closed && listing.statusChangedAt ? new Date(new Date(listing.statusChangedAt).getTime() + CLOSED_LISTING_GRACE_DAYS * 86400000) : null;
   const images = (listing.photos || []).map((photo, index) => ({ src: photo.src, alt: photo.alt || `${title}, photo ${index + 1}` }));
-  const yesNo = { yes: "Yes", no: "No", unknown: "Not confirmed" };
-  const labelOf = (items, value) => items.find((item) => item.value === value)?.label || "";
+  // A fact that was never recorded is left out of the table rather than shown as "not known".
+  const yesNo = { yes: "Yes", no: "No" };
+  const labelOf = (items, value) => (value ? items.find((item) => item.value === value)?.label || "" : "");
   const inr = (value) => (value ? formatInr(value, { compact: false }) : "");
   const size = (value, unit, sqm) => (value ? `${formatNumber(sqm)} sq m${unit && unit !== "sqm" ? ` (${formatNumber(value)} ${labelOf(AREA_UNITS, unit)})` : ""}` : "");
   const floor = listing.floorNumber !== null && listing.floorNumber !== undefined
@@ -105,7 +129,12 @@ export default async function ListingPage({ params }) {
     ["Facing", labelOf(FACINGS, listing.facing)],
     ["Furnishing", labelOf(FURNISHINGS, listing.furnishing)],
     ["Parking", parking],
-    ["Status", listing.possession === "under_construction" ? `Under construction${listing.possessionDate ? `, possession ${listing.possessionDate}` : ""}` : labelOf(POSSESSION_STATUSES, listing.possession)],
+    [
+      "Status",
+      listing.possession === "under_construction"
+        ? `Under construction${listing.possessionDate ? `, possession ${listing.possessionDate}` : ""}`
+        : labelOf(POSSESSION_STATUSES, listing.possession),
+    ],
     ["Building age", listing.buildingAgeYears ? `${listing.buildingAgeYears} years` : ""],
     ["Power load", listing.powerLoadKva ? `${formatNumber(listing.powerLoadKva)} kVA` : ""],
     ["Floor height", listing.floorHeightM ? `${listing.floorHeightM} m` : ""],
@@ -118,8 +147,15 @@ export default async function ListingPage({ params }) {
     ["RERA number", listing.reraNumber],
     ["Fire NOC", ["commercial", "industrial"].includes(listing.group) ? yesNo[listing.fireNoc] || "" : ""],
     [listing.deal === "rent" ? "Rent" : "Price", `${listingPrice(listing)}${listing.priceNegotiable ? " (negotiable)" : ""}`],
+    ["Rent per sq ft", listing.deal === "rent" && listing.rentMonthly ? rentRateLabel(listing.rentPerSqft) : ""],
     ["Maintenance", listing.maintenanceMonthly ? `${inr(listing.maintenanceMonthly)} / month` : ""],
     ["Security deposit", inr(listing.securityDeposit)],
+    // Preleased: the lease the buyer takes over.
+    ["Tenant", listing.tenantName],
+    ["Rent the tenant pays", listing.tenantRentMonthly ? `${inr(listing.tenantRentMonthly)} / month` : ""],
+    ["Lease term", listing.leaseTerm],
+    ["Rent escalation", listing.rentEscalation],
+    ["Rental yield", rentalYield ? `${rentalYield}% a year (a year's rent against the asking price)` : ""],
     [listing.deal === "rent" ? "Rent per sq m a month" : "Price per sq m", rate ? formatInr(Math.round(rate), { compact: false }) : ""],
   ].filter(([, value]) => value);
 
@@ -128,7 +164,7 @@ export default async function ListingPage({ params }) {
       <div className="container">
         <Breadcrumbs
           items={[
-            { name: hub.name, path: hub.path },
+            { name: section.name, path: section.path },
             ...(area ? [{ name: area.name, path: `/areas/${area.slug}` }] : []),
             { name: title, path: canonical },
           ]}
@@ -140,12 +176,15 @@ export default async function ListingPage({ params }) {
               <MapPin size={16} aria-hidden="true" /> {location}
             </p>
             <div className="p-head__actions">
-              <span className="badge">{dealLabel(listing.deal)}</span>
+              {segment?.browse ? <span className="badge badge--sale">{segment.label}</span> : null}
+              <span className="badge">{listing.deal === "pre-leased" ? "For sale" : dealLabel(listing.deal)}</span>
               <span className="badge badge--gold">{typeLabel(listing.type)}</span>
               {closed ? <span className="badge badge--warn">{listing.status === "sold" ? "Sold" : "Leased"}</span> : null}
-              <span className="badge badge--dark">
-                <BadgeCheck size={14} aria-hidden="true" /> Verified {formatDate(listing.dateVerified)}
-              </span>
+              {listing.dateVerified ? (
+                <span className="badge badge--dark">
+                  <BadgeCheck size={14} aria-hidden="true" /> Verified {formatDate(listing.dateVerified)}
+                </span>
+              ) : null}
             </div>
           </div>
         </header>
@@ -158,7 +197,7 @@ export default async function ListingPage({ params }) {
             {area ? (
               <Link href={`/areas/${area.slug}`}>See what is live in {area.name}</Link>
             ) : (
-              <Link href={hub.path}>See what is live</Link>
+              <Link href={section.path}>See what is live</Link>
             )}
             .
           </p>
@@ -195,8 +234,12 @@ export default async function ListingPage({ params }) {
                   </table>
                 </div>
                 <p className="p-minor" style={{ marginTop: 12 }}>
-                  <CalendarCheck size={14} aria-hidden="true" /> Facts recorded at our site visit on {formatDate(listing.dateVerified)}. Confirm
-                  dues, the lease deed and permissions with the authority before you pay.
+                  {listing.dateVerified ? (
+                    <>
+                      <CalendarCheck size={14} aria-hidden="true" /> Facts recorded at our site visit on {formatDate(listing.dateVerified)}.{" "}
+                    </>
+                  ) : null}
+                  Confirm dues, the lease deed and permissions with the authority before you pay.
                 </p>
               </div>
             </section>
@@ -252,21 +295,26 @@ export default async function ListingPage({ params }) {
               </section>
             ) : null}
 
-            {centre ? (
+            {centre && area ? (
               <section className="p-section" aria-labelledby="location-title">
                 <h2 id="location-title" className="p-section__head">
                   Location
                 </h2>
                 <div className="p-section__body">
                   <p className="muted">{location}. The circle shows the neighbourhood; we share the exact address before the site visit.</p>
-                  <MiniMap lat={centre.lat} lng={centre.lng} zoom={area ? 14 : 12} radius={area ? 700 : 2500} label={`Approximate location in ${area?.name || listing.city}`} />
+                  <MiniMap lat={centre.lat} lng={centre.lng} zoom={14} radius={700} label={`Approximate location in ${area.name}`} />
                 </div>
               </section>
             ) : null}
 
-            <p>
-              <Link className="text-link" href={area ? `/areas/${area.slug}` : hub.path}>
-                More in {area ? area.name : hub.name.toLowerCase()} <ArrowRight size={16} aria-hidden="true" />
+            <p className="chip-row">
+              {area ? (
+                <Link className="text-link" href={`/areas/${area.slug}`}>
+                  More in {area.name} <ArrowRight size={16} aria-hidden="true" />
+                </Link>
+              ) : null}
+              <Link className="text-link" href={browsePath || section.path}>
+                {browsePath ? `More ${moreOf(listing, segment)}` : `More in ${section.name.toLowerCase()}`} <ArrowRight size={16} aria-hidden="true" />
               </Link>
             </p>
           </div>

@@ -2,6 +2,7 @@ import { AREAS } from "@/data/content/areas";
 import { GUIDES } from "@/data/content/guides";
 import { ALL_HUB_PAGES } from "@/data/content/hubs";
 import { developersFrom } from "@/lib/catalog";
+import { browseIndex } from "@/lib/listing-browse";
 import { listingPath } from "@/lib/listing-schema";
 import { getLiveListings } from "@/lib/listings";
 import { getProjects } from "@/lib/projects";
@@ -45,6 +46,13 @@ export default async function sitemap() {
 
   add("/guides", latest(GUIDES.map((guide) => guide.updated)));
   GUIDES.forEach((guide) => add(`/guides/${guide.slug}`, latest(guide.updated)));
+
+  // The browse pages: a segment, and its Buy and Rent / Lease lists, appear once they hold a live listing.
+  const browse = browseIndex(listings);
+  if (browse.total) add("/listings", latest(listings.map((listing) => listing.updatedAt)));
+  for (const { modes } of browse.segments) {
+    modes.filter((mode) => mode.count).forEach((mode) => add(mode.href, latest(listings.map((listing) => listing.updatedAt))));
+  }
 
   listings.forEach((listing) => add(listingPath(listing), latest(listing.updatedAt)));
 

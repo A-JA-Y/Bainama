@@ -1,0 +1,4516 @@
+{
+  "name": "Industrial property for sale and for rent or lease",
+  "note": "Imported once into the database by `npm run import:listings`. After that the listings are edited in the admin, not here.",
+  "defaults": {
+    "status": "live",
+    "dateVerified": "",
+    "possession": ""
+  },
+  "listings": [
+    {
+      "ref": "T-003",
+      "title": "Fully Furnished Office for Rent in Sector 58, Noida",
+      "type": "office-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 58",
+      "coveredArea": 8000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 300000,
+      "photos": [
+        "t-003-01.webp",
+        "t-003-02.webp",
+        "t-003-03.webp",
+        "t-003-04.webp",
+        "t-003-05.webp",
+        "t-003-06.webp"
+      ]
+    },
+    {
+      "ref": "T-002",
+      "title": "Industrial Factory for Rent in Ecotech-III, Greater Noida",
+      "type": "factory",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "coveredArea": 13000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 400000,
+      "photos": [
+        "t-002-01.webp",
+        "t-002-02.webp",
+        "t-002-03.webp",
+        "t-002-04.webp",
+        "t-002-05.webp"
+      ]
+    },
+    {
+      "ref": "W-004",
+      "title": "Industrial Building for Sale Sector 59 Noida | 800 Sq Mtr",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 59",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 185000000,
+      "photos": [
+        "w-004-01.webp",
+        "w-004-02.webp",
+        "w-004-03.webp"
+      ]
+    },
+    {
+      "ref": "W-003",
+      "title": "Industrial Building for Sale in Sector 58 Noida | 800 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 58",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 170000000,
+      "photos": [
+        "w-003-01.webp",
+        "w-003-02.webp",
+        "w-003-03.webp"
+      ]
+    },
+    {
+      "ref": "W-002",
+      "title": "Premium Industrial Building for Sale in Noida Sector 57 | 416 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 57",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 105000000,
+      "photos": [
+        "w-002-01.webp",
+        "w-002-02.webp",
+        "w-002-03.webp"
+      ]
+    },
+    {
+      "ref": "S-002",
+      "title": "Ready-to-Sale Industrial Building on a 729 Sq.Mtr. Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 729,
+      "plotAreaUnit": "sqm",
+      "price": 300000000,
+      "photos": [
+        "s-002-01.webp",
+        "s-002-02.webp",
+        "s-002-03.webp"
+      ]
+    },
+    {
+      "ref": "W-001",
+      "title": "Industrial Building for Sale in Sector 65 Noida | 450 Sq. M.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 110000000,
+      "photos": [
+        "w-001-01.webp",
+        "w-001-02.webp",
+        "w-001-03.webp"
+      ]
+    },
+    {
+      "ref": "S-001",
+      "title": "Premium Industrial Building for Sale in Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 393,
+      "plotAreaUnit": "sqm",
+      "price": 170000000,
+      "photos": [
+        "s-001-01.webp",
+        "s-001-02.webp",
+        "s-001-03.webp"
+      ]
+    },
+    {
+      "ref": "Y-135",
+      "title": "Premium Industrial Building on 18m Road in Sector 9, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 9",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 240000000,
+      "photos": [
+        "y-135-01.webp",
+        "y-135-02.webp",
+        "y-135-03.webp",
+        "y-135-04.webp"
+      ]
+    },
+    {
+      "ref": "Y-134",
+      "title": "1,000 Sq.Mtr. Industrial Shed in Hosiery Complex, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Hosiery Complex",
+      "area": "noida-phase-2",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 155000000,
+      "photos": [
+        "y-134-01.webp",
+        "y-134-02.webp",
+        "y-134-03.webp"
+      ]
+    },
+    {
+      "ref": "Y-133",
+      "title": "Industrial Plot Investment in Hosiery Complex, Noida",
+      "type": "industrial-plot",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Hosiery Complex",
+      "area": "noida-phase-2",
+      "plotArea": 3000,
+      "plotAreaUnit": "sqm",
+      "price": 375000000,
+      "photos": [
+        "y-133-01.webp",
+        "y-133-01.webp",
+        "y-133-01.webp"
+      ]
+    },
+    {
+      "ref": "Y-131",
+      "title": "Prime BM+4 Industrial Building in Sector 88 Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 88",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 145000000,
+      "photos": [
+        "y-131-01.webp",
+        "y-135-02.webp",
+        "y-131-03.webp",
+        "y-131-04.webp"
+      ]
+    },
+    {
+      "ref": "V-281",
+      "title": "6,000 Sq. Ft. Industrial Building for Lease in Sector 57, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 57",
+      "coveredArea": 6000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 300000,
+      "photos": [
+        "v-281-01.webp"
+      ]
+    },
+    {
+      "ref": "V-280",
+      "title": "800 Sq. Mtr. Industrial Building for Lease in Sector 57, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 57",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 550000,
+      "photos": [
+        "v-280-01.webp",
+        "v-280-02.webp",
+        "v-280-03.webp"
+      ]
+    },
+    {
+      "ref": "V-279",
+      "title": "3,000 Sq. Mtr. Industrial Building for Rent in Sector 21, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 21",
+      "plotArea": 3000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-279-01.webp",
+        "v-279-02.webp",
+        "v-279-03.webp"
+      ]
+    },
+    {
+      "ref": "V-276",
+      "title": "Multi-Floor Industrial Building, Sector 63 Noida – 8,500 Sq. Ft.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 8500,
+      "coveredAreaUnit": "sqft",
+      "price": 80000000,
+      "photos": [
+        "v-276-01.webp",
+        "v-276-02.webp",
+        "v-280-02.webp"
+      ]
+    },
+    {
+      "ref": "V-275",
+      "title": "Corner Industrial Building in Sector 65 Noida | 450 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 120000000,
+      "photos": [
+        "v-275-01.webp",
+        "v-280-03.webp",
+        "v-275-03.webp"
+      ]
+    },
+    {
+      "ref": "V-274",
+      "title": "East-Facing Industrial Building in Sector 63 Noida – 450 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 120000000,
+      "photos": [
+        "v-274-01.webp",
+        "v-274-02.webp",
+        "v-274-03.webp"
+      ]
+    },
+    {
+      "ref": "V-273",
+      "title": "450 Sq. Mtr. Industrial Building in Sector 63 Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 105000000,
+      "photos": [
+        "v-273-01.webp",
+        "v-273-02.webp",
+        "v-274-02.webp"
+      ]
+    },
+    {
+      "ref": "Y-120",
+      "title": "Premium Industrial Building for Sale in Phase-II Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Phase 2",
+      "area": "noida-phase-2",
+      "plotArea": 400,
+      "plotAreaUnit": "sqm",
+      "price": 100000000,
+      "photos": [
+        "y-120-01.webp",
+        "y-135-04.webp",
+        "y-120-03.webp",
+        "y-120-04.webp"
+      ]
+    },
+    {
+      "ref": "Y-119",
+      "title": "Premium 900 Sq.Mtr. Industrial Plot in Phase-II",
+      "type": "industrial-plot",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Phase 2",
+      "area": "noida-phase-2",
+      "plotArea": 900,
+      "plotAreaUnit": "sqm",
+      "price": 132500000,
+      "photos": [
+        "y-119-01.webp",
+        "y-119-02.webp",
+        "y-119-03.webp"
+      ]
+    },
+    {
+      "ref": "Y-118",
+      "title": "Multi-Level Industrial Building for Sale in Sector 83",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 180000000,
+      "photos": [
+        "y-118-01.webp",
+        "y-120-03.webp",
+        "y-118-03.webp",
+        "y-118-04.webp"
+      ]
+    },
+    {
+      "ref": "V-271",
+      "title": "450 Sq. Mtr. Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 130000000,
+      "photos": [
+        "v-271-01.webp",
+        "v-271-02.webp",
+        "v-271-03.webp"
+      ]
+    },
+    {
+      "ref": "V-270",
+      "title": "8,500 Sq. Ft. Raw Industrial Building in Sector 63 Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 8500,
+      "coveredAreaUnit": "sqft",
+      "price": 82500000,
+      "photos": [
+        "v-270-01.webp",
+        "v-270-02.webp",
+        "v-270-03.webp"
+      ]
+    },
+    {
+      "ref": "V-269",
+      "title": "5,100 Sq. Ft. Raw Industrial Building in Sector 63 Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 5100,
+      "coveredAreaUnit": "sqft",
+      "price": 75000000,
+      "photos": [
+        "v-269-01.webp",
+        "v-269-02.webp",
+        "v-269-03.webp"
+      ]
+    },
+    {
+      "ref": "V-267",
+      "title": "Raw Industrial Building for Sale in Sector 63 Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 6800,
+      "coveredAreaUnit": "sqft",
+      "price": 85000000,
+      "photos": [
+        "v-267-01.webp",
+        "v-274-03.webp",
+        "v-267-03.webp"
+      ]
+    },
+    {
+      "ref": "Y-117",
+      "title": "Prime Industrial Building for Sale in Sector 155 Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 155",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 110000000,
+      "photos": [
+        "y-117-01.webp",
+        "y-117-02.webp",
+        "y-117-03.webp"
+      ]
+    },
+    {
+      "ref": "Y-116",
+      "title": "Premium Industrial Shed for Sale in Sector 80, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 420,
+      "plotAreaUnit": "sqm",
+      "price": 100000000,
+      "photos": [
+        "y-116-01.webp",
+        "y-116-02.webp",
+        "y-116-03.webp"
+      ]
+    },
+    {
+      "ref": "Y-114",
+      "title": "Premium Industrial Building for Sale in Sector 6, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 6",
+      "plotArea": 211,
+      "plotAreaUnit": "sqm",
+      "price": 60000000,
+      "photos": [
+        "y-114-01.webp",
+        "y-119-02.webp",
+        "y-114-03.webp",
+        "y-114-04.webp"
+      ]
+    },
+    {
+      "ref": "Y-111",
+      "title": "Premium Industrial Building for Sale in Sector 8 Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 8",
+      "plotArea": 760,
+      "plotAreaUnit": "sqm",
+      "price": 170000000,
+      "photos": [
+        "y-111-01.webp",
+        "y-111-02.webp",
+        "y-114-04.webp",
+        "y-111-04.webp"
+      ]
+    },
+    {
+      "ref": "V-265",
+      "title": "Raw Industrial Building for Sale in Noida Sector 63 – 280 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 280,
+      "plotAreaUnit": "sqm",
+      "price": 85000000,
+      "photos": [
+        "v-265-01.webp",
+        "v-276-02.webp",
+        "v-265-03.webp"
+      ]
+    },
+    {
+      "ref": "Y-110",
+      "title": "Premium Industrial Shed for Sale in Sector 83, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 200,
+      "plotAreaUnit": "sqm",
+      "price": 52500000,
+      "photos": [
+        "y-110-01.webp",
+        "y-110-02.webp",
+        "y-110-03.webp"
+      ]
+    },
+    {
+      "ref": "Y-109",
+      "title": "Industrial Building with Green Belt in Hosiery Complex",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Hosiery Complex",
+      "area": "noida-phase-2",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 200000000,
+      "photos": [
+        "y-109-01.webp",
+        "y-109-02.webp",
+        "y-109-03.webp",
+        "y-109-04.webp"
+      ]
+    },
+    {
+      "ref": "V-262",
+      "title": "1,800 Sq. Mtr. Industrial Shed for Sale in Site B, Greater Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Site B",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 104400000,
+      "photos": [
+        "v-262-01.webp",
+        "v-262-02.webp",
+        "v-262-03.webp"
+      ]
+    },
+    {
+      "ref": "V-260",
+      "title": "120 Sq. Mtr. Industrial Building for Sale in Sector 69, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 69",
+      "plotArea": 120,
+      "plotAreaUnit": "sqm",
+      "price": 49000000,
+      "photos": [
+        "v-260-01.webp",
+        "v-260-02.webp",
+        "v-260-03.webp"
+      ]
+    },
+    {
+      "ref": "V-258",
+      "title": "North-East Facing Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 160000000,
+      "photos": [
+        "v-258-01.webp",
+        "v-258-02.webp",
+        "v-280-03.webp"
+      ]
+    },
+    {
+      "ref": "V-255",
+      "title": "Industrial Building for Sale in Sector 63, Noida | 1,000 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 230000000,
+      "photos": [
+        "v-255-01.webp",
+        "v-255-02.webp",
+        "v-276-02.webp",
+        "v-255-04.webp"
+      ]
+    },
+    {
+      "ref": "V-254",
+      "title": "Raw Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 155000000,
+      "photos": [
+        "v-254-01.webp",
+        "v-270-02.webp",
+        "v-270-03.webp"
+      ]
+    },
+    {
+      "ref": "V-252",
+      "title": "Industrial Building for Sale – H Block, Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 290000000,
+      "photos": [
+        "v-252-01.webp",
+        "v-269-02.webp",
+        "v-269-03.webp"
+      ]
+    },
+    {
+      "ref": "V-250",
+      "title": "1,000 Sq. Mtr. Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 240000000,
+      "photos": [
+        "v-250-01.webp",
+        "v-279-02.webp",
+        "v-279-03.webp"
+      ]
+    },
+    {
+      "ref": "V-248",
+      "title": "Industrial Property with RCC Building for Sale in Sector 59, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 59",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 290000000,
+      "photos": [
+        "v-248-01.webp",
+        "v-275-03.webp",
+        "v-248-03.webp"
+      ]
+    },
+    {
+      "ref": "V-247",
+      "title": "Raw Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 440000000,
+      "photos": [
+        "v-247-01.webp",
+        "v-279-02.webp",
+        "v-279-03.webp"
+      ]
+    },
+    {
+      "ref": "V-246",
+      "title": "800 Sq. Mtr. Industrial Building for Rent in Sector 58, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 58",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 400000,
+      "photos": [
+        "v-246-01.webp",
+        "v-246-02.webp",
+        "v-246-03.webp"
+      ]
+    },
+    {
+      "ref": "V-243",
+      "title": "32,000 Sq. Ft. Industrial Shed for Rent in Ecotech-3 Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "coveredArea": 32000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 28,
+      "photos": [
+        "v-276-02.webp",
+        "v-243-02.webp",
+        "v-265-03.webp"
+      ]
+    },
+    {
+      "ref": "V-242",
+      "title": "15,000 Sq. Ft. Industrial Shed for Lease in Ecotech 16, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 16",
+      "coveredArea": 15000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 40,
+      "photos": [
+        "v-242-01.webp",
+        "v-242-02.webp",
+        "v-242-03.webp",
+        "v-242-04.webp"
+      ]
+    },
+    {
+      "ref": "V-241",
+      "title": "Industrial Shed for Rent in Ecotech 16, Greater Noida with 30,000 Sq. Ft. Space",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 16",
+      "coveredArea": 30000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 40,
+      "photos": [
+        "v-241-01.webp",
+        "v-241-02.webp",
+        "v-241-03.webp"
+      ]
+    },
+    {
+      "ref": "V-240",
+      "title": "35,000 Sq. Ft. Industrial Shed for Rent in Ecotech 16, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 16",
+      "coveredArea": 35000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 40,
+      "photos": [
+        "v-240-01.webp",
+        "v-240-02.webp",
+        "v-240-03.webp",
+        "v-240-04.webp"
+      ]
+    },
+    {
+      "ref": "V-239",
+      "title": "Industrial Shed for Rent in Ecotech 16, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 16",
+      "coveredArea": 16000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 40,
+      "photos": [
+        "v-239-01.webp",
+        "v-239-02.webp",
+        "v-239-03.webp",
+        "v-258-02.webp",
+        "v-239-05.webp"
+      ]
+    },
+    {
+      "ref": "J-039",
+      "title": "60,000 Sq. Mtr Industrial Plot in Techzone-2, Greater Noida",
+      "type": "industrial-plot",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Techzone 2",
+      "plotArea": 60000,
+      "plotAreaUnit": "sqm",
+      "price": 1500000000,
+      "photos": [
+        "j-039-01.webp",
+        "j-039-02.webp",
+        "j-039-03.webp"
+      ]
+    },
+    {
+      "ref": "J-038",
+      "title": "12,000 Sq. Mtr. Industrial Shed for Sale in Ecotech-1 Extension",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 12000,
+      "plotAreaUnit": "sqm",
+      "price": 680000000,
+      "photos": [
+        "j-038-01.webp",
+        "j-038-02.webp",
+        "j-038-03.webp"
+      ]
+    },
+    {
+      "ref": "V-227",
+      "title": "18,000 Sq. Ft. Brand New Industrial Building for Sale in Sector 65, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "coveredArea": 18000,
+      "coveredAreaUnit": "sqft",
+      "price": 140000000,
+      "photos": [
+        "v-227-01.webp",
+        "v-227-02.webp",
+        "v-227-03.webp"
+      ]
+    },
+    {
+      "ref": "V-226",
+      "title": "1,614 Sq. Mtr. Industrial Property for Sale in Surajpur Site C, Greater Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Surajpur Site C",
+      "plotArea": 1614,
+      "plotAreaUnit": "sqm",
+      "price": 89000000,
+      "photos": [
+        "v-226-01.webp",
+        "v-226-02.webp",
+        "v-226-03.webp"
+      ]
+    },
+    {
+      "ref": "V-224",
+      "title": "Industrial Shed for Rent in Ecotech Extension-1, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech Extension 1",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 250000,
+      "photos": [
+        "v-224-01.webp",
+        "v-224-02.webp",
+        "v-224-03.webp"
+      ]
+    },
+    {
+      "ref": "V-223",
+      "title": "800 Sq. Mtr. Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 190000000,
+      "photos": [
+        "v-223-01.webp",
+        "v-223-02.webp",
+        "v-223-03.webp"
+      ]
+    },
+    {
+      "ref": "V-219",
+      "title": "Industrial Shed for Rent in Ecotech 1 Extension, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-219-01.webp",
+        "v-219-02.webp",
+        "v-219-03.webp"
+      ]
+    },
+    {
+      "ref": "V-215",
+      "title": "Industrial Building for Rent in Sector 63, Noida | 800 sq.meters",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 650000,
+      "photos": [
+        "v-215-01.webp",
+        "v-215-02.webp",
+        "v-215-03.webp"
+      ]
+    },
+    {
+      "ref": "V-212",
+      "title": "Industrial Building for Lease in Sector 63, Noida | 1,000 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 700000,
+      "photos": [
+        "v-212-01.webp",
+        "v-212-02.webp",
+        "v-212-03.webp"
+      ]
+    },
+    {
+      "ref": "V-211",
+      "title": "Industrial Building for Rent in Sector 65, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "plotArea": 3200,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 2800000,
+      "photos": [
+        "v-211-01.webp",
+        "v-279-02.webp",
+        "v-279-03.webp"
+      ]
+    },
+    {
+      "ref": "V-210",
+      "title": "Industrial Building for Lease in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1310,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 35,
+      "photos": [
+        "v-210-01.webp",
+        "v-223-03.webp",
+        "v-215-02.webp"
+      ]
+    },
+    {
+      "ref": "V-209",
+      "title": "Modern Park-Facing Industrial Office Building for Rent in Sector 6, Noida",
+      "type": "office-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 6",
+      "plotArea": 212,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 130000,
+      "photos": [
+        "v-209-01.webp",
+        "v-209-02.webp",
+        "v-209-03.webp"
+      ]
+    },
+    {
+      "ref": "J-030",
+      "title": "800 Sq. Mtr. Industrial Shed for Sale in Sector 57, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 57",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 165000000,
+      "photos": [
+        "j-030-01.webp",
+        "j-030-02.webp",
+        "j-030-03.webp"
+      ]
+    },
+    {
+      "ref": "V-208",
+      "title": "Semi-Furnished Industrial Office Space for Lease in Sector 60, Noida",
+      "type": "office-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 60",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 375000,
+      "photos": [
+        "v-208-01.webp",
+        "v-208-02.webp",
+        "v-208-03.webp"
+      ]
+    },
+    {
+      "ref": "V-206",
+      "title": "48,000 Sq. Ft. Corner Industrial Building for Sale in Sector 59, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 59",
+      "plotArea": 3160,
+      "plotAreaUnit": "sqm",
+      "price": 450000000,
+      "photos": [
+        "v-206-01.webp",
+        "v-223-03.webp",
+        "v-206-03.webp"
+      ]
+    },
+    {
+      "ref": "V-205",
+      "title": "11,000 Sq. Ft. Industrial Shed for Rent in Ecotech 3, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "coveredArea": 11000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 275000,
+      "photos": [
+        "v-205-01.webp",
+        "v-205-02.webp",
+        "v-205-03.webp"
+      ]
+    },
+    {
+      "ref": "V-204",
+      "title": "22,000 Sq. Ft. Industrial Tin Shed for Rent on Main Highway, Dadri",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Dadri",
+      "locality": "Main Highway",
+      "coveredArea": 22000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 24,
+      "photos": [
+        "v-204-01.webp",
+        "v-219-02.webp",
+        "v-219-03.webp"
+      ]
+    },
+    {
+      "ref": "V-203",
+      "title": "Newly Built Industrial Shed for Rent in Ecotech 11, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 2051,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 26,
+      "photos": [
+        "v-203-01.webp",
+        "v-203-02.webp",
+        "v-203-03.webp"
+      ]
+    },
+    {
+      "ref": "V-202",
+      "title": "Park-Facing Industrial Building for Rent in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 250,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 270000,
+      "photos": [
+        "v-206-01.webp",
+        "v-206-03.webp",
+        "v-202-03.webp"
+      ]
+    },
+    {
+      "ref": "V-201",
+      "title": "1,000 Sq. Mtr. Industrial Shed for Sale in Ecotech 3, Greater Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 115000000,
+      "photos": [
+        "v-201-01.webp",
+        "v-201-02.webp",
+        "v-224-02.webp"
+      ]
+    },
+    {
+      "ref": "V-200",
+      "title": "Industrial Building for Lease in Sector 155, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 155",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-200-01.webp",
+        "v-200-02.webp",
+        "v-227-03.webp"
+      ]
+    },
+    {
+      "ref": "V-199",
+      "title": "Industrial Building for Rent – Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 250,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 250000,
+      "photos": [
+        "v-199-01.webp",
+        "v-215-02.webp",
+        "v-199-03.webp"
+      ]
+    },
+    {
+      "ref": "V-198",
+      "title": "Industrial Building for Sale in Sector 63 Noida | 250 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 250,
+      "plotAreaUnit": "sqm",
+      "price": 85000000,
+      "photos": [
+        "v-198-01.webp",
+        "v-198-02.webp",
+        "v-215-02.webp"
+      ]
+    },
+    {
+      "ref": "J-024",
+      "title": "20,000 Sq. Mtr. Industrial Plot in Ecotech 1 Extension — Functional Completion Done",
+      "type": "industrial-plot",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 20000,
+      "plotAreaUnit": "sqm",
+      "price": 750000000,
+      "photos": [
+        "j-024-01.webp",
+        "j-024-02.webp",
+        "j-024-03.webp"
+      ]
+    },
+    {
+      "ref": "V-197",
+      "title": "5,100 Sq. Ft. Industrial Building for Lease in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 250,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 200000,
+      "photos": [
+        "v-197-01.webp",
+        "v-197-02.webp",
+        "v-215-03.webp"
+      ]
+    },
+    {
+      "ref": "V-196",
+      "title": "Industrial Building for Lease in Sector 63, Noida | 250 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 250,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 250000,
+      "photos": [
+        "v-196-01.webp",
+        "v-196-02.webp",
+        "v-196-03.webp"
+      ]
+    },
+    {
+      "ref": "V-195",
+      "title": "Industrial Building for Lease in Sector 8, Noida | 13,500 Sq. Ft.",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 8",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 550000,
+      "photos": [
+        "v-195-01.webp",
+        "v-195-02.webp",
+        "v-195-03.webp"
+      ]
+    },
+    {
+      "ref": "V-194",
+      "title": "Fully Furnished Office Space for Lease in Sector 63, Noida | 5,200 Sq. Ft.",
+      "type": "office-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 5200,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 230000,
+      "photos": [
+        "v-194-01.webp",
+        "v-194-02.webp",
+        "v-195-02.webp"
+      ]
+    },
+    {
+      "ref": "V-193",
+      "title": "Industrial Building for Lease – Sector 58, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 58",
+      "plotArea": 880,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 420000,
+      "photos": [
+        "v-193-01.webp",
+        "v-200-02.webp",
+        "v-193-03.webp"
+      ]
+    },
+    {
+      "ref": "V-191",
+      "title": "Industrial Building for Rent in Ecotech 11, Greater Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 6000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-191-01.webp",
+        "v-270-02.webp",
+        "v-270-03.webp",
+        "v-191-04.webp"
+      ]
+    },
+    {
+      "ref": "V-190",
+      "title": "40,000 Sq. Ft. Industrial Building for Rent in Ecotech 3, Greater Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 35,
+      "photos": [
+        "v-190-01.webp",
+        "v-190-02.webp",
+        "v-190-03.webp"
+      ]
+    },
+    {
+      "ref": "V-189",
+      "title": "26,000 Sq. Ft. Industrial Shed for Rent in Ecotech 1 Extension 1",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "plotArea": 5000,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 780000,
+      "photos": [
+        "v-189-01.webp",
+        "v-189-02.webp",
+        "v-189-03.webp"
+      ]
+    },
+    {
+      "ref": "V-188",
+      "title": "7,500 Sq. Ft. Industrial Building for Lease in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 250,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 250000,
+      "photos": [
+        "v-188-01.webp",
+        "v-193-03.webp",
+        "v-227-03.webp"
+      ]
+    },
+    {
+      "ref": "V-187",
+      "title": "20,000 Sq. Ft. Industrial Shed for Rent in Sector 138, Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 138",
+      "plotArea": 2100,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 650000,
+      "photos": [
+        "v-187-01.webp",
+        "v-187-02.webp",
+        "v-189-02.webp",
+        "v-190-02.webp"
+      ]
+    },
+    {
+      "ref": "V-186",
+      "title": "55,000 Sq. Ft. Industrial Building for Rent in Sector 58, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 58",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 1800000,
+      "photos": [
+        "v-186-01.webp",
+        "v-200-02.webp",
+        "v-196-02.webp"
+      ]
+    },
+    {
+      "ref": "V-185",
+      "title": "Double-Height Industrial Shed for Rent in Sector 67, Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 67",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 250000,
+      "photos": [
+        "v-185-01.webp",
+        "v-224-02.webp",
+        "v-185-03.webp"
+      ]
+    },
+    {
+      "ref": "V-182",
+      "title": "450 Sq. Mtr. Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 115000000,
+      "photos": [
+        "v-182-01.webp",
+        "v-227-02.webp",
+        "v-227-03.webp"
+      ]
+    },
+    {
+      "ref": "V-180",
+      "title": "13,500 Sq. Ft. Industrial Building for Lease in Sector 65, Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 425000,
+      "photos": [
+        "v-180-01.webp",
+        "v-227-03.webp",
+        "v-180-03.webp"
+      ]
+    },
+    {
+      "ref": "V-179",
+      "title": "36,000 Sq. Ft. Corner Building for Rent with 250 KVA Load in Sector 57",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 57",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-179-01.webp",
+        "v-179-02.webp",
+        "v-179-03.webp"
+      ]
+    },
+    {
+      "ref": "V-178",
+      "title": "G+2 Industrial Building with Dock Facility for Lease in Sector 67",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 67",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 600000,
+      "photos": [
+        "v-178-01.webp",
+        "v-178-02.webp",
+        "v-178-03.webp"
+      ]
+    },
+    {
+      "ref": "V-177",
+      "title": "5,500 Sq. Ft. Industrial Shed for Lease in Sector 63, Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 2100,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 350000,
+      "photos": [
+        "v-177-01.webp",
+        "v-177-02.webp",
+        "v-177-03.webp"
+      ]
+    },
+    {
+      "ref": "V-176",
+      "title": "7,000 Sq. Ft. Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 200,
+      "plotAreaUnit": "sqm",
+      "price": 70000000,
+      "photos": [
+        "v-176-01.webp",
+        "v-176-02.webp",
+        "v-176-03.webp"
+      ]
+    },
+    {
+      "ref": "V-175",
+      "title": "1200 Sq. Mtr. Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1200,
+      "plotAreaUnit": "sqm",
+      "price": 290000000,
+      "photos": [
+        "v-175-01.webp",
+        "v-175-02.webp",
+        "v-175-03.webp"
+      ]
+    },
+    {
+      "ref": "V-174",
+      "title": "25,000 Sq. Ft. Fully Furnished Industrial Building for Lease in Sector 63",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "rentPerSqft": 85,
+      "photos": [
+        "v-174-01.webp",
+        "v-174-02.webp",
+        "v-174-03.webp"
+      ]
+    },
+    {
+      "ref": "V-159",
+      "title": "11,000 Sq. Ft. Industrial Shed for Lease in Ecotech 3, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "coveredArea": 11000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 35,
+      "photos": [
+        "v-159-01.webp",
+        "v-205-03.webp",
+        "v-159-03.webp",
+        "v-159-04.webp",
+        "v-205-02.webp"
+      ]
+    },
+    {
+      "ref": "V-148",
+      "title": "45,000 Sq. Ft. Industrial Shed for Rent in Ecotech 3, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "coveredArea": 45000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 26,
+      "photos": [
+        "v-148-01.webp",
+        "v-148-02.webp",
+        "v-148-03.webp"
+      ]
+    },
+    {
+      "ref": "V-115",
+      "title": "Premium Industrial Shed for Lease in Ecotech 1 Extension | 60,000 Sq. Ft.",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "coveredArea": 60000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-115-01.webp",
+        "v-115-02.webp",
+        "v-115-03.webp",
+        "v-115-04.webp",
+        "v-115-05.webp"
+      ]
+    },
+    {
+      "ref": "V-114",
+      "title": "Grade-A Industrial Shed for Lease in Ecotech 1, Greater Noida | 2,00,000 Sq. Ft.",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1",
+      "coveredArea": 200000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 30,
+      "photos": [
+        "v-114-01.webp",
+        "v-114-02.webp",
+        "v-114-03.webp",
+        "v-114-04.webp",
+        "v-114-05.webp",
+        "v-114-06.webp",
+        "v-114-07.webp"
+      ]
+    },
+    {
+      "ref": "V-113",
+      "title": "Compact Industrial Shed for Lease in Dhoom Manikpur, Dadri | 5,000 Sq. Ft.",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Dadri",
+      "locality": "Dhoom Manikpur",
+      "coveredArea": 5000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-113-01.webp",
+        "v-113-02.webp",
+        "v-113-03.webp"
+      ]
+    },
+    {
+      "ref": "V-112",
+      "title": "Industrial Shed for Rent in Dhoom Manikpur, Dadri | 17,000 Sq. Ft.",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Dadri",
+      "locality": "Dhoom Manikpur",
+      "coveredArea": 17000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-112-01.webp",
+        "v-112-02.webp",
+        "v-112-03.webp"
+      ]
+    },
+    {
+      "ref": "V-111",
+      "title": "12,000 Sq. Ft. Industrial Shed for Lease in Dhoom Manikpur, Dadri",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Dadri",
+      "locality": "Dhoom Manikpur",
+      "coveredArea": 12000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-111-01.webp",
+        "v-111-02.webp",
+        "v-111-03.webp"
+      ]
+    },
+    {
+      "ref": "V-110",
+      "title": "16,000 Sq. Ft. Industrial Shed for Lease in Dhoom Manikpur, Dadri",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Dadri",
+      "locality": "Dhoom Manikpur",
+      "coveredArea": 16000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-110-01.webp",
+        "v-110-02.webp",
+        "v-110-03.webp"
+      ]
+    },
+    {
+      "ref": "V-109",
+      "title": "Industrial Shed for Rent on Reliance Road | 11,000 Sq Ft",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Ghaziabad",
+      "locality": "Reliance Road",
+      "coveredArea": 11000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-109-01.webp",
+        "v-109-02.webp",
+        "v-109-03.webp",
+        "v-109-04.webp",
+        "v-109-05.webp"
+      ]
+    },
+    {
+      "ref": "V-108",
+      "title": "Grade-A Industrial Shed for Lease on Reliance Road | 1 Lakh Sq. Ft.",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Ghaziabad",
+      "locality": "Reliance Road",
+      "coveredArea": 100000,
+      "coveredAreaUnit": "sqft",
+      "rentPerSqft": 25,
+      "photos": [
+        "v-108-01.webp",
+        "v-108-02.webp",
+        "v-108-03.webp"
+      ]
+    },
+    {
+      "ref": "V-092",
+      "title": "Industrial Building for Sale in Sector 90, Noida | 4,000 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 90",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 685000000,
+      "photos": [
+        "v-092-01.webp",
+        "v-092-02.webp",
+        "v-092-03.webp",
+        "v-092-04.webp",
+        "v-092-06.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-092-05.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-091",
+      "title": "Industrial Building for Sale in Sector 80, Noida | 3,000 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 3000,
+      "plotAreaUnit": "sqm",
+      "price": 450000000,
+      "photos": [
+        "v-091-01.webp",
+        "v-091-02.webp",
+        "v-091-03.webp",
+        "y-120-04.webp"
+      ]
+    },
+    {
+      "ref": "V-090",
+      "title": "Industrial Building for Sale in Sector 85, Noida | 4,050 Sq. Mtr. BM+4",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 85",
+      "plotArea": 4050,
+      "plotAreaUnit": "sqm",
+      "price": 645000000,
+      "photos": [
+        "v-090-01.webp",
+        "v-090-02.webp",
+        "v-090-03.webp",
+        "v-090-04.webp"
+      ]
+    },
+    {
+      "ref": "V-089",
+      "title": "Industrial Building for Sale in Sector 140, Noida | 2,100 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 140",
+      "plotArea": 2100,
+      "plotAreaUnit": "sqm",
+      "price": 400000000,
+      "photos": [
+        "v-089-01.webp",
+        "v-091-02.webp",
+        "v-089-03.webp",
+        "v-089-04.webp"
+      ]
+    },
+    {
+      "ref": "V-088",
+      "title": "Industrial Building for Sale in Sector 155, Noida | 450 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 155",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 125000000,
+      "photos": [
+        "v-088-01.webp",
+        "v-088-02.webp",
+        "v-088-03.webp",
+        "v-088-04.webp",
+        "v-090-04.webp"
+      ]
+    },
+    {
+      "ref": "V-087",
+      "title": "Industrial Building for Sale in Sector 138, Noida | 450 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 138",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 105000000,
+      "photos": [
+        "v-087-01.webp",
+        "v-087-02.webp",
+        "v-087-03.webp",
+        "v-087-04.webp"
+      ]
+    },
+    {
+      "ref": "V-086",
+      "title": "Industrial Building for Sale in Hosiery Complex, Noida | 480 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Hosiery Complex",
+      "area": "noida-phase-2",
+      "plotArea": 480,
+      "plotAreaUnit": "sqm",
+      "price": 115000000,
+      "photos": [
+        "v-086-01.webp",
+        "v-086-02.webp",
+        "v-086-03.webp",
+        "v-086-04.webp"
+      ]
+    },
+    {
+      "ref": "V-085",
+      "title": "Industrial Building for Sale in Noida Phase II | 416 Sq. Mtr. BM+4",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Phase 2",
+      "area": "noida-phase-2",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 100000000,
+      "photos": [
+        "v-085-01.webp",
+        "v-085-02.webp",
+        "v-085-03.webp",
+        "v-085-04.webp",
+        "y-118-03.webp"
+      ]
+    },
+    {
+      "ref": "V-074",
+      "title": "Industrial Building for Sale in Sector 88, Noida | 800 Sq. Mtr. BM+4",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 88",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 160000000,
+      "photos": [
+        "v-074-01.webp",
+        "v-089-03.webp",
+        "v-088-02.webp",
+        "v-074-04.webp",
+        "v-087-04.webp"
+      ]
+    },
+    {
+      "ref": "V-073",
+      "title": "Premium Industrial Building for Sale in Sector 85, Noida | 3,990 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 85",
+      "plotArea": 3990,
+      "plotAreaUnit": "sqm",
+      "price": 645000000,
+      "photos": [
+        "v-073-01.webp",
+        "v-088-03.webp",
+        "v-073-03.webp",
+        "v-073-04.webp",
+        "v-090-04.webp"
+      ]
+    },
+    {
+      "ref": "V-072",
+      "title": "Industrial Building for Sale in Sector 83, Noida | 800 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 170000000,
+      "photos": [
+        "v-072-01.webp",
+        "v-072-02.webp",
+        "v-085-02.webp",
+        "v-092-04.webp",
+        "v-072-05.webp"
+      ]
+    },
+    {
+      "ref": "V-071",
+      "title": "Industrial Building for Sale in Sector 81, Noida | 1,950 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 81",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "price": 315000000,
+      "photos": [
+        "v-071-01.webp",
+        "v-071-02.webp",
+        "y-109-02.webp",
+        "v-071-04.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-071-05.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-070",
+      "title": "Ready-to-Operate Industrial Building for Sale in Sector 80, Noida | 416 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 105000000,
+      "photos": [
+        "v-070-01.webp",
+        "v-070-02.webp",
+        "v-070-03.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-070-04.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-069",
+      "title": "Industrial Building for Sale in Sector 88, Noida | 450 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 88",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 100000000,
+      "photos": [
+        "v-069-01.webp",
+        "v-074-04.webp",
+        "v-069-03.webp",
+        "v-069-04.webp"
+      ]
+    },
+    {
+      "ref": "V-068",
+      "title": "Industrial Building for Sale in Sector 85, Noida | 2,100 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 85",
+      "plotArea": 2100,
+      "plotAreaUnit": "sqm",
+      "price": 420000000,
+      "photos": [
+        "v-068-01.webp",
+        "v-068-02.webp",
+        "v-068-03.webp",
+        "v-068-04.webp"
+      ]
+    },
+    {
+      "ref": "V-067",
+      "title": "Premium BM+4 Industrial Building for Sale in Sector 83, Noida | 450 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 120000000,
+      "photos": [
+        "v-067-01.webp",
+        "v-070-02.webp",
+        "v-067-03.webp",
+        "v-067-04.webp"
+      ]
+    },
+    {
+      "ref": "V-066",
+      "title": "High-Value Industrial Building in Sector 81, Noida | 1000 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 81",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 180000000,
+      "photos": [
+        "v-066-01.webp",
+        "v-066-02.webp",
+        "v-066-03.webp"
+      ]
+    },
+    {
+      "ref": "V-065",
+      "title": "Modern Industrial Building for Sale in Sector 80, Noida | 250 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 250,
+      "plotAreaUnit": "sqm",
+      "price": 55000000,
+      "photos": [
+        "v-065-01.webp",
+        "v-065-02.webp",
+        "v-065-03.webp"
+      ]
+    },
+    {
+      "ref": "V-059",
+      "title": "Affordable 208 Sq. Mtr. Industrial Shed in Sector 8, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 8",
+      "plotArea": 208,
+      "plotAreaUnit": "sqm",
+      "price": 55000000,
+      "photos": [
+        "v-059-01.webp",
+        "v-059-02.webp",
+        "v-067-04.webp"
+      ]
+    },
+    {
+      "ref": "V-058",
+      "title": "North-East Facing Industrial Shed in Sector 7, Noida | 208 Sq. Mtr.",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 7",
+      "plotArea": 208,
+      "plotAreaUnit": "sqm",
+      "price": 55000000,
+      "photos": [
+        "v-058-01.webp",
+        "v-058-02.webp",
+        "v-058-03.webp"
+      ]
+    },
+    {
+      "ref": "V-057",
+      "title": "Strategically Located 372 Sq. Mtr. Industrial Shed in Sector 6, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 6",
+      "plotArea": 372,
+      "plotAreaUnit": "sqm",
+      "price": 102500000,
+      "photos": [
+        "v-057-01.webp",
+        "v-057-02.webp",
+        "v-057-03.webp"
+      ]
+    },
+    {
+      "ref": "V-056",
+      "title": "Prime Industrial Shed on 18-Metre Road in Sector 5, Noida | 416 Sq. Mtr.",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 5",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 90000000,
+      "photos": [
+        "v-056-01.webp",
+        "v-056-02.webp",
+        "v-056-03.webp"
+      ]
+    },
+    {
+      "ref": "V-053",
+      "title": "Premium 800 Sq. Mtr. Industrial Building in Sector 11, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 11",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 185000000,
+      "photos": [
+        "v-053-01.webp",
+        "v-053-02.webp",
+        "v-053-03.webp",
+        "v-071-02.webp"
+      ]
+    },
+    {
+      "ref": "V-052",
+      "title": "Premium BM+4 Industrial Building on 18m Road in Sector 11, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 11",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 125000000,
+      "photos": [
+        "v-052-01.webp",
+        "v-052-02.webp",
+        "v-052-03.webp",
+        "v-056-03.webp"
+      ]
+    },
+    {
+      "ref": "V-051",
+      "title": "Industrial Building for Sale in Sector 8, Noida | BM+4",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 8",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 300000000,
+      "photos": [
+        "v-051-01.webp",
+        "v-071-04.webp",
+        "v-051-04.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-051-03.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-050",
+      "title": "1800 Sq. Mtr. Industrial Building for Sale in Sector 5, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 5",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 320000000,
+      "photos": [
+        "v-050-01.webp",
+        "v-050-03.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-050-02.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-049",
+      "title": "1200 Sq. Mtr. Industrial Building for Sale in Sector 10, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 10",
+      "plotArea": 1200,
+      "plotAreaUnit": "sqm",
+      "price": 300000000,
+      "photos": [
+        "v-049-01.webp",
+        "v-049-02.webp",
+        "v-049-03.webp",
+        "v-049-04.webp"
+      ]
+    },
+    {
+      "ref": "V-048",
+      "title": "Premium Industrial Building in Noida | Sector 8",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 8",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 185000000,
+      "photos": [
+        "v-048-01.webp",
+        "v-070-02.webp",
+        "v-065-03.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-048-03.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-047",
+      "title": "Premium Industrial Building for Sale in Sector 7 Noida | 800 Sq. Mtr",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 7",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 190000000,
+      "photos": [
+        "v-047-01.webp",
+        "v-047-02.webp",
+        "v-047-03.webp",
+        "v-047-04.webp"
+      ]
+    },
+    {
+      "ref": "V-046",
+      "title": "Industrial Building for Sale in Sector 6, Noida | BM+4",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 6",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 230000000,
+      "photos": [
+        "v-046-01.webp",
+        "v-046-02.webp",
+        "v-066-02.webp",
+        "v-046-04.webp"
+      ]
+    },
+    {
+      "ref": "V-045",
+      "title": "800 Sq. Mtr. Industrial Building for Sale in Sector 5, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 5",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 170000000,
+      "photos": [
+        "v-045-01.webp",
+        "v-045-02.webp",
+        "v-045-03.webp",
+        "v-049-02.webp"
+      ]
+    },
+    {
+      "ref": "V-044",
+      "title": "800 Sq. Mtr. Industrial Building for Sale in Sector 10, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 10",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 220000000,
+      "photos": [
+        "v-044-01.webp",
+        "v-044-02.webp",
+        "v-044-03.webp",
+        "v-044-04.webp"
+      ]
+    },
+    {
+      "ref": "V-043",
+      "title": "300 Sq. Mtr. Industrial Building for Sale in Sector 8, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 8",
+      "plotArea": 300,
+      "plotAreaUnit": "sqm",
+      "price": 90000000,
+      "photos": [
+        "v-043-01.webp",
+        "v-044-02.webp",
+        "v-043-03.webp"
+      ]
+    },
+    {
+      "ref": "V-042",
+      "title": "372 Sq. Mtr. Industrial Building for Sale in Sector 7, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 7",
+      "plotArea": 372,
+      "plotAreaUnit": "sqm",
+      "price": 105000000,
+      "photos": [
+        "v-042-01.webp",
+        "v-085-04.webp",
+        "v-052-02.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-042-02.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-041",
+      "title": "Premium Industrial Building for Sale in Sector 6, Noida | 372 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 6",
+      "plotArea": 372,
+      "plotAreaUnit": "sqm",
+      "price": 125000000,
+      "photos": [
+        "v-041-01.webp",
+        "v-041-02.webp",
+        "v-041-03.webp",
+        "v-041-04.webp"
+      ]
+    },
+    {
+      "ref": "V-040",
+      "title": "416 Sq. Mtr. Industrial Building for Sale in Sector 5, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 5",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 110000000,
+      "photos": [
+        "v-040-01.webp",
+        "v-065-03.webp",
+        "v-040-03.webp",
+        "v-056-03.webp"
+      ]
+    },
+    {
+      "ref": "V-039",
+      "title": "Industrial Building for Sale in Sector 10, Noida | BM+4",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 10",
+      "plotArea": 208,
+      "plotAreaUnit": "sqm",
+      "price": 70000000,
+      "photos": [
+        "v-039-01.webp",
+        "v-088-04.webp",
+        "v-070-02.webp",
+        "v-039-04.webp"
+      ]
+    },
+    {
+      "ref": "V-038",
+      "title": "Industrial Building for Sale in Sector 8, Noida | BM+4 Building",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 8",
+      "plotArea": 208,
+      "plotAreaUnit": "sqm",
+      "price": 70000000,
+      "photos": [
+        "v-038-01.webp",
+        "v-038-03.webp",
+        "v-070-03.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-038-02.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-037",
+      "title": "Industrial Building for Sale in Sector 7, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 7",
+      "plotArea": 208,
+      "plotAreaUnit": "sqm",
+      "price": 70000000,
+      "photos": [
+        "v-037-01.webp",
+        "v-037-02.webp",
+        "v-037-03.webp",
+        "v-037-04.webp"
+      ]
+    },
+    {
+      "ref": "V-036",
+      "title": "BM+4 Industrial Building for Sale in Sector 6, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 6",
+      "plotArea": 208,
+      "plotAreaUnit": "sqm",
+      "price": 70000000,
+      "photos": [
+        "v-036-01.webp",
+        "v-036-02.webp",
+        "v-036-03.webp",
+        "v-036-04.webp"
+      ]
+    },
+    {
+      "ref": "V-035",
+      "title": "Industrial Building for Sale in Sector 5, Noida | BM+4 Building",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 5",
+      "plotArea": 240,
+      "plotAreaUnit": "sqm",
+      "price": 70000000,
+      "photos": [
+        "v-035-01.webp",
+        "v-035-02.webp",
+        "v-035-03.webp",
+        "v-035-04.webp"
+      ]
+    },
+    {
+      "ref": "V-034",
+      "title": "2,400 Sq. Mtr. Industrial Shed for Sale in Sector 3, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 2400,
+      "plotAreaUnit": "sqm",
+      "price": 600000000,
+      "photos": [
+        "v-034-01.webp",
+        "v-034-02.webp",
+        "v-034-03.webp"
+      ]
+    },
+    {
+      "ref": "V-033",
+      "title": "Prime Industrial Shed on 24m Road in Sector 16, Noida | 1,920 Sq. Mtr.",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 16",
+      "plotArea": 1920,
+      "plotAreaUnit": "sqm",
+      "price": 425000000,
+      "photos": [
+        "v-033-01.webp",
+        "v-033-02.webp",
+        "v-033-03.webp"
+      ]
+    },
+    {
+      "ref": "V-032",
+      "title": "Industrial Shed for Sale in Sector 4, Noida | 3,300 Sq. Mtr.",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 4",
+      "plotArea": 3300,
+      "plotAreaUnit": "sqm",
+      "price": 400000000,
+      "photos": [
+        "v-032-01.webp",
+        "v-032-02.webp",
+        "v-032-03.webp"
+      ]
+    },
+    {
+      "ref": "V-031",
+      "title": "North-Facing Industrial Shed in Sector 3, Noida | 800 Sq. Mtr.",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 200000000,
+      "photos": [
+        "v-031-01.webp",
+        "v-031-02.webp",
+        "v-031-03.webp"
+      ]
+    },
+    {
+      "ref": "V-030",
+      "title": "Industrial shed for Sale in Sector 2, Noida | 1,950 Sq. Mtr.",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "price": 485000000,
+      "photos": [
+        "v-030-01.webp",
+        "v-030-02.webp",
+        "v-030-03.webp"
+      ]
+    },
+    {
+      "ref": "V-029",
+      "title": "Premium Industrial Shed in Sector 2, Noida | 800 Sq. Mtr.",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 205000000,
+      "photos": [
+        "v-029-01.webp",
+        "v-029-02.webp",
+        "v-029-03.webp"
+      ]
+    },
+    {
+      "ref": "V-028",
+      "title": "840 Sq. Mtr. Industrial Shed in Sector 16, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 16",
+      "plotArea": 840,
+      "plotAreaUnit": "sqm",
+      "price": 195000000,
+      "photos": [
+        "v-028-01.webp",
+        "v-028-02.webp",
+        "v-028-03.webp"
+      ]
+    },
+    {
+      "ref": "V-027",
+      "title": "800 Sq. Mtr. Industrial Shed on 45-Metre Road in Sector 4, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 4",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 185000000,
+      "photos": [
+        "v-027-01.webp",
+        "v-028-02.webp",
+        "v-028-03.webp"
+      ]
+    },
+    {
+      "ref": "V-026",
+      "title": "780 Sq. Mtr. Industrial Shed on 18-Metre Road in Sector 3, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 780,
+      "plotAreaUnit": "sqm",
+      "price": 215000000,
+      "photos": [
+        "v-026-01.webp",
+        "v-029-03.webp",
+        "v-026-03.webp"
+      ]
+    },
+    {
+      "ref": "V-025",
+      "title": "416 Sq. Mtr. Industrial Shed for Sale in Sector 2, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 125000000,
+      "photos": [
+        "v-025-01.webp",
+        "v-025-02.webp",
+        "v-025-03.webp"
+      ]
+    },
+    {
+      "ref": "V-024",
+      "title": "400 Sq. Mtr. Industrial Shed on 18m Road in Sector 2, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 400,
+      "plotAreaUnit": "sqm",
+      "price": 115000000,
+      "photos": [
+        "v-024-01.webp",
+        "v-024-02.webp",
+        "v-024-03.webp"
+      ]
+    },
+    {
+      "ref": "V-023",
+      "title": "455 Sq. Mtr. Industrial Shed for Sale in Sector 16, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 16",
+      "plotArea": 455,
+      "plotAreaUnit": "sqm",
+      "price": 115000000,
+      "photos": [
+        "v-023-01.webp",
+        "v-023-02.webp",
+        "v-023-03.webp"
+      ]
+    },
+    {
+      "ref": "V-022",
+      "title": "416 Sq. Mtr. Industrial Shed in Sector 4, Noida | East-Facing Property",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 4",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 90000000,
+      "photos": [
+        "v-022-01.webp",
+        "v-022-02.webp",
+        "v-022-03.webp"
+      ]
+    },
+    {
+      "ref": "V-021",
+      "title": "Industrial Shed for Sale in Sector 3, Noida | 208 Sq. Mtr.",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 208,
+      "plotAreaUnit": "sqm",
+      "price": 80000000,
+      "photos": [
+        "v-021-01.webp",
+        "v-021-02.webp",
+        "v-021-03.webp"
+      ]
+    },
+    {
+      "ref": "V-020",
+      "title": "208 Sq. Mtr. Industrial Shed for Sale in Sector 2, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 208,
+      "plotAreaUnit": "sqm",
+      "price": 75000000,
+      "photos": [
+        "v-020-01.webp",
+        "v-020-02.webp",
+        "v-020-03.webp"
+      ]
+    },
+    {
+      "ref": "J-021",
+      "title": "12,000 Sq. Mtr. Industrial Shed for Sale in Ecotech 1 Extension",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 12000,
+      "plotAreaUnit": "sqm",
+      "price": 700000000,
+      "photos": [
+        "j-021-01.webp",
+        "j-021-02.webp",
+        "j-021-03.webp"
+      ]
+    },
+    {
+      "ref": "J-020",
+      "title": "450 Sq. Mtr. Functional Industrial Shed for Sale in Sector 63",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 95000000,
+      "photos": [
+        "j-020-01.webp",
+        "j-020-02.webp",
+        "j-020-03.webp"
+      ]
+    },
+    {
+      "ref": "V-019",
+      "title": "2400 Sq. Mtr. Industrial Cum Office Building for Sale in Sector 3, Noida",
+      "type": "office-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 2400,
+      "plotAreaUnit": "sqm",
+      "price": 745000000,
+      "photos": [
+        "v-019-01.webp",
+        "v-019-02.webp",
+        "v-019-03.webp",
+        "v-071-04.webp",
+        "v-019-05.webp",
+        "v-019-06.webp"
+      ]
+    },
+    {
+      "ref": "V-018",
+      "title": "1920 Sq. Mtr. Industrial Cum Office Building for Sale in Sector 16, Noida",
+      "type": "office-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 16",
+      "plotArea": 1920,
+      "plotAreaUnit": "sqm",
+      "price": 600000000,
+      "photos": [
+        "v-018-01.webp",
+        "v-052-03.webp",
+        "v-039-04.webp",
+        "v-018-04.webp"
+      ]
+    },
+    {
+      "ref": "V-017",
+      "title": "3300 Sq. Mtr. Industrial Cum Office Building for Sale in Sector 4, Noida",
+      "type": "office-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 4",
+      "plotArea": 3300,
+      "plotAreaUnit": "sqm",
+      "price": 600000000,
+      "photos": [
+        "v-017-01.webp",
+        "v-017-02.webp",
+        "v-017-03.webp",
+        "v-019-02.webp"
+      ]
+    },
+    {
+      "ref": "V-016",
+      "title": "780 sq m. Office Cum Industrial Building, Noida",
+      "type": "office-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 780,
+      "plotAreaUnit": "sqm",
+      "price": 265000000,
+      "photos": [
+        "v-016-01.webp",
+        "v-016-02.webp",
+        "v-016-03.webp",
+        "v-016-04.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-016-05.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "J-018",
+      "title": "250 Sq. Mtr. Corner Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 250,
+      "plotAreaUnit": "sqm",
+      "price": 85000000,
+      "photos": [
+        "j-018-01.webp",
+        "j-018-02.webp",
+        "j-018-03.webp"
+      ]
+    },
+    {
+      "ref": "J-016",
+      "title": "Industrial Shed for Rent in Ecotech 11, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "rentMonthly": 550000,
+      "photos": [
+        "j-016-01.webp",
+        "j-016-02.webp",
+        "j-016-03.webp"
+      ]
+    },
+    {
+      "ref": "J-015",
+      "title": "2000 Sq. Mtr. Industrial Shed for Sale in Ecotech 11",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "price": 160000000,
+      "photos": [
+        "j-015-01.webp",
+        "j-015-02.webp",
+        "j-016-02.webp"
+      ]
+    },
+    {
+      "ref": "J-014",
+      "title": "1000 Sq. Mtr. Industrial Shed for Sale in Ecotech 11",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 95000000,
+      "photos": [
+        "j-014-01.webp",
+        "j-016-02.webp",
+        "j-014-03.webp"
+      ]
+    },
+    {
+      "ref": "V-015",
+      "title": "BM+4 Industrial Cum Office Building in Sector 16, Noida",
+      "type": "office-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 16",
+      "plotArea": 840,
+      "plotAreaUnit": "sqm",
+      "price": 235000000,
+      "photos": [
+        "v-015-01.webp",
+        "v-018-04.webp",
+        "v-039-04.webp",
+        "v-015-04.webp",
+        "v-015-05.webp",
+        "v-015-06.webp"
+      ]
+    },
+    {
+      "ref": "J-013",
+      "title": "450 Sq. Mtr. Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 130000000,
+      "photos": [
+        "j-013-01.webp",
+        "j-013-02.webp",
+        "j-013-03.webp"
+      ]
+    },
+    {
+      "ref": "V-014",
+      "title": "Industrial Cum Office Building for Sale in Sector 4, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 4",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 225000000,
+      "photos": [
+        "v-014-01.webp",
+        "v-019-02.webp",
+        "v-014-03.webp",
+        "v-014-04.webp"
+      ]
+    },
+    {
+      "ref": "V-013",
+      "title": "Office Cum Industrial Building in Sector 3, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 780,
+      "plotAreaUnit": "sqm",
+      "price": 255000000,
+      "photos": [
+        "v-013-01.webp",
+        "v-013-02.webp",
+        "v-013-03.webp",
+        "v-013-04.webp",
+        "v-013-05.webp"
+      ]
+    },
+    {
+      "ref": "V-012",
+      "title": "Industrial Cum Office Building for Sale in Sector 16, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 16",
+      "plotArea": 455,
+      "plotAreaUnit": "sqm",
+      "price": 145000000,
+      "photos": [
+        "v-012-01.webp",
+        "v-012-02.webp",
+        "v-012-03.webp",
+        "v-012-04.webp"
+      ]
+    },
+    {
+      "ref": "V-011",
+      "title": "Industrial Cum Office Building for Sale in Sector 4, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 4",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 125000000,
+      "photos": [
+        "v-011-01.webp",
+        "v-011-02.webp",
+        "v-011-03.webp",
+        "v-011-04.webp",
+        "v-011-05.webp"
+      ]
+    },
+    {
+      "ref": "V-010",
+      "title": "Industrial Cum Office Building for Sale in Sector 3, Noida | 208 sq.m",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 208,
+      "plotAreaUnit": "sqm",
+      "price": 95000000,
+      "photos": [
+        "v-010-01.webp",
+        "v-010-02.webp",
+        "v-013-05.webp",
+        "v-010-04.webp",
+        "v-015-06.webp"
+      ]
+    },
+    {
+      "ref": "V-009",
+      "title": "Industrial Office Building for Sale in Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "price": 600000000,
+      "photos": [
+        "v-009-01.webp",
+        "v-009-02.webp",
+        "v-009-03.webp",
+        "v-009-04.webp"
+      ]
+    },
+    {
+      "ref": "J-011",
+      "title": "Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 250000000,
+      "photos": [
+        "j-011-01.webp"
+      ]
+    },
+    {
+      "ref": "J-010",
+      "title": "Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 215000000,
+      "photos": [
+        "j-010-01.webp"
+      ]
+    },
+    {
+      "ref": "J-009",
+      "title": "Industrial Building for Sale in H Block, Sector 63",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 220000000,
+      "photos": [
+        "j-009-01.webp"
+      ]
+    },
+    {
+      "ref": "J-008",
+      "title": "Industrial Shed for Sale in Ecotech-1 Extension",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 240000000,
+      "photos": [
+        "j-008-01.webp",
+        "j-008-02.webp",
+        "j-008-03.webp",
+        "j-008-04.webp",
+        "j-008-05.webp",
+        "j-008-06.webp"
+      ]
+    },
+    {
+      "ref": "V-008",
+      "title": "North-Facing Industrial Office Building in Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "price": 650000000,
+      "photos": [
+        "v-008-01.webp",
+        "v-037-03.webp",
+        "v-037-02.webp",
+        "v-008-04.webp"
+      ]
+    },
+    {
+      "ref": "V-007",
+      "title": "1950 Sq.m Industrial Building for Sale in Sector 2 Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "price": 550000000,
+      "photos": [
+        "v-007-01.webp",
+        "v-017-02.webp",
+        "v-019-02.webp",
+        "v-007-04.webp",
+        "v-017-03.webp"
+      ]
+    },
+    {
+      "ref": "V-006",
+      "title": "800 Sq.m Industrial Property for Sale in Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 280000000,
+      "photos": [
+        "v-006-01.webp",
+        "v-006-02.webp",
+        "v-069-04.webp",
+        "v-006-04.webp",
+        "v-006-05.webp"
+      ]
+    },
+    {
+      "ref": "V-005",
+      "title": "Industrial Office Building for Sale in Noida Sector 2",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 270000000,
+      "photos": [
+        "v-005-01.webp",
+        "v-005-02.webp",
+        "v-014-03.webp",
+        "v-014-04.webp",
+        "v-007-04.webp"
+      ]
+    },
+    {
+      "ref": "V-004",
+      "title": "800 Sq.m Industrial Building for Sale in Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 255000000,
+      "photos": [
+        "v-004-01.webp",
+        "v-017-02.webp",
+        "v-019-02.webp",
+        "v-014-04.webp"
+      ]
+    },
+    {
+      "ref": "V-003",
+      "title": "Industrial Cum Office Building | Sector 2 Noida | 416 sq.m",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 160000000,
+      "photos": [
+        "v-003-01.webp",
+        "v-017-02.webp",
+        "v-019-02.webp",
+        "v-014-04.webp"
+      ]
+    },
+    {
+      "ref": "J-006",
+      "title": "Industrial Cum Office Space Building for Sale",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 150000000,
+      "photos": [
+        "j-006-01.webp",
+        "v-015-05.webp",
+        "j-006-03.webp",
+        "v-015-06.webp"
+      ]
+    },
+    {
+      "ref": "V-002",
+      "title": "Industrial Cum Office Building for Sale in Sector 2 Noida | 400 Sq.m",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 400,
+      "plotAreaUnit": "sqm",
+      "price": 150000000,
+      "photos": [
+        "v-002-01.webp",
+        "v-002-02.webp",
+        "v-002-03.webp",
+        "v-040-03.webp",
+        "v-002-05.webp"
+      ]
+    },
+    {
+      "ref": "J-005",
+      "title": "Industrial Cum Office Space Building for Sale in Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 145000000,
+      "photos": [
+        "j-005-01.webp",
+        "j-005-02.webp",
+        "j-005-03.webp",
+        "v-013-04.webp"
+      ]
+    },
+    {
+      "ref": "J-003",
+      "title": "Premium Industrial Cum Office Space Building For Sale",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 400,
+      "plotAreaUnit": "sqm",
+      "price": 135000000,
+      "photos": [
+        "j-003-01.webp",
+        "j-003-02.webp",
+        "s-001-03.webp",
+        "j-003-04.webp",
+        "j-003-05.webp"
+      ]
+    },
+    {
+      "ref": "H-141",
+      "title": "Industrial Building for Sale in Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 59",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 200000000,
+      "photos": [
+        "h-141-01.webp"
+      ]
+    },
+    {
+      "ref": "H-139",
+      "title": "Corporate Building for Sale in Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 136",
+      "plotArea": 1028,
+      "plotAreaUnit": "sqm",
+      "price": 339500000,
+      "photos": [
+        "h-139-01.webp",
+        "h-139-02.webp",
+        "h-139-03.webp"
+      ]
+    },
+    {
+      "ref": "H-131",
+      "title": "Industrial Shed For Sale in Sector 63, Noida",
+      "type": "shed",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 210000000,
+      "photos": [
+        "h-131-01.webp"
+      ]
+    },
+    {
+      "ref": "H-128",
+      "title": "Industrial Shed For Rent in Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 155",
+      "coveredArea": 5500,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 200000,
+      "photos": [
+        "h-128-01.webp"
+      ]
+    },
+    {
+      "ref": "H-127",
+      "title": "Industrial Shed For Rent in Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 155",
+      "coveredArea": 12000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 350000,
+      "photos": [
+        "h-127-01.webp"
+      ]
+    },
+    {
+      "ref": "H-126",
+      "title": "Industrial Building For Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 155",
+      "coveredArea": 350000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 7000000,
+      "photos": [
+        "h-126-01.webp"
+      ]
+    },
+    {
+      "ref": "H-125",
+      "title": "Industrial Building for Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 155",
+      "coveredArea": 26000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 650000,
+      "photos": [
+        "h-125-01.webp"
+      ]
+    },
+    {
+      "ref": "H-124",
+      "title": "Industrial Shed For Rent in Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "coveredArea": 30000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 750000,
+      "photos": [
+        "h-124-01.webp",
+        "h-124-02.webp",
+        "h-124-03.webp"
+      ]
+    },
+    {
+      "ref": "H-123",
+      "title": "Industrial Factory For Rent in Greater Noida",
+      "type": "factory",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "coveredArea": 25000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 625000,
+      "photos": [
+        "h-123-01.webp"
+      ]
+    },
+    {
+      "ref": "H-121",
+      "title": "Industrial Building For Rent",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "address": "H Block, Sector 63",
+      "coveredArea": 20000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 700000,
+      "photos": [
+        "h-121-01.webp",
+        "h-121-02.webp",
+        "h-121-03.webp",
+        "h-121-04.webp"
+      ]
+    },
+    {
+      "ref": "H-117",
+      "title": "Industrial Shed For Rent in Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "coveredArea": 180000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 5400000,
+      "photos": [
+        "h-117-01.webp",
+        "h-117-02.webp",
+        "h-117-03.webp",
+        "h-117-04.webp"
+      ]
+    },
+    {
+      "ref": "H-111",
+      "title": "Industrial Shed For Rent in Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "coveredArea": 22000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 616000,
+      "photos": [
+        "h-111-01.webp"
+      ]
+    },
+    {
+      "ref": "H-110",
+      "title": "Industrial Plot For Rent in Greater Noida",
+      "type": "industrial-plot",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 21000,
+      "plotAreaUnit": "sqft",
+      "rentMonthly": 630000,
+      "photos": [
+        "h-110-01.webp"
+      ]
+    },
+    {
+      "ref": "H-107",
+      "title": "450 Sq. Mtr Industrial Building For Rent",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "coveredArea": 8000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 265000,
+      "photos": [
+        "h-107-01.webp"
+      ]
+    },
+    {
+      "ref": "H-106",
+      "title": "Industrial Building For Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 67",
+      "coveredArea": 26000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 910000,
+      "photos": [
+        "h-106-01.webp"
+      ]
+    },
+    {
+      "ref": "H-105",
+      "title": "Industrial Building For Rent in Noida Sector 67",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 67",
+      "coveredArea": 11000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 500000,
+      "photos": [],
+      "photosHeldBack": [
+        {
+          "file": "h-105-01.png",
+          "reason": "carries the logo of another firm"
+        }
+      ]
+    },
+    {
+      "ref": "H-104",
+      "title": "Industrial Building For Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 20000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 700000,
+      "photos": [
+        "h-104-01.webp"
+      ]
+    },
+    {
+      "ref": "H-103",
+      "title": "800 Sq. Mtr Industrial Building For Rent",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 60",
+      "coveredArea": 14000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 448000,
+      "photos": [
+        "h-103-01.webp"
+      ]
+    },
+    {
+      "ref": "H-102",
+      "title": "1000 Sq. Mtr Industrial Building For Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 67",
+      "coveredArea": 20000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 800000,
+      "photos": [],
+      "photosHeldBack": [
+        {
+          "file": "h-102-01.png",
+          "reason": "carries the logo of another firm"
+        }
+      ]
+    },
+    {
+      "ref": "H-101",
+      "title": "Industrial Building for Rent Noida Sector 63",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 7500,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 250000,
+      "photos": [],
+      "photosHeldBack": [
+        {
+          "file": "h-101-01.png",
+          "reason": "carries the logo of another firm"
+        }
+      ]
+    },
+    {
+      "ref": "S-014",
+      "title": "Industrial Office Space For Rent",
+      "type": "office-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "coveredArea": 10000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 800000,
+      "photos": [
+        "s-014-01.webp",
+        "s-014-02.webp",
+        "s-014-03.webp",
+        "s-014-04.webp"
+      ]
+    },
+    {
+      "ref": "S-013",
+      "title": "Industrial Office Space For Rent",
+      "type": "office-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "coveredArea": 8000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 640000,
+      "photos": [
+        "s-013-01.webp",
+        "s-013-02.webp",
+        "s-013-03.webp",
+        "s-013-04.webp"
+      ]
+    },
+    {
+      "ref": "S-012",
+      "title": "Industrial Office Space for Rent",
+      "type": "office-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "coveredArea": 6000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 480000,
+      "photos": [
+        "s-012-01.webp",
+        "s-012-02.webp",
+        "s-012-03.webp"
+      ]
+    },
+    {
+      "ref": "S-011",
+      "title": "Industrial Office Space for Rent",
+      "type": "office-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 4",
+      "coveredArea": 2500,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 200000,
+      "photos": [
+        "s-011-01.webp",
+        "s-011-02.webp",
+        "s-011-03.webp",
+        "s-011-04.webp"
+      ]
+    },
+    {
+      "ref": "S-010",
+      "title": "Industrial Office Space for Rent",
+      "type": "office-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "coveredArea": 4000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 320000,
+      "photos": [
+        "s-010-01.webp",
+        "s-010-02.webp",
+        "v-019-05.webp",
+        "s-010-04.webp"
+      ]
+    },
+    {
+      "ref": "S-009",
+      "title": "Industrial Office Space For Rent",
+      "type": "office-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "coveredArea": 3000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 250000,
+      "photos": [
+        "s-009-01.webp",
+        "s-009-02.webp",
+        "s-009-03.webp"
+      ]
+    },
+    {
+      "ref": "H-084",
+      "title": "Industrial Building for Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 68",
+      "address": "A Block, Sector 68",
+      "coveredArea": 55000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 1650000,
+      "photos": [
+        "h-084-01.webp"
+      ]
+    },
+    {
+      "ref": "H-083",
+      "title": "Industrial Building for Rent",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 59",
+      "coveredArea": 25000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 750000,
+      "photos": [
+        "h-083-01.webp"
+      ]
+    },
+    {
+      "ref": "H-080",
+      "title": "Industrial Building for Rent",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 12500,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 430000,
+      "photos": [
+        "h-080-01.webp"
+      ]
+    },
+    {
+      "ref": "H-079",
+      "title": "Industrial Building For Rent",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 8000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 300000,
+      "photos": [
+        "h-079-01.webp",
+        "h-079-02.webp",
+        "h-079-03.webp"
+      ]
+    },
+    {
+      "ref": "H-078",
+      "title": "Industrial Building for Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 67",
+      "coveredArea": 25000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 900000,
+      "photos": [
+        "h-078-01.webp",
+        "h-078-02.webp"
+      ]
+    },
+    {
+      "ref": "H-076",
+      "title": "Industrial Shed for Rent in Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Site 4",
+      "coveredArea": 50000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 3000000,
+      "photos": [
+        "h-076-01.webp",
+        "h-076-02.webp"
+      ]
+    },
+    {
+      "ref": "P-03",
+      "title": "Industrial Factory For Sale",
+      "type": "factory",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "plotArea": 9135,
+      "plotAreaUnit": "sqm",
+      "price": 700000000,
+      "photos": [
+        "p-03-01.webp",
+        "p-03-02.webp",
+        "p-03-03.webp",
+        "p-03-04.webp",
+        "p-03-05.webp",
+        "p-03-06.webp",
+        "p-03-07.webp",
+        "p-03-08.webp"
+      ]
+    },
+    {
+      "ref": "H-067",
+      "title": "Industrial Building for Rent",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 10760,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 1200000,
+      "photos": [
+        "h-067-01.webp",
+        "h-067-02.webp",
+        "h-067-03.webp"
+      ]
+    },
+    {
+      "ref": "H-061",
+      "title": "Industrial Building For Rent",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "address": "H Block, Sector 63",
+      "coveredArea": 5000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 350000,
+      "photos": [
+        "h-061-01.webp",
+        "h-061-02.webp"
+      ]
+    },
+    {
+      "ref": "H-060",
+      "title": "Industrial Factory For Lease",
+      "type": "factory",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "coveredArea": 33000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 1000000,
+      "photos": [
+        "h-060-01.webp",
+        "h-060-02.webp"
+      ]
+    },
+    {
+      "ref": "H-035",
+      "title": "Industrial Building for Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 58",
+      "coveredArea": 40000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 1160000,
+      "photos": [
+        "h-035-01.webp",
+        "h-035-02.webp",
+        "h-035-03.webp"
+      ]
+    },
+    {
+      "ref": "H-034",
+      "title": "Industrial Building For Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "coveredArea": 40000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 1280000,
+      "photos": [
+        "h-034-02.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "h-034-01.png",
+          "reason": "carries the logo of another firm"
+        }
+      ]
+    },
+    {
+      "ref": "H-033",
+      "title": "Industrial Building For Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 58",
+      "coveredArea": 50000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 1500000,
+      "photos": [
+        "h-033-02.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "h-033-01.png",
+          "reason": "carries the logo of another firm"
+        }
+      ]
+    },
+    {
+      "ref": "H-032",
+      "title": "Industrial Building For Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 15000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 450000,
+      "photos": [
+        "h-032-02.webp",
+        "h-032-03.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "h-032-01.png",
+          "reason": "carries the logo of another firm"
+        }
+      ]
+    },
+    {
+      "ref": "H-012",
+      "title": "Industrial Plot for Lease in Noida",
+      "type": "industrial-plot",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 155",
+      "plotArea": 100000,
+      "plotAreaUnit": "sqft",
+      "rentMonthly": 4500000,
+      "photos": [
+        "h-012-01.webp"
+      ]
+    },
+    {
+      "ref": "H-011",
+      "title": "Independent Industrial Building for Lease",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 14000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 490000,
+      "photos": [
+        "h-011-01.webp"
+      ]
+    },
+    {
+      "ref": "H-010",
+      "title": "Brand New Industrial Building for Lease",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "coveredArea": 10500,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 350000,
+      "photos": [
+        "h-010-01.webp"
+      ]
+    },
+    {
+      "ref": "H-009",
+      "title": "Industrial Space for Lease Noida Sector 90",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 90",
+      "coveredArea": 127000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 3500000,
+      "photos": [
+        "h-009-01.webp",
+        "h-009-02.webp",
+        "h-009-03.webp"
+      ]
+    },
+    {
+      "ref": "R-412",
+      "title": "Industrial Shed with Office for Lease – Ecotech 1 Extension-1, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "coveredArea": 33000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 990000,
+      "photos": [
+        "r-412-01.webp"
+      ]
+    },
+    {
+      "ref": "R-411",
+      "title": "Industrial Shed for Lease – Ecotech 12, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 12",
+      "coveredArea": 22000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 770000,
+      "photos": [
+        "r-411-01.webp"
+      ]
+    },
+    {
+      "ref": "R-410",
+      "title": "Industrial Building for Lease – Site 4, Surajpur Industrial Area, Greater Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Site 4",
+      "coveredArea": 65000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 1820000,
+      "photos": [
+        "r-410-01.webp"
+      ]
+    },
+    {
+      "ref": "R-409",
+      "title": "Industrial Building for Lease – Site 5, Greater Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Site 5",
+      "coveredArea": 15000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 375000,
+      "photos": [
+        "r-409-01.webp"
+      ]
+    },
+    {
+      "ref": "R-407",
+      "title": "Industrial Shed for Lease in Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "landmark": "Toy City",
+      "coveredArea": 8300,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 300000,
+      "photos": [
+        "r-407-01.webp"
+      ]
+    },
+    {
+      "ref": "R-406",
+      "title": "4000 Sq. Mtr Industrial Shed for Lease",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "coveredArea": 17000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 490000,
+      "photos": [
+        "r-406-01.webp",
+        "r-406-02.webp",
+        "r-406-03.webp"
+      ]
+    },
+    {
+      "ref": "R-405",
+      "title": "Industrial Shed Cum Office for Lease – Ecotech-1 Extension",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "coveredArea": 33000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 850000,
+      "photos": [
+        "r-405-01.webp"
+      ]
+    },
+    {
+      "ref": "R-404",
+      "title": "Industrial Plot for Sale in Noida",
+      "type": "industrial-plot",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "plotArea": 5600,
+      "plotAreaUnit": "sqm",
+      "price": 350000000,
+      "photos": [
+        "r-404-01.webp"
+      ]
+    },
+    {
+      "ref": "R-403",
+      "title": "Industrial Shed for Rent in Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "coveredArea": 25000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 550000,
+      "photos": [
+        "r-403-01.webp",
+        "r-403-02.webp",
+        "r-403-03.webp"
+      ]
+    },
+    {
+      "ref": "R-402",
+      "title": "Industrial Plot For Sale in Ecotech-1, Greater Noida",
+      "type": "industrial-plot",
+      "deal": "sale",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 240000000,
+      "photos": [
+        "r-402-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3099",
+      "title": "Industrial Shed for Lease in Ecotech 3",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "coveredArea": 6500,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 250000,
+      "photos": [
+        "t-3099-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3098",
+      "title": "Industrial Building for Lease – Greater Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "coveredArea": 42000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 840000,
+      "photos": [
+        "t-3098-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3097",
+      "title": "Functional Industrial Shed for Lease – Ecotech-I Extension, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "coveredArea": 9000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 270000,
+      "photos": [
+        "t-3097-01.webp",
+        "t-3097-02.webp",
+        "t-3097-03.webp"
+      ]
+    },
+    {
+      "ref": "T-3095",
+      "title": "Industrial Shed for Lease – Ecotech 2, Greater Noida",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "landmark": "Udyog Vihar",
+      "coveredArea": 300000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 8000000,
+      "photos": [
+        "t-3095-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3094",
+      "title": "Industrial Property For Lease Ecotech 2 Greater Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "coveredArea": 35000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 980000,
+      "photos": [
+        "t-3094-01.webp",
+        "t-3094-02.webp",
+        "t-3094-03.webp"
+      ]
+    },
+    {
+      "ref": "T-3084",
+      "title": "Industrial Factory For Sale in Noida Sector 63",
+      "type": "factory",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 185000000,
+      "photos": [
+        "t-3084-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3081",
+      "title": "Factory For Sale in Noida",
+      "type": "factory",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 165000000,
+      "photos": [
+        "t-3081-01.webp",
+        "t-3081-02.webp",
+        "t-3081-03.webp"
+      ]
+    },
+    {
+      "ref": "T-3080",
+      "title": "Factory For Sale in Noida",
+      "type": "factory",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 64",
+      "plotArea": 3600,
+      "plotAreaUnit": "sqm",
+      "price": 480000000,
+      "photos": [
+        "t-3080-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3079",
+      "title": "A Newly 450 Sq. Mtr Functional Plot for Sale in Sector 63",
+      "type": "industrial-plot",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 90000000,
+      "photos": [
+        "t-3079-01.webp",
+        "t-3079-02.webp"
+      ]
+    },
+    {
+      "ref": "T-3078",
+      "title": "1000 Sq. Mtr Industrial Building for Sale Noida Sector 63",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 219000000,
+      "photos": [
+        "t-3078-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3077",
+      "title": "Industrial Factory For Sale In Noida Sector 63",
+      "type": "factory",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 170000000,
+      "photos": [
+        "t-3077-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3076",
+      "title": "Brand New Industrial Factory for Sale",
+      "type": "factory",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 250,
+      "plotAreaUnit": "sqm",
+      "price": 71000000,
+      "photos": [
+        "t-3076-01.webp",
+        "t-3076-02.webp",
+        "t-3076-03.webp"
+      ]
+    },
+    {
+      "ref": "T-3075",
+      "title": "Industrial Building for Resale in Sector-63 Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 180000000,
+      "photos": [
+        "t-3075-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3074",
+      "title": "Industrial Building For Rent",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 125000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 5500000,
+      "photos": [
+        "t-3074-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3058",
+      "title": "Factory for Sale in Sector 59, Noida",
+      "type": "factory",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 59",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 349000000,
+      "photos": [
+        "t-3058-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3035",
+      "title": "26000 Sq. Ft Industrial Building for Sale",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 57",
+      "plotArea": 1222,
+      "plotAreaUnit": "sqm",
+      "price": 230000000,
+      "photos": [
+        "t-3035-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3034",
+      "title": "Industrial Building for Sale",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 160000000,
+      "photos": [
+        "t-3034-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3033",
+      "title": "50000 Sq. Ft Industrial Building for Sale",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 57",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 350000000,
+      "photos": [
+        "t-3033-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3032",
+      "title": "Industrial Building for Sale in Noida",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 59",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 340000000,
+      "photos": [
+        "t-3032-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3031",
+      "title": "1200 Sq. Mtr Industrial Building for Sale",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 57",
+      "plotArea": 1200,
+      "plotAreaUnit": "sqm",
+      "price": 230000000,
+      "photos": [
+        "t-3031-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3030",
+      "title": "1800 Sq. Mtr Industrial Shed for Rent",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 16000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 700000,
+      "photos": [
+        "t-3030-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3029",
+      "title": "450 Sq. Mtr Industrial Building for Rent",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 11000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 400000,
+      "photos": [
+        "t-3058-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3028",
+      "title": "Industrial Building for Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "coveredArea": 45000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 1400000,
+      "photos": [
+        "t-3028-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3027",
+      "title": "Brand New Industrial Building for Sale",
+      "type": "industrial-building",
+      "deal": "sale",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 230000000,
+      "photos": [
+        "t-3027-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3026",
+      "title": "Industrial Building for Rent in Noida",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 57",
+      "coveredArea": 16000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 600000,
+      "photos": [
+        "t-3026-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3024",
+      "title": "High-Power Industrial Building for Lease",
+      "type": "industrial-building",
+      "deal": "rent",
+      "city": "Noida",
+      "locality": "Sector 140A",
+      "coveredArea": 56000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 1680000,
+      "photos": [
+        "t-3024-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3013",
+      "title": "Industrial Shed for Lease – Surajpur Site C",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Surajpur Site C",
+      "coveredArea": 9000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 260000,
+      "photos": [
+        "t-3013-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3001",
+      "title": "Industrial Shed for Lease Ecotech III",
+      "type": "shed",
+      "deal": "rent",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "coveredArea": 9000,
+      "coveredAreaUnit": "sqft",
+      "rentMonthly": 275000,
+      "photos": [
+        "t-3001-01.webp",
+        "t-3001-02.webp"
+      ]
+    }
+  ]
+}

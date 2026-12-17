@@ -2,13 +2,16 @@
 
 import { Fragment, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, BookOpen, BriefcaseBusiness, Building2, ChevronRight, CirclePlus, Factory, House, Info, LandPlot, Mail, Map, MapPin, Menu, Phone, ShieldCheck, X } from "lucide-react";
+import { ArrowRight, BookOpen, BriefcaseBusiness, Building2, ChevronRight, CirclePlus, Factory, HandCoins, House, Info, LandPlot, LayoutGrid, Mail, Map, MapPin, Menu, Phone, ShieldCheck, Warehouse, X } from "lucide-react";
 
 const ICONS = {
   Projects: Building2,
   Homes: House,
+  "All listings": LayoutGrid,
   Commercial: BriefcaseBusiness,
   Industrial: Factory,
+  Warehouse,
+  Preleased: HandCoins,
   Plots: LandPlot,
   Areas: MapPin,
   Guides: BookOpen,

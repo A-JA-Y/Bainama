@@ -1,12 +1,15 @@
 // Hub (pillar) and spoke pages from the Bainama site plan ("Site structure" sheet).
 // `source` says what each page lists:
-//   { kind: "listings", types, deals, cities }  -> commercial listings (admin → Listings)
+//   { kind: "listings", types, deals, cities }  -> listings (admin → Listings); leave `types` out for every type
 //   { kind: "projects", cities, typology, statuses } -> projects (admin → Projects)
 // Gates: "listings3" = needs 3+ live items; "plots" = needs at least one live plot item.
 
 const NOIDA = ["Noida"];
 const GREATER_NOIDA = ["Greater Noida", "Greater Noida West"];
 const NCR = ["Noida", "Greater Noida", "Greater Noida West", "Yamuna Expressway"];
+// The listing types (lib/listing-schema.js) each family of pages draws on.
+const COMMERCIAL = ["office", "it-ites", "coworking", "retail", "shop", "showroom", "commercial-building", "commercial-plot", "hospital", "institutional"];
+const FACTORY = ["factory", "shed", "industrial-building"];
 
 export const HUBS = [
   {
@@ -20,7 +23,7 @@ export const HUBS = [
     kd: 2,
     when: "Launch",
     photo: "sector-62-offices",
-    source: { kind: "listings", types: ["office", "coworking", "shop", "showroom"], deals: ["sale", "rent", "pre-leased"], cities: NOIDA },
+    source: { kind: "listings", types: COMMERCIAL, deals: ["sale", "rent", "pre-leased"], cities: NOIDA },
     intro:
       "Bainama lists offices, coworking seats, shops and pre-leased commercial property in Noida that our team has inspected in person. Every listing shows the covered area, the authority that leased the land, the years left on the lease and the date we last verified it, so you can shortlist before you travel.",
     faqs: [
@@ -80,7 +83,7 @@ export const HUBS = [
         volume: 600,
         kd: 0,
         when: "Launch",
-        source: { kind: "listings", types: ["office"], deals: ["sale", "rent", "pre-leased"], cities: NOIDA },
+        source: { kind: "listings", types: ["office", "it-ites"], deals: ["sale", "rent", "pre-leased"], cities: NOIDA },
         intro:
           "Office space for rent and sale in Noida, inspected by Bainama: carpet and covered area, floor, power backup, parking and the lease terms the owner expects. Sector 62, Sector 63 and the expressway sectors hold most of the stock.",
         faqs: [
@@ -106,7 +109,7 @@ export const HUBS = [
         volume: 150,
         kd: 0,
         when: "Days 31-60",
-        source: { kind: "listings", types: ["shop", "showroom"], deals: ["sale", "rent", "pre-leased"], cities: NOIDA },
+        source: { kind: "listings", types: ["shop", "showroom", "retail"], deals: ["sale", "rent", "pre-leased"], cities: NOIDA },
         intro:
           "Shops and showrooms for rent and sale in Noida's markets, with frontage, floor, carpet area and the footfall drivers nearby. Sector 18 commands the highest rents; neighbourhood markets in the residential sectors cost far less.",
         faqs: [
@@ -129,7 +132,7 @@ export const HUBS = [
         kd: 0,
         when: "Days 31-60",
         gate: "listings3",
-        source: { kind: "listings", types: ["office", "shop", "showroom", "warehouse", "factory"], deals: ["pre-leased"], cities: NCR },
+        source: { kind: "listings", deals: ["pre-leased"], cities: NCR },
         intro:
           "Pre-leased (tenanted) commercial property in Noida and Greater Noida, for investors who want rent from day one. Each listing shows the tenant type, the current rent, the lease term remaining and the yield on the asking price.",
         faqs: [
@@ -151,7 +154,7 @@ export const HUBS = [
         volume: 100,
         kd: 0,
         when: "Days 1-30",
-        source: { kind: "listings", types: ["office", "coworking", "shop", "showroom"], deals: ["sale", "rent", "pre-leased"], cities: GREATER_NOIDA },
+        source: { kind: "listings", types: COMMERCIAL, deals: ["sale", "rent", "pre-leased"], cities: GREATER_NOIDA },
         intro:
           "Offices, shops and showrooms in Greater Noida, listed separately from Noida because buyers search the two cities differently and the authority, rates and rules differ (GNIDA instead of the Noida Authority).",
         faqs: [
@@ -174,7 +177,7 @@ export const HUBS = [
     kd: 0,
     when: "Launch",
     photo: "industrial-shed",
-    source: { kind: "listings", types: ["factory", "shed"], deals: ["sale"], cities: NOIDA },
+    source: { kind: "listings", types: FACTORY, deals: ["sale"], cities: NOIDA },
     intro:
       "Factories for sale in Noida with the facts manufacturers ask for first: plot and covered area, sanctioned power load in kVA, floor height, building age, fire NOC status and the years left on the industrial lease. Every listing was inspected by Bainama and shows the date it was verified.",
     faqs: [
@@ -208,7 +211,7 @@ export const HUBS = [
         volume: 100,
         kd: 0,
         when: "Launch",
-        source: { kind: "listings", types: ["factory", "shed"], deals: ["rent"], cities: NOIDA },
+        source: { kind: "listings", types: FACTORY, deals: ["rent"], cities: NOIDA },
         intro:
           "Factories and industrial sheds for rent in Noida with monthly rent, covered area, power load, floor height and loading access, all checked at a site visit. Renting is the faster route for most MSMEs because it avoids the authority transfer process.",
         faqs: [
@@ -230,7 +233,7 @@ export const HUBS = [
         volume: 60,
         kd: null,
         when: "Launch",
-        source: { kind: "listings", types: ["factory", "shed"], deals: ["rent"], cities: GREATER_NOIDA },
+        source: { kind: "listings", types: FACTORY, deals: ["rent"], cities: GREATER_NOIDA },
         intro:
           "Factories and sheds for rent in Greater Noida's industrial areas (Ecotech, Kasna and Surajpur), with the rent, area, power load and floor height verified on site.",
         faqs: [
@@ -248,7 +251,7 @@ export const HUBS = [
         volume: 50,
         kd: 0,
         when: "Launch",
-        source: { kind: "listings", types: ["factory", "shed"], deals: ["sale"], cities: GREATER_NOIDA },
+        source: { kind: "listings", types: FACTORY, deals: ["sale"], cities: GREATER_NOIDA },
         intro:
           "Factories for sale in Greater Noida, with GNIDA lease details, power load, built-up area and building age. Search results for Greater Noida differ from Noida's, so we keep them on their own page.",
         faqs: [

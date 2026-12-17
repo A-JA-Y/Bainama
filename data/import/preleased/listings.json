@@ -1,0 +1,2335 @@
+{
+  "name": "Preleased property for sale",
+  "note": "Imported once into the database by `npm run import:listings`. After that the listings are edited in the admin, not here.",
+  "defaults": {
+    "status": "live",
+    "dateVerified": "",
+    "possession": ""
+  },
+  "listings": [
+    {
+      "ref": "J-050",
+      "title": "Preleased IT/ITES Commercial Building for Sale in Sector 68, Noida",
+      "type": "it-ites",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 68",
+      "plotArea": 8000,
+      "plotAreaUnit": "sqm",
+      "price": 3000000000,
+      "tenantRentMonthly": 20300000,
+      "leaseTerm": "9 years",
+      "photos": [
+        "j-050-01.webp",
+        "j-050-02.webp",
+        "j-050-03.webp"
+      ]
+    },
+    {
+      "ref": "J-049",
+      "title": "54,000 Sq. Mtr. Preleased Industrial Shed in Ecotech 1 Extension, Greater Noida",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 54000,
+      "plotAreaUnit": "sqm",
+      "price": 2200000000,
+      "tenantRentMonthly": 12000000,
+      "leaseTerm": "9 years",
+      "photos": [
+        "j-049-01.webp",
+        "j-049-02.webp",
+        "j-049-03.webp"
+      ]
+    },
+    {
+      "ref": "J-048",
+      "title": "8,000 Sq. Mtr. Preleased Industrial Shed for Sale in Site-5, Greater Noida",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Site 5",
+      "plotArea": 8000,
+      "plotAreaUnit": "sqm",
+      "price": 580000000,
+      "tenantRentMonthly": 1700000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "j-048-01.webp",
+        "j-048-02.webp",
+        "j-048-03.webp"
+      ]
+    },
+    {
+      "ref": "J-047",
+      "title": "10,000 Sq. Mtr. Preleased Industrial Shed in Ecotech 3",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 3",
+      "area": "ecotech-3",
+      "plotArea": 10000,
+      "plotAreaUnit": "sqm",
+      "price": 600000000,
+      "tenantRentMonthly": 1750000,
+      "leaseTerm": "10 years",
+      "photos": [
+        "j-047-01.webp",
+        "j-047-02.webp"
+      ]
+    },
+    {
+      "ref": "J-046",
+      "title": "Institutional Property for Sale in Film City, Noida",
+      "type": "institutional",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 16A",
+      "landmark": "Film City",
+      "plotArea": 3590,
+      "plotAreaUnit": "sqm",
+      "price": 2200000000,
+      "tenantRentMonthly": 14003556,
+      "leaseTerm": "9 years",
+      "photos": [
+        "j-046-01.webp"
+      ]
+    },
+    {
+      "ref": "J-040",
+      "title": "10,080 Sq. Mtr. Preleased Industrial Shed for Sale in Ecotech-1 Extension",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 10080,
+      "plotAreaUnit": "sqm",
+      "price": 620000000,
+      "tenantRentMonthly": 1700000,
+      "leaseTerm": "10 years",
+      "photos": [
+        "j-040-01.webp",
+        "j-040-02.webp",
+        "j-047-02.webp"
+      ]
+    },
+    {
+      "ref": "J-037",
+      "title": "Pre-Leased Industrial Shed for Sale in Site-5, Greater Noida",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Site 5",
+      "plotArea": 8800,
+      "plotAreaUnit": "sqm",
+      "price": 600000000,
+      "tenantRentMonthly": 1800000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-037-01.webp",
+        "j-037-02.webp",
+        "j-037-03.webp"
+      ]
+    },
+    {
+      "ref": "J-036",
+      "title": "4,000 Sq. Mtr Preleased Industrial Property for Sale in Ecotech-1 Extension",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 300000000,
+      "tenantRentMonthly": 600000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "j-036-01.webp",
+        "j-036-02.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "j-036-03.avif",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "J-035",
+      "title": "Preleased Industrial Shed for Sale in Ecotech-2, Greater Noida",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "plotArea": 13000,
+      "plotAreaUnit": "sqm",
+      "price": 1100000000,
+      "tenantRentMonthly": 2500000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-035-01.webp",
+        "j-035-02.webp",
+        "j-035-03.webp"
+      ]
+    },
+    {
+      "ref": "X-024",
+      "title": "Corner Industrial Building for Sale in Sector 69, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 69",
+      "plotArea": 135,
+      "plotAreaUnit": "sqm",
+      "price": 46000000,
+      "tenantRentMonthly": 140000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "x-024-01.webp",
+        "x-024-02.webp",
+        "x-024-03.webp"
+      ]
+    },
+    {
+      "ref": "J-034",
+      "title": "Pre-Rented Industrial Building for Sale in Ecotech-II, Greater Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 260000000,
+      "tenantRentMonthly": 900000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-034-01.webp",
+        "j-034-02.webp",
+        "j-034-03.webp"
+      ]
+    },
+    {
+      "ref": "J-033",
+      "title": "2000 Sq. Mtr. Industrial Building for Sale in Ecotech-II, Greater Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "price": 210000000,
+      "tenantRentMonthly": 625000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-033-01.webp",
+        "j-033-02.webp",
+        "j-033-03.webp"
+      ]
+    },
+    {
+      "ref": "J-032",
+      "title": "Pre-Leased Industrial Building for Sale in Ecotech-1 Extension, Greater Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 280000000,
+      "tenantRentMonthly": 800000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-032-01.webp",
+        "j-032-02.webp",
+        "j-032-03.webp"
+      ]
+    },
+    {
+      "ref": "J-031",
+      "title": "Pre-Leased Industrial Building for Sale in Ecotech-1 Extension-1, Greater Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 250000000,
+      "tenantRentMonthly": 771000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-031-01.webp",
+        "j-031-02.webp",
+        "j-031-03.webp"
+      ]
+    },
+    {
+      "ref": "J-029",
+      "title": "Pre-Leased Industrial Building for Sale in Sector 60 Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 60",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 1200000000,
+      "tenantRentMonthly": 5000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "j-029-01.webp",
+        "j-029-02.webp",
+        "j-029-03.webp"
+      ]
+    },
+    {
+      "ref": "J-028",
+      "title": "Pre-Leased Industrial Shed in Ecotech-1 Extension-1",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "plotArea": 5000,
+      "plotAreaUnit": "sqm",
+      "price": 350000000,
+      "tenantRentMonthly": 1100000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "j-028-01.webp",
+        "j-028-02.webp",
+        "j-028-03.webp"
+      ]
+    },
+    {
+      "ref": "J-027",
+      "title": "Pre-Leased Industrial Shed for Sale in Ecotech-1 Extension",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 300000000,
+      "tenantRentMonthly": 600000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-027-01.webp",
+        "j-027-02.webp",
+        "j-027-03.webp"
+      ]
+    },
+    {
+      "ref": "J-026",
+      "title": "13,000 Sq. Mtr. Pre-Leased Industrial Shed for Sale in Ecotech-II",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "plotArea": 13000,
+      "plotAreaUnit": "sqm",
+      "price": 1000000000,
+      "tenantRentMonthly": 2500000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-026-01.webp",
+        "j-026-02.webp",
+        "j-026-03.webp"
+      ]
+    },
+    {
+      "ref": "J-025",
+      "title": "Pre-leased Industrial Building For Sale in Ecotech-1 Extension",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 270000000,
+      "tenantRentMonthly": 771000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "j-025-01.webp",
+        "j-025-02.webp",
+        "j-025-03.webp"
+      ]
+    },
+    {
+      "ref": "V-154",
+      "title": "Premium Pre-Leased Industrial Shed Investment in Sector 85",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 85",
+      "plotArea": 2100,
+      "plotAreaUnit": "sqm",
+      "price": 330000000,
+      "tenantRentMonthly": 1600000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-154-01.webp"
+      ]
+    },
+    {
+      "ref": "V-153",
+      "title": "High-Yield Pre-Leased Industrial Shed Investment in Sector 81",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 81",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 150000000,
+      "tenantRentMonthly": 700000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-153-01.webp",
+        "v-153-02.webp",
+        "v-153-03.webp"
+      ]
+    },
+    {
+      "ref": "V-152",
+      "title": "Premium Pre-Leased Industrial Shed Investment in Phase-II",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Phase 2",
+      "area": "noida-phase-2",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "price": 250000000,
+      "tenantRentMonthly": 1200000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-152-01.webp",
+        "v-152-02.webp",
+        "v-152-03.webp"
+      ]
+    },
+    {
+      "ref": "V-151",
+      "title": "Premium Pre-Leased Industrial Shed Investment in Sector 83",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 140000000,
+      "tenantRentMonthly": 700000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-151-01.webp",
+        "v-151-02.webp",
+        "v-151-03.webp"
+      ]
+    },
+    {
+      "ref": "V-150",
+      "title": "High-Yield Pre-Leased Shed Investment Opportunity in Sector 83",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 90000000,
+      "tenantRentMonthly": 400000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-150-01.webp",
+        "v-150-02.webp",
+        "v-150-03.webp"
+      ]
+    },
+    {
+      "ref": "V-149",
+      "title": "Pre-Leased Industrial Shed for Sale in Sector 80, Noida",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 90000000,
+      "tenantRentMonthly": 400000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-149-01.webp",
+        "v-149-02.webp",
+        "v-149-03.webp"
+      ]
+    },
+    {
+      "ref": "V-147",
+      "title": "Pre-Leased Industrial Building in Hosiery Complex, Noida | 5.4% ROI",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Hosiery Complex",
+      "area": "noida-phase-2",
+      "plotArea": 2780,
+      "plotAreaUnit": "sqm",
+      "price": 400000000,
+      "tenantRentMonthly": 1800000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-147-01.webp",
+        "v-147-02.webp",
+        "v-147-03.webp"
+      ]
+    },
+    {
+      "ref": "V-146",
+      "title": "Buy Pre-Leased Industrial Building in Sector 138, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 138",
+      "plotArea": 2112,
+      "plotAreaUnit": "sqm",
+      "price": 420000000,
+      "tenantRentMonthly": 2000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-146-01.webp",
+        "v-146-02.webp",
+        "v-146-03.webp"
+      ]
+    },
+    {
+      "ref": "V-145",
+      "title": "Prime Industrial Investment Property in Phase-II, Noida | 5.9% ROI",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Phase 2",
+      "area": "noida-phase-2",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 650000000,
+      "tenantRentMonthly": 3200000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-145-01.webp",
+        "v-145-02.webp",
+        "v-145-03.webp"
+      ]
+    },
+    {
+      "ref": "V-144",
+      "title": "Pre-Leased Industrial Building for Sale in Sector 90 Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 90",
+      "plotArea": 5000,
+      "plotAreaUnit": "sqm",
+      "price": 750000000,
+      "tenantRentMonthly": 3600000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-144-01.webp",
+        "v-144-02.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-144-03.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-143",
+      "title": "Premium Industrial Investment Building in Sector 80, Noida | 5.8% ROI",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 3000,
+      "plotAreaUnit": "sqm",
+      "price": 480000000,
+      "tenantRentMonthly": 2350000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-143-01.webp",
+        "v-143-02.webp",
+        "v-143-03.webp"
+      ]
+    },
+    {
+      "ref": "V-142",
+      "title": "Premium Pre-Leased Industrial Building with 5.8% ROI in Sector 83, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 3200,
+      "plotAreaUnit": "sqm",
+      "price": 620000000,
+      "tenantRentMonthly": 3000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-142-01.webp",
+        "v-142-02.webp",
+        "v-142-03.webp"
+      ]
+    },
+    {
+      "ref": "V-141",
+      "title": "Premium Pre-Leased Industrial Building in Sector 83, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 360000000,
+      "tenantRentMonthly": 1700000,
+      "leaseTerm": "6 years",
+      "photos": [
+        "v-141-01.webp",
+        "v-141-02.webp",
+        "v-141-03.webp"
+      ]
+    },
+    {
+      "ref": "V-140",
+      "title": "High-Yield Pre-Leased Industrial Building in Sector 80, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "price": 320000000,
+      "tenantRentMonthly": 1500000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-140-01.webp",
+        "v-140-02.webp",
+        "v-140-03.webp"
+      ]
+    },
+    {
+      "ref": "V-138",
+      "title": "Industrial Building with 45M Road in Sector 90, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 90",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 700000000,
+      "tenantRentMonthly": 3450000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-138-01.webp",
+        "v-138-02.webp",
+        "v-146-03.webp"
+      ]
+    },
+    {
+      "ref": "V-137",
+      "title": "Pre-Leased Industrial Building in Sector 85, Noida | 5.7% ROI",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 85",
+      "plotArea": 2100,
+      "plotAreaUnit": "sqm",
+      "price": 420000000,
+      "tenantRentMonthly": 2000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-137-01.webp",
+        "v-142-02.webp",
+        "v-137-03.webp"
+      ]
+    },
+    {
+      "ref": "V-136",
+      "title": "Premium Industrial Investment Opportunity in Sector 155, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 155",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 200000000,
+      "tenantRentMonthly": 1000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-136-01.webp",
+        "v-136-02.webp",
+        "v-136-03.webp"
+      ]
+    },
+    {
+      "ref": "V-135",
+      "title": "High-Income Industrial Building for Sale in Sector 140A, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 140A",
+      "plotArea": 2100,
+      "plotAreaUnit": "sqm",
+      "price": 420000000,
+      "tenantRentMonthly": 2100000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-135-01.webp",
+        "v-135-02.webp",
+        "v-135-03.webp"
+      ]
+    },
+    {
+      "ref": "V-134",
+      "title": "Rental-Yield Industrial Investment in Sector 138, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 138",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 165000000,
+      "tenantRentMonthly": 800000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-134-01.webp",
+        "v-146-02.webp",
+        "v-145-03.webp",
+        "v-134-04.webp"
+      ]
+    },
+    {
+      "ref": "V-133",
+      "title": "High-Value Pre-Leased Industrial Property in Phase-II, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Phase 2",
+      "area": "noida-phase-2",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "price": 320000000,
+      "tenantRentMonthly": 1500000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-133-01.webp",
+        "v-142-02.webp",
+        "v-142-03.webp",
+        "v-133-04.webp"
+      ]
+    },
+    {
+      "ref": "V-132",
+      "title": "Income-Producing Industrial Building for Sale in Sector 88, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 88",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 170000000,
+      "tenantRentMonthly": 850000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-132-01.webp",
+        "v-144-02.webp",
+        "v-132-03.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-132-04.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-131",
+      "title": "Premium Industrial Building with 5.7% ROI in Sector 83, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 210000000,
+      "tenantRentMonthly": 1000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-131-01.webp",
+        "v-146-02.webp",
+        "v-131-03.webp",
+        "v-135-03.webp",
+        "v-131-05.webp"
+      ]
+    },
+    {
+      "ref": "V-130",
+      "title": "Prime Industrial Building Investment with Assured Rental Income in Sector 80, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 200000000,
+      "tenantRentMonthly": 1000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-130-01.webp",
+        "v-143-03.webp",
+        "v-143-02.webp",
+        "v-130-04.webp"
+      ]
+    },
+    {
+      "ref": "V-127",
+      "title": "Premium Industrial Investment Property for Sale in Sector 81, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 81",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "price": 330000000,
+      "tenantRentMonthly": 1600000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-127-01.webp",
+        "v-127-02.webp",
+        "v-127-03.webp",
+        "v-127-04.webp",
+        "v-141-03.webp"
+      ]
+    },
+    {
+      "ref": "V-126",
+      "title": "Income-Generating Industrial Building for Sale in Phase II, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Phase 2",
+      "area": "noida-phase-2",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 165000000,
+      "tenantRentMonthly": 825000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-126-01.webp",
+        "v-143-03.webp",
+        "v-133-04.webp"
+      ]
+    },
+    {
+      "ref": "V-125",
+      "title": "Rental-Generating Industrial Building for Sale in Sector 88, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 88",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 100000000,
+      "tenantRentMonthly": 500000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-125-01.webp",
+        "v-145-02.webp",
+        "v-145-03.webp",
+        "v-125-04.webp"
+      ]
+    },
+    {
+      "ref": "V-124",
+      "title": "Premium Industrial Income Building for Sale in Sector 83, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 180000000,
+      "tenantRentMonthly": 900000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-124-01.webp",
+        "v-124-02.webp",
+        "v-143-02.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-124-04.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-123",
+      "title": "High-Yield Industrial Investment Building in Sector 80, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 120000000,
+      "tenantRentMonthly": 550000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-123-01.webp",
+        "v-146-02.webp",
+        "v-146-03.webp",
+        "v-123-04.webp"
+      ]
+    },
+    {
+      "ref": "V-122",
+      "title": "Rental-Backed Industrial Investment Property in Sector 16, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 16",
+      "plotArea": 455,
+      "plotAreaUnit": "sqm",
+      "price": 155000000,
+      "tenantRentMonthly": 800000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-122-01.webp",
+        "v-122-02.webp",
+        "v-122-03.webp",
+        "v-131-03.webp",
+        "v-142-03.webp"
+      ]
+    },
+    {
+      "ref": "V-121",
+      "title": "Institutional-Grade Industrial Investment Property in Sector 3, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 2400,
+      "plotAreaUnit": "sqm",
+      "price": 780000000,
+      "tenantRentMonthly": 3900000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-121-01.webp",
+        "v-121-02.webp",
+        "v-121-03.webp",
+        "v-121-04.webp",
+        "v-133-04.webp"
+      ]
+    },
+    {
+      "ref": "V-120",
+      "title": "Premium Industrial Asset with Rental Income for Sale in Sector 11, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 11",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 350000000,
+      "tenantRentMonthly": 1700000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-120-01.webp",
+        "v-135-02.webp",
+        "v-120-03.webp",
+        "v-143-02.webp"
+      ]
+    },
+    {
+      "ref": "V-119",
+      "title": "Prime Industrial Investment Building for Sale in Sector 10, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 10",
+      "plotArea": 1200,
+      "plotAreaUnit": "sqm",
+      "price": 320000000,
+      "tenantRentMonthly": 1600000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-119-01.webp",
+        "v-147-02.webp",
+        "v-147-03.webp"
+      ]
+    },
+    {
+      "ref": "V-118",
+      "title": "High-Value Industrial Income Building for Sale in Sector 8, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 8",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 320000000,
+      "tenantRentMonthly": 1600000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-118-01.webp",
+        "v-146-02.webp",
+        "v-135-03.webp",
+        "v-131-05.webp"
+      ]
+    },
+    {
+      "ref": "V-117",
+      "title": "Premium Rental-Yield Industrial Building in Sector 8, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 8",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 205000000,
+      "tenantRentMonthly": 1000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-117-01.webp",
+        "v-117-02.webp",
+        "v-117-03.webp",
+        "v-133-04.webp"
+      ]
+    },
+    {
+      "ref": "V-116",
+      "title": "Income-Producing Industrial Building for Sale in Sector 7, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 7",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 205000000,
+      "tenantRentMonthly": 1000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-116-01.webp",
+        "v-116-02.webp",
+        "v-116-03.webp"
+      ]
+    },
+    {
+      "ref": "V-107",
+      "title": "Own a Pre-Leased Industrial Building in Sector 7, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 7",
+      "plotArea": 372,
+      "plotAreaUnit": "sqm",
+      "price": 120000000,
+      "tenantRentMonthly": 550000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-107-01.webp",
+        "v-107-02.webp",
+        "v-107-03.webp"
+      ]
+    },
+    {
+      "ref": "V-106",
+      "title": "Premium Pre-Leased Industrial Asset in Sector 6, Noida | 6% ROI",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 6",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 250000000,
+      "tenantRentMonthly": 1250000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-106-01.webp",
+        "v-106-02.webp",
+        "v-106-03.webp",
+        "v-106-04.webp",
+        "v-106-05.webp"
+      ]
+    },
+    {
+      "ref": "V-105",
+      "title": "Premium Rental Industrial Building | Sector 5, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 5",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 190000000,
+      "tenantRentMonthly": 900000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-105-01.webp",
+        "v-146-02.webp",
+        "v-131-05.webp",
+        "v-135-03.webp"
+      ]
+    },
+    {
+      "ref": "V-104",
+      "title": "High-Rental Industrial Building for Sale in Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 1950,
+      "plotAreaUnit": "sqm",
+      "price": 660000000,
+      "tenantRentMonthly": 3250000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-104-01.webp",
+        "v-104-02.webp",
+        "v-133-04.webp"
+      ]
+    },
+    {
+      "ref": "V-103",
+      "title": "Pre-Leased Industrial Building for Sale in Sector 2, Noida | ₹14.75 Lakh Monthly Rent",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 295000000,
+      "tenantRentMonthly": 1475000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-103-01.webp",
+        "v-103-02.webp",
+        "v-103-03.webp",
+        "v-117-03.webp",
+        "v-103-05.webp"
+      ]
+    },
+    {
+      "ref": "V-100",
+      "title": "Pre-Leased Industrial Building for Sale in Sector 80, Noida | ₹8 Lakh Monthly Rent",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 165000000,
+      "tenantRentMonthly": 800000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-100-01.webp",
+        "v-100-02.webp",
+        "v-144-02.webp",
+        "v-145-03.webp"
+      ]
+    },
+    {
+      "ref": "V-094",
+      "title": "Pre-Leased Industrial Building for Sale in Sector 81, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 81",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 180000000,
+      "tenantRentMonthly": 900000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-094-01.webp",
+        "v-094-02.webp",
+        "v-094-03.webp",
+        "v-103-05.webp",
+        "v-094-05.webp"
+      ]
+    },
+    {
+      "ref": "V-093",
+      "title": "Pre-Leased Industrial Building for Sale in Hosiery Complex, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Hosiery Complex",
+      "area": "noida-phase-2",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 200000000,
+      "tenantRentMonthly": 1000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-093-01.webp",
+        "v-093-02.webp",
+        "v-147-02.webp",
+        "v-127-03.webp",
+        "v-103-03.webp"
+      ]
+    },
+    {
+      "ref": "V-084",
+      "title": "Pre-Leased Industrial Cum Office Building for Sale – Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 170000000,
+      "tenantRentMonthly": 925000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-084-01.webp",
+        "v-084-02.webp",
+        "v-084-03.webp",
+        "v-137-03.webp",
+        "v-146-03.webp"
+      ]
+    },
+    {
+      "ref": "V-083",
+      "title": "Pre-Leased Industrial Building for Sale in Sector 6, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 6",
+      "plotArea": 366,
+      "plotAreaUnit": "sqm",
+      "price": 120000000,
+      "tenantRentMonthly": 625000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-083-01.webp",
+        "v-083-02.webp",
+        "v-106-05.webp",
+        "v-106-03.webp",
+        "v-123-04.webp"
+      ]
+    },
+    {
+      "ref": "V-082",
+      "title": "Brand-New Pre-Leased Industrial Cum Office Building for Sale in Sector 3, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 210,
+      "plotAreaUnit": "sqm",
+      "price": 125000000,
+      "tenantRentMonthly": 600000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-082-01.webp",
+        "v-082-02.webp",
+        "v-082-03.webp",
+        "v-082-04.webp",
+        "v-106-04.webp"
+      ]
+    },
+    {
+      "ref": "V-081",
+      "title": "Pre-Leased Industrial Cum Office Building for Sale in Sector 1, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 1",
+      "plotArea": 400,
+      "plotAreaUnit": "sqm",
+      "price": 230000000,
+      "tenantRentMonthly": 1100000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-081-01.webp",
+        "v-081-02.webp",
+        "v-081-03.webp",
+        "v-140-03.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-081-05.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-080",
+      "title": "Pre-Leased Industrial Building for Sale in Sector 5, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 5",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 125000000,
+      "tenantRentMonthly": 580000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-080-01.webp",
+        "v-080-02.webp",
+        "v-080-03.webp",
+        "v-107-03.webp"
+      ]
+    },
+    {
+      "ref": "V-079",
+      "title": "Pre-Rented Industrial Building for Sale in Sector 80, Noida | 1,000 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 200000000,
+      "tenantRentMonthly": 1000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-079-01.webp",
+        "v-079-02.webp",
+        "v-140-02.webp",
+        "v-079-04.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-079-05.jpg",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "V-078",
+      "title": "Pre-Rented Industrial Building for Sale in Sector 83, Noida | 1,000 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 200000000,
+      "tenantRentMonthly": 900000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-078-01.webp",
+        "v-078-02.webp",
+        "v-123-04.webp",
+        "v-130-04.webp"
+      ]
+    },
+    {
+      "ref": "V-077",
+      "title": "Pre-Rented Industrial Building for Sale in Sector 83, Noida | 300 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 83",
+      "plotArea": 300,
+      "plotAreaUnit": "sqm",
+      "price": 80000000,
+      "tenantRentMonthly": 290000,
+      "leaseTerm": "6 years",
+      "photos": [
+        "v-077-01.webp",
+        "v-127-03.webp",
+        "v-077-03.webp",
+        "v-077-04.webp",
+        "v-077-05.webp"
+      ]
+    },
+    {
+      "ref": "V-076",
+      "title": "Pre-Leased Industrial Building for Sale in Sector 80, Noida | 9-Year Lease",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 80",
+      "area": "sector-80-noida",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 550000000,
+      "tenantRentMonthly": 2550000,
+      "leaseTerm": "9 years",
+      "photos": [
+        "v-076-01.webp",
+        "v-076-02.webp",
+        "v-076-03.webp",
+        "v-094-05.webp"
+      ]
+    },
+    {
+      "ref": "V-075",
+      "title": "Pre-Leased Industrial Building for Sale in Sector 85, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 85",
+      "coveredArea": 80000,
+      "coveredAreaUnit": "sqft",
+      "price": 650000000,
+      "tenantRentMonthly": 2750000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-075-01.webp",
+        "v-075-02.webp",
+        "v-075-03.webp"
+      ]
+    },
+    {
+      "ref": "V-064",
+      "title": "Pre-Leased Industrial Building for Sale – Sector 6, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 6",
+      "plotArea": 210,
+      "plotAreaUnit": "sqm",
+      "price": 72500000,
+      "tenantRentMonthly": 325000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-064-01.webp",
+        "v-064-02.webp",
+        "v-064-03.webp",
+        "v-064-04.webp"
+      ]
+    },
+    {
+      "ref": "V-063",
+      "title": "Pre-Leased Industrial Building in Sector 5, Noida | 416 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 5",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 120000000,
+      "tenantRentMonthly": 600000,
+      "leaseTerm": "6 years",
+      "photos": [
+        "v-063-01.webp",
+        "v-116-02.webp",
+        "v-063-03.webp"
+      ]
+    },
+    {
+      "ref": "V-062",
+      "title": "Established Rental Income Industrial Building in Sector 4, Noida | 416 Sq. Mtr.",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 4",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 130000000,
+      "tenantRentMonthly": 650000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-062-01.webp",
+        "v-062-02.webp",
+        "v-062-03.webp",
+        "v-080-03.webp"
+      ]
+    },
+    {
+      "ref": "V-061",
+      "title": "Pre-Leased Industrial Building in Sector 3, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 3",
+      "plotArea": 208,
+      "plotAreaUnit": "sqm",
+      "price": 100000000,
+      "tenantRentMonthly": 500000,
+      "leaseTerm": "6 years",
+      "photos": [
+        "v-061-01.webp",
+        "v-061-02.webp",
+        "v-061-03.webp",
+        "v-061-04.webp"
+      ]
+    },
+    {
+      "ref": "V-060",
+      "title": "400 Sq. Mtr. Pre-Leased Industrial Building in Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 400,
+      "plotAreaUnit": "sqm",
+      "price": 170000000,
+      "tenantRentMonthly": 850000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-060-01.webp",
+        "v-060-02.webp",
+        "v-060-03.webp",
+        "v-060-04.webp"
+      ]
+    },
+    {
+      "ref": "V-055",
+      "title": "Premium Pre-Leased Industrial Building | Sector 6, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 6",
+      "plotArea": 372,
+      "plotAreaUnit": "sqm",
+      "price": 130000000,
+      "tenantRentMonthly": 650000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-055-01.webp",
+        "v-055-02.webp",
+        "v-055-03.webp"
+      ]
+    },
+    {
+      "ref": "V-054",
+      "title": "Income-Generating Pre-Leased Industrial Building in Sector 2, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 2",
+      "plotArea": 416,
+      "plotAreaUnit": "sqm",
+      "price": 210000000,
+      "tenantRentMonthly": 1000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-054-01.webp",
+        "v-054-02.webp",
+        "v-054-03.webp",
+        "v-054-04.webp"
+      ]
+    },
+    {
+      "ref": "J-023",
+      "title": "Pre-Rented Industrial Building for Sale in Sector 63, Noida | ₹3.75 Lakh Monthly Rental Income",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 130000000,
+      "tenantRentMonthly": 375000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-023-01.webp",
+        "j-023-02.webp",
+        "j-023-03.webp"
+      ]
+    },
+    {
+      "ref": "J-022",
+      "title": "Pre-Leased IT/ITES Commercial Building for Sale – Sector 62, Noida",
+      "type": "it-ites",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 62",
+      "area": "sector-62-noida",
+      "plotArea": 8000,
+      "plotAreaUnit": "sqm",
+      "price": 3000000000,
+      "tenantRentMonthly": 20300000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "j-022-01.webp",
+        "j-022-02.webp",
+        "j-022-03.webp"
+      ]
+    },
+    {
+      "ref": "J-019",
+      "title": "Pre-Leased Industrial Building for Sale in Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 250,
+      "plotAreaUnit": "sqm",
+      "price": 85000000,
+      "tenantRentMonthly": 350000,
+      "leaseTerm": "2 years",
+      "photos": [
+        "j-019-01.webp",
+        "j-019-02.webp",
+        "j-019-03.webp"
+      ]
+    },
+    {
+      "ref": "J-017",
+      "title": "Rented Industrial Functional Shed for Sale in Greater Noida",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension",
+      "plotArea": 11000,
+      "plotAreaUnit": "sqm",
+      "price": 650000000,
+      "tenantRentMonthly": 2150000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-017-01.webp",
+        "j-017-02.webp",
+        "j-017-03.webp"
+      ]
+    },
+    {
+      "ref": "J-012",
+      "title": "Preleased Industrial Building For Sale In Sector 58",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 58",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 180000000,
+      "tenantRentMonthly": 750000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-012-01.webp"
+      ]
+    },
+    {
+      "ref": "J-007",
+      "title": "Preleased Industrial Building for Sale in Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 400000000,
+      "tenantRentMonthly": 1000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "j-007-01.webp"
+      ]
+    },
+    {
+      "ref": "J-002",
+      "title": "Pre-Leased Industrial Building for Sale in Ecotech-II, Greater Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "plotArea": 2000,
+      "plotAreaUnit": "sqm",
+      "price": 220000000,
+      "tenantRentMonthly": 625000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "j-002-01.webp"
+      ]
+    },
+    {
+      "ref": "J-001",
+      "title": "Pre-Leased Industrial Building for Sale",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 58",
+      "plotArea": 4150,
+      "plotAreaUnit": "sqm",
+      "price": 1100000000,
+      "tenantRentMonthly": 5800000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "j-001-01.webp"
+      ]
+    },
+    {
+      "ref": "V-001",
+      "title": "Industrial Shed with Office Block for Sale",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 240000000,
+      "tenantRentMonthly": 850000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "v-001-01.webp",
+        "v-001-02.webp"
+      ]
+    },
+    {
+      "ref": "H-142",
+      "title": "Pre leased Commercial Building for Sale in Noida",
+      "type": "commercial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "plotArea": 36,
+      "plotAreaUnit": "sqm",
+      "price": 35000000,
+      "tenantRentMonthly": 150000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "h-142-01.webp",
+        "h-142-02.webp"
+      ]
+    },
+    {
+      "ref": "H-140",
+      "title": "Pre Leased Building for Sale in Noida Sector 65 C Block",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 120000000,
+      "tenantRentMonthly": 450000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "h-140-01.webp"
+      ]
+    },
+    {
+      "ref": "H-132",
+      "title": "1800 Meter Pre leased Industrial Building For Sale in Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 58",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 380000000,
+      "tenantRentMonthly": 2300000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "h-132-01.webp"
+      ]
+    },
+    {
+      "ref": "H-122",
+      "title": "Pre leased Industrial Building For Sale",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "address": "H Block, Sector 63",
+      "plotArea": 1000,
+      "plotAreaUnit": "sqm",
+      "price": 320000000,
+      "tenantRentMonthly": 1800000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "h-122-01.webp"
+      ]
+    },
+    {
+      "ref": "H-116",
+      "title": "Pre leased Industrial Building For Sale in Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 220000000,
+      "tenantRentMonthly": 1100000,
+      "leaseTerm": "4 years",
+      "photos": [
+        "h-116-01.webp"
+      ]
+    },
+    {
+      "ref": "S-08",
+      "title": "Commercial Office Space For Sale in Wave One",
+      "type": "office",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "coveredArea": 1100,
+      "coveredAreaUnit": "sqft",
+      "price": 22000000,
+      "tenantRentMonthly": 110000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "s-08-01.webp",
+        "s-08-02.webp"
+      ]
+    },
+    {
+      "ref": "S-07",
+      "title": "Commercial Office Space For Sale in Wave One",
+      "type": "office",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "coveredArea": 1500,
+      "coveredAreaUnit": "sqft",
+      "price": 30000000,
+      "tenantRentMonthly": 155000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "s-07-01.webp",
+        "s-07-02.webp",
+        "s-07-03.webp",
+        "s-07-04.webp"
+      ]
+    },
+    {
+      "ref": "A-06",
+      "title": "Commercial Office For Sale in Wave Silver",
+      "type": "office",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "coveredArea": 2450,
+      "coveredAreaUnit": "sqft",
+      "price": 35500000,
+      "tenantRentMonthly": 220000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "a-06-01.webp",
+        "a-06-02.webp",
+        "a-06-03.webp"
+      ]
+    },
+    {
+      "ref": "A-05",
+      "title": "Commercial Office For Sale in Wave Silver",
+      "type": "office",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "coveredArea": 680,
+      "coveredAreaUnit": "sqft",
+      "price": 9000000,
+      "tenantRentMonthly": 55000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "a-05-01.webp",
+        "a-05-02.webp"
+      ]
+    },
+    {
+      "ref": "A-04",
+      "title": "1000 Sq. Ft Commercial Office Space For Sale in Wave Silver",
+      "type": "office",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "coveredArea": 1000,
+      "coveredAreaUnit": "sqft",
+      "price": 15000000,
+      "tenantRentMonthly": 90000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "a-04-01.webp",
+        "a-04-02.webp"
+      ]
+    },
+    {
+      "ref": "A-003",
+      "title": "2000 Sq. Ft Commercial Office For Sale In Wave One",
+      "type": "office",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "coveredArea": 2000,
+      "coveredAreaUnit": "sqft",
+      "price": 30000000,
+      "tenantRentMonthly": 170000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "a-003-01.webp",
+        "a-003-02.webp"
+      ]
+    },
+    {
+      "ref": "H-027",
+      "title": "Warehouse for Sale in Ecotech 11, Greater Noida",
+      "type": "warehouse",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 11",
+      "plotArea": 1100,
+      "plotAreaUnit": "sqm",
+      "price": 75000000,
+      "tenantRentMonthly": 320000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "h-027-01.webp"
+      ]
+    },
+    {
+      "ref": "H-021",
+      "title": "Pre leased Industrial Building for Sale Sector 63",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 140000000,
+      "tenantRentMonthly": 590000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "h-021-01.webp"
+      ]
+    },
+    {
+      "ref": "H-020",
+      "title": "Pre leased Industrial Property for Sale in Sector 63 Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 145000000,
+      "tenantRentMonthly": 675000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "h-020-01.webp"
+      ]
+    },
+    {
+      "ref": "H-019",
+      "title": "Pre leased Industrial Building for Sale Sector 63 Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 400000000,
+      "tenantRentMonthly": 1700000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "h-019-01.webp"
+      ]
+    },
+    {
+      "ref": "H-018",
+      "title": "Pre leased 450 Sq. Mtr Fully Furnished Building for Sale",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "address": "H Block, Sector 63",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 160000000,
+      "tenantRentMonthly": 700000,
+      "leaseTerm": "1 year",
+      "photos": [
+        "h-018-01.webp"
+      ]
+    },
+    {
+      "ref": "H-017",
+      "title": "Pre leased Industrial Building for Sale – Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 190000000,
+      "tenantRentMonthly": 850000,
+      "leaseTerm": "6 years",
+      "photos": [
+        "h-017-01.webp"
+      ]
+    },
+    {
+      "ref": "H-016",
+      "title": "Pre leased Corporate Building for Sale",
+      "type": "commercial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 62",
+      "area": "sector-62-noida",
+      "plotArea": 1375,
+      "plotAreaUnit": "sqm",
+      "price": 340000000,
+      "tenantRentMonthly": 2000000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "h-016-01.webp",
+        "h-016-02.webp",
+        "h-016-03.webp"
+      ]
+    },
+    {
+      "ref": "H-015",
+      "title": "Pre leased Industrial Building for Sale Sector 63, Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 360000000,
+      "tenantRentMonthly": 1500000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "h-015-01.webp"
+      ]
+    },
+    {
+      "ref": "H-013",
+      "title": "Pre leased IT Building for Sale Sector 62 Noida",
+      "type": "it-ites",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 62",
+      "area": "sector-62-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 230000000,
+      "tenantRentMonthly": 1700000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "h-013-01.webp"
+      ]
+    },
+    {
+      "ref": "H-003",
+      "title": "800 Sq. Mtr IT Building For Sale in Sector 62 Noida",
+      "type": "it-ites",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 62",
+      "area": "sector-62-noida",
+      "plotArea": 800,
+      "plotAreaUnit": "sqm",
+      "price": 240000000,
+      "tenantRentMonthly": 1100000,
+      "leaseTerm": "7 years",
+      "photos": [
+        "h-003-01.webp"
+      ]
+    },
+    {
+      "ref": "R-408",
+      "title": "Pre Leased Industrial Building for Sale – Ecotech 2",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 2",
+      "plotArea": 453,
+      "plotAreaUnit": "sqm",
+      "price": 70000000,
+      "tenantRentMonthly": 250000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "r-408-01.webp"
+      ]
+    },
+    {
+      "ref": "R-401",
+      "title": "Pre Leased Industrial Shed for Sale",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Greater Noida",
+      "locality": "Ecotech 1 Extension 1",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 240000000,
+      "tenantRentMonthly": 820000,
+      "leaseTerm": "3 years",
+      "photos": [
+        "r-401-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3086",
+      "title": "Pre Leased Commercial Property For Sale",
+      "type": "commercial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "plotArea": 8000,
+      "plotAreaUnit": "sqm",
+      "price": 1200000000,
+      "tenantRentMonthly": 7900000,
+      "leaseTerm": "3 years",
+      "photos": [],
+      "photosHeldBack": [
+        {
+          "file": "t-3086-01.webp",
+          "reason": "stock-site preview with a visible watermark"
+        }
+      ]
+    },
+    {
+      "ref": "T-3085",
+      "title": "Pre-leased Factory For Sale in Noida Sector 63",
+      "type": "factory",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 63",
+      "area": "sector-63-noida",
+      "plotArea": 450,
+      "plotAreaUnit": "sqm",
+      "price": 125000000,
+      "tenantRentMonthly": 490000,
+      "leaseTerm": "4 years",
+      "photos": [
+        "t-3085-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3083",
+      "title": "Pre leased Factory For Sale in Noida Sector 65",
+      "type": "factory",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 65",
+      "plotArea": 1800,
+      "plotAreaUnit": "sqm",
+      "price": 350000000,
+      "tenantRentMonthly": 1100000,
+      "leaseTerm": "8 years",
+      "photos": [
+        "t-3083-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3082",
+      "title": "Pre leased Factory For Sale in Noida",
+      "type": "factory",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 64",
+      "plotArea": 4000,
+      "plotAreaUnit": "sqm",
+      "price": 800000000,
+      "tenantRentMonthly": 4250000,
+      "leaseTerm": "9 years",
+      "photos": [
+        "t-3082-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3067",
+      "title": "Pre-leased Commercial Building for Sale in Noida",
+      "type": "commercial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 62",
+      "area": "sector-62-noida",
+      "plotArea": 1250,
+      "plotAreaUnit": "sqm",
+      "price": 400000000,
+      "tenantRentMonthly": 2300000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "t-3067-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3057",
+      "title": "Pre leased Fully Furnished Commercial Building for Sale",
+      "type": "commercial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 125",
+      "plotArea": 8000,
+      "plotAreaUnit": "sqm",
+      "price": 1900000000,
+      "tenantRentMonthly": 11000000,
+      "leaseTerm": "7 years",
+      "photos": [
+        "t-3057-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3056",
+      "title": "Pre-leased Commercial Office Building for Sale",
+      "type": "office",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 142",
+      "plotArea": 4100,
+      "plotAreaUnit": "sqm",
+      "price": 1250000000,
+      "tenantRentMonthly": 8200000,
+      "photos": [
+        "t-3056-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3047",
+      "title": "Pre leased Commercial Office Space for Sale",
+      "type": "office",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 125",
+      "plotArea": 8000,
+      "plotAreaUnit": "sqm",
+      "price": 3500000000,
+      "tenantRentMonthly": 18200000,
+      "leaseTerm": "6 years",
+      "photos": [
+        "t-3047-01.webp",
+        "t-3047-02.webp",
+        "t-3047-03.webp",
+        "t-3047-04.webp"
+      ]
+    },
+    {
+      "ref": "T-3045",
+      "title": "Pre leased IT/ITES Buliding for Sale",
+      "type": "it-ites",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 125",
+      "plotArea": 8000,
+      "plotAreaUnit": "sqm",
+      "price": 3400000000,
+      "tenantRentMonthly": 19000000,
+      "leaseTerm": "7 years",
+      "photos": [
+        "t-3045-01.webp",
+        "t-3045-02.webp",
+        "t-3045-03.webp"
+      ]
+    },
+    {
+      "ref": "T-3044",
+      "title": "Pre leased Commercial Building for Sale in Noida",
+      "type": "commercial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 16A",
+      "landmark": "Film City",
+      "plotArea": 3589,
+      "plotAreaUnit": "sqm",
+      "price": 1900000000,
+      "tenantRentMonthly": 14100000,
+      "leaseTerm": "6 years",
+      "photos": [
+        "t-3044-01.webp",
+        "t-3044-02.webp",
+        "t-3044-03.webp"
+      ]
+    },
+    {
+      "ref": "T-3043",
+      "title": "3160 Sq. Mtr Industrial Building for Sale in Noida",
+      "type": "industrial-building",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 59",
+      "plotArea": 3160,
+      "plotAreaUnit": "sqm",
+      "price": 450000000,
+      "tenantRentMonthly": 1600000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "t-3043-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3042",
+      "title": "Pre leased Industrial Shed for Sale",
+      "type": "shed",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 151",
+      "plotArea": 11000,
+      "plotAreaUnit": "sqm",
+      "price": 1100000000,
+      "tenantRentMonthly": 5000000,
+      "leaseTerm": "4 years",
+      "photos": [
+        "t-3042-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3041",
+      "title": "Pre leased IT Building for Sale in Noida",
+      "type": "it-ites",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 126",
+      "plotArea": 13260,
+      "plotAreaUnit": "sqm",
+      "price": 6500000000,
+      "tenantRentMonthly": 47700000,
+      "leaseTerm": "6 years",
+      "photos": [
+        "t-3041-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3040",
+      "title": "Pre Leased Commercial Mall for Sale in Noida",
+      "type": "retail",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 18",
+      "area": "sector-18-noida",
+      "plotArea": 8000,
+      "plotAreaUnit": "sqm",
+      "price": 1250000000,
+      "tenantRentMonthly": 7967000,
+      "leaseTerm": "6 years",
+      "photos": [
+        "t-3040-01.webp"
+      ]
+    },
+    {
+      "ref": "T-3036",
+      "title": "8000 Sq. Mtr Pre leased IT Corporate Building for Sale",
+      "type": "it-ites",
+      "deal": "pre-leased",
+      "city": "Noida",
+      "locality": "Sector 62",
+      "area": "sector-62-noida",
+      "plotArea": 8000,
+      "plotAreaUnit": "sqm",
+      "price": 1800000000,
+      "tenantRentMonthly": 12000000,
+      "leaseTerm": "5 years",
+      "photos": [
+        "t-3036-01.webp"
+      ]
+    }
+  ]
+}

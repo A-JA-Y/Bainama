@@ -12,7 +12,11 @@ import { placePhoto } from "@/data/content/photos";
 import { PROJECT_STATUSES, bhkOptions } from "@/lib/catalog";
 import { formatInr, slugify } from "@/lib/format";
 import { areasIn, listingRatesByArea } from "@/lib/hub-data";
-import { LISTING_DEALS, LISTING_TYPES, dealLabel, typeLabel } from "@/lib/listing-schema";
+import { BROWSE_SEGMENTS, LISTING_DEALS, LISTING_TYPES, dealLabel, segmentOf, segmentPath, typeLabel } from "@/lib/listing-schema";
+
+/** A hub page is a starting point, not the full list: it shows this many listings and links to the rest. */
+const HUB_LISTING_LIMIT = 12;
+const HUB_RATE_ROWS = 12;
 
 function one(value) {
   return (Array.isArray(value) ? value[0] : value || "").slice(0, 60);
@@ -56,7 +60,11 @@ export default function HubView({ page, items, searchParams = {} }) {
   const statuses = PROJECT_STATUSES.filter((status) => items.projects.some((project) => project.status === status));
   const showFilters = total > 1 && (areaOptions.length > 1 || dealOptions.length > 1 || typeOptions.length > 1 || bhks.length > 1 || statuses.length > 1);
 
-  const rates = isListings ? listingRatesByArea(items.listings) : [];
+  const rates = isListings ? listingRatesByArea(items.listings).slice(0, HUB_RATE_ROWS) : [];
+  // The full lists live on the segment pages (/listings/<segment>), which have city, location and type filters.
+  const segments = BROWSE_SEGMENTS.filter((segment) => items.listings.some((listing) => segmentOf(listing) === segment.value));
+  // The promise in the page header is made only when every listing on the page carries its verification date.
+  const allVerified = items.listings.length > 0 && items.listings.every((listing) => listing.dateVerified);
   const projectRows = !isListings
     ? Object.values(
         items.projects.reduce((groups, project) => {
@@ -82,7 +90,7 @@ export default function HubView({ page, items, searchParams = {} }) {
 
   return (
     <>
-      <PageHero crumbs={crumbs} title={page.title} lede={page.intro} photo={photo} meta={[{ icon: <BadgeCheck size={16} aria-hidden="true" />, text: isListings ? "Every listing inspected in person, with the date verified" : "Developer prices shown with the date we recorded them" }]} />
+      <PageHero crumbs={crumbs} title={page.title} lede={page.intro} photo={photo} meta={[{ icon: <BadgeCheck size={16} aria-hidden="true" />, text: !isListings ? "Developer prices shown with the date we recorded them" : allVerified ? "Every listing inspected in person, with the date verified" : "Listings carry the date we verified them, once we have" }]} />
 
       <section className="section section--tight">
         <div className="container content-grid">
@@ -184,10 +192,24 @@ export default function HubView({ page, items, searchParams = {} }) {
 
             {listings.length ? (
               <div className="listing-grid">
-                {listings.map((listing) => (
+                {listings.slice(0, HUB_LISTING_LIMIT).map((listing) => (
                   <ListingCard key={listing.id} listing={listing} headingLevel={2} />
                 ))}
               </div>
+            ) : null}
+            {listings.length && segments.length ? (
+              <p className="hub-more">
+                {listings.length > HUB_LISTING_LIMIT ? `Showing ${HUB_LISTING_LIMIT} of ${listings.length}. ` : ""}
+                Browse every listing by city, location and type:{" "}
+                {segments.map((segment, index) => (
+                  <span key={segment.value}>
+                    {index ? ", " : ""}
+                    <Link className="text-link" href={segmentPath(segment.value)}>
+                      {segment.label}
+                    </Link>
+                  </span>
+                ))}
+              </p>
             ) : null}
             {projects.length ? (
               <>
@@ -203,8 +225,8 @@ export default function HubView({ page, items, searchParams = {} }) {
               <div className="empty-state">
                 <h2>{isListings ? "No live listings here yet" : "No projects here yet"}</h2>
                 <p>
-                  We only publish {isListings ? "property our team has inspected in person" : "projects we can sell"}, so this list fills up as we verify
-                  new options. Tell us what you need and an advisor will share what is available now, including space that is not online yet.
+                  {isListings ? "This list fills up as we add property here." : "We only publish projects we can sell, so this list fills up as we verify new options."} Tell
+                  us what you need and an advisor will share what is available now, including space that is not online yet.
                 </p>
                 <div className="chip-row" style={{ justifyContent: "center", marginTop: 16 }}>
                   <a className="btn btn--gold" href="#enquire">

@@ -1,6 +1,6 @@
 import { randomBytes } from "node:crypto";
-import sharp from "sharp";
 import { withAdmin } from "@/lib/admin-api";
+import { toWebImage } from "@/lib/media-image";
 import { saveMedia } from "@/lib/storage";
 
 const MAX_UPLOAD_BYTES = 10 * 1024 * 1024;
@@ -29,17 +29,13 @@ export async function POST(request) {
       return Response.json({ src, kind: "pdf" }, { status: 201 });
     }
 
-    let output;
+    let image;
     try {
-      output = await sharp(bytes, { limitInputPixels: 120_000_000 })
-        .rotate()
-        .resize({ width: 2000, height: 2000, fit: "inside", withoutEnlargement: true })
-        .webp({ quality: 80 })
-        .toBuffer({ resolveWithObject: true });
+      image = await toWebImage(bytes);
     } catch {
       return Response.json({ error: "That file is not an image we can read. Use JPG, PNG, WebP or AVIF, or a PDF." }, { status: 400 });
     }
-    const src = await saveMedia({ name: `${folder}/${id}.webp`, body: output.data, contentType: "image/webp" });
-    return Response.json({ src, kind: "image", width: output.info.width, height: output.info.height }, { status: 201 });
+    const src = await saveMedia({ name: `${folder}/${id}.${image.extension}`, body: image.body, contentType: image.contentType });
+    return Response.json({ src, kind: "image", width: image.width, height: image.height }, { status: 201 });
   });
 }

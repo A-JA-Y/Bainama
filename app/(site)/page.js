@@ -14,7 +14,6 @@ import {
   Package,
   ShieldCheck,
   Store,
-  Users,
   Warehouse,
 } from "lucide-react";
 import AskBar from "@/components/search/AskBar";
@@ -26,8 +25,11 @@ import ServiceCard from "@/components/site/ServiceCard";
 import { AREAS } from "@/data/content/areas";
 import { GUIDES } from "@/data/content/guides";
 import { HUBS } from "@/data/content/hubs";
+import { SEGMENT_PAGES } from "@/data/content/segments";
 import { CITIES, UPCOMING_STATUSES, developersFrom } from "@/lib/catalog";
 import { plural } from "@/lib/format";
+import { latestMix, segmentModes } from "@/lib/listing-browse";
+import { BROWSE_SEGMENTS, segmentLabel, segmentPath, typeLabel } from "@/lib/listing-schema";
 import { getPublicListings } from "@/lib/listings";
 import { cityLinks } from "@/lib/nav";
 import { getProjects } from "@/lib/projects";
@@ -55,6 +57,10 @@ const spokeLink = (key, spokeKey, label, icon) => {
   return item?.spokes.some((spoke) => spoke.key === spokeKey) ? { href: `${item.path}/${spokeKey}`, label, icon } : null;
 };
 
+// Links into the listing structure (lib/listing-schema.js): a segment, or one type within it.
+const segmentLink = (segment, icon) => ({ href: segmentPath(segment), label: segmentLabel(segment), icon });
+const typeLink = (segment, type, icon) => ({ href: segmentPath(segment, { type }), label: typeLabel(type), icon });
+
 // The three cards that sit over the lower edge of the hero.
 const TRIO = [
   {
@@ -72,26 +78,16 @@ const TRIO = [
   {
     tone: "peach",
     title: "Commercial",
-    href: "/commercial-property",
+    href: segmentPath("commercial"),
     about: "commercial property",
-    items: [
-      spokeLink("commercial-property", "office-space-noida", "Office space", BriefcaseBusiness),
-      spokeLink("commercial-property", "coworking-noida", "Coworking", Users),
-      spokeLink("commercial-property", "shops-noida", "Shops", Store),
-      spokeLink("commercial-property", "pre-leased", "Pre-leased", HandCoins),
-    ],
+    items: [typeLink("commercial", "office", BriefcaseBusiness), typeLink("commercial", "retail", Store), typeLink("commercial", "it-ites", Building2), segmentLink("preleased", HandCoins)],
   },
   {
     tone: "cream",
     title: "Industrial",
-    href: "/factories",
-    about: "factories",
-    items: [
-      hubLink("factories", "Factories", Factory),
-      hubLink("warehouses", "Warehouses", Warehouse),
-      spokeLink("warehouses", "small-noida", "Small warehouses", Package),
-      spokeLink("plots", "industrial-greater-noida", "Industrial plots", LandPlot),
-    ],
+    href: segmentPath("industrial"),
+    about: "industrial property",
+    items: [typeLink("industrial", "factory", Factory), segmentLink("warehouse", Warehouse), typeLink("industrial", "industrial-plot", LandPlot), typeLink("industrial", "shed", Package)],
   },
 ].map((card) => ({ ...card, items: card.items.filter(Boolean) }));
 
@@ -110,7 +106,7 @@ export default async function HomePage() {
   const featured = projects.filter((project) => project.featured);
   const upcoming = projects.filter((project) => UPCOMING_STATUSES.includes(project.status) && !project.featured);
   const developers = developersFrom(projects);
-  const liveListings = listings.filter((listing) => listing.status === "live").slice(0, 8);
+  const liveListings = latestMix(listings.filter((listing) => listing.status === "live"));
   // Each city is shown with a photo of a project there, a featured one when there is one.
   const cities = cityLinks(projects)
     .slice(0, 8)
@@ -141,6 +137,18 @@ export default async function HomePage() {
         { href: type.path, label: type.title },
         ...type.spokes.map((spoke) => ({ href: `${type.path}/${spoke.key}`, label: spoke.title })),
       ]),
+    },
+    {
+      title: "Commercial and industrial listings",
+      links: [
+        { href: "/listings", label: "All listings by city and location" },
+        ...BROWSE_SEGMENTS.flatMap((segment) =>
+          segmentModes(segment).map((mode) => ({
+            href: segmentPath(segment.value, { mode: mode.value }),
+            label: `${SEGMENT_PAGES[segment.value].title} ${mode.value === "rent" ? "for rent or lease" : "for sale"}`,
+          })),
+        ),
+      ],
     },
     { title: "Areas in Noida and Greater Noida", links: AREAS.map((area) => ({ href: `/areas/${area.slug}`, label: `${area.name}, ${area.city}` })) },
     { title: "Guides for buyers", links: GUIDES.map((guide) => ({ href: `/guides/${guide.slug}`, label: guide.title })) },
@@ -308,11 +316,14 @@ export default async function HomePage() {
           <div className="container">
             <div className="section-head">
               <div>
-                <h2 id="listings-title">Recently verified listings</h2>
-                <p>Offices, factories, warehouses and plots our team has inspected.</p>
+                <h2 id="listings-title">Latest listings</h2>
+                <p>The newest commercial, industrial, warehouse and preleased property on offer.</p>
               </div>
+              <Link className="text-link" href="/listings">
+                Browse all listings <ArrowRight size={16} aria-hidden="true" />
+              </Link>
             </div>
-            <Carousel label="Recently verified listings" className="carousel--bleed">
+            <Carousel label="Latest listings" className="carousel--bleed">
               {liveListings.map((listing) => (
                 <ListingCard key={listing.id} listing={listing} />
               ))}

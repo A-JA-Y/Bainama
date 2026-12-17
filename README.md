@@ -104,7 +104,7 @@ Listings are filed the way a buyer looks for them: **City / Location → segment
 - A listing's segment is never typed in. It follows from its type and deal (`segmentOf` in `lib/listing-schema.js`): anything sold with a tenant in place is Preleased, whatever kind of building it is. On the Preleased page an IT / ITES floor, a coworking floor and an office building count as Office, a shop or showroom as Retail, and a cold storage as Warehouse.
 - The segments, their types and the cities (`LISTING_CITIES`: Noida, Greater Noida, Yamuna Expressway, Dadri, Ghaziabad, Faridabad) are in `lib/listing-schema.js`; the words on each segment page are in `data/content/segments.js`. The pages hold no listings themselves: every list, count and filter option is worked out from the listings in MongoDB (`lib/listing-browse.js`).
 - **Admin → Listings → New listing** asks the same three questions first (segment, Buy or Rent / Lease, type) and then shows only the fields that apply. A commercial, industrial, warehouse or preleased listing has no brochure, RERA number or home details; a rent can be entered per month, per sq ft, or both; a preleased listing records the tenant's rent and lease term, and the form works out the yield. Only the city and one size (plot or built-up area) are required. A fact left empty is not shown on the listing.
-- **Date verified** is empty until the team has visited and checked a property. A listing without it shows no "Verified" line.
+- **Date verified** is empty until the team has visited and checked a property. A listing without it shows no "Verified" line, and its page says that our team has not visited the property yet.
 - Status can be Draft (hidden), Live, Leased or Sold.
 
 ### Importing listings in bulk
@@ -191,7 +191,7 @@ To update later: `git pull && npm ci && npm run build && pm2 restart bainama`.
 3. Confirm you are allowed to use each developer's images, logos and brochures, or replace them in the admin.
 4. Have the privacy policy (`/privacy`) reviewed for your business.
 5. Set `NEXT_PUBLIC_SITE_URL` and submit `/sitemap.xml` in Google Search Console.
-6. **Imported listings** (see [Importing listings in bulk](#importing-listings-in-bulk)): confirm you may publish each listing and its photos, and that prices and availability are current. None of them carries a verification date, while the site's own words (home page, About, How we verify, the hub page introductions in `data/content/hubs.js`) say listings are inspected in person. Either record the date in the admin as each one is checked, or change that wording.
+6. **Imported listings** (see [Importing listings in bulk](#importing-listings-in-bulk)): confirm you may publish each listing and its photos, and that prices and availability are current. None of them carries a verification date, so the site does not say they were inspected: the pages promise a verified date only on a listing our team has visited. The home page goes back to "verified on the ground" by itself once every listing carries the date (`LISTING_PROMISE` in `app/(site)/page.js`, `listingsAllVerified` in `lib/listing-schema.js`), and a hub page does the same for its own listings. Record the date in the admin as each property is checked. The "Verified property" line under the logo (`components/site/Logo.js`) is fixed text and does not follow the data.
 
 ### Gates, not dates
 

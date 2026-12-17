@@ -29,7 +29,7 @@ import { SEGMENT_PAGES } from "@/data/content/segments";
 import { CITIES, UPCOMING_STATUSES, developersFrom } from "@/lib/catalog";
 import { plural } from "@/lib/format";
 import { latestMix, segmentModes } from "@/lib/listing-browse";
-import { BROWSE_SEGMENTS, segmentLabel, segmentPath, typeLabel } from "@/lib/listing-schema";
+import { BROWSE_SEGMENTS, listingsAllVerified, segmentLabel, segmentPath, typeLabel } from "@/lib/listing-schema";
 import { getPublicListings } from "@/lib/listings";
 import { cityLinks } from "@/lib/nav";
 import { getProjects } from "@/lib/projects";
@@ -39,10 +39,28 @@ import { areaItems } from "@/lib/site-plan";
 const TITLE = "Property in Noida & Greater Noida: new projects, verified";
 const ASK_EXAMPLES = ["Noida mein 3 BHK, 3 crore tak", "Villa in Bengaluru", "Ready to move flats in Mumbai"];
 
-const REASONS = [
+// What this page says about inspecting listings. The "inspected" wording is used only while every listing
+// on the site carries the date of our visit (listingsAllVerified). Until then the page says what is true
+// of any listing: it shows a verified date once we have inspected it.
+const LISTING_PROMISE = {
+  inspected: {
+    tag: "verified on the ground",
+    reason: { title: "Verified listings", text: "Commercial and industrial listings are inspected before they go live, and removed once let or sold." },
+    practice: "visit before we list",
+    quote: "We only list what we have checked, and we put a date on everything we say.",
+  },
+  dated: {
+    tag: "with every check dated",
+    reason: { title: "Verified means visited", text: "A listing shows a verified date once our team has inspected it in person. Let or sold property is taken down." },
+    practice: "show which listings we have visited, and when",
+    quote: "We tell you what we have checked, and when we checked it.",
+  },
+};
+
+const reasonsFor = (promise) => [
   { icon: ShieldCheck, title: "RERA first", text: "Every project shows its registration number, or says plainly that registration is pending." },
   { icon: CalendarCheck, title: "Dated prices", text: "Prices carry the date they were checked, so you know how fresh they are." },
-  { icon: BadgeCheck, title: "Verified listings", text: "Commercial and industrial listings are inspected before they go live, and removed once let or sold." },
+  { icon: BadgeCheck, ...promise.reason },
   { icon: Handshake, title: "Start to finish", text: "Site visits, paperwork checks and loan support until the sale deed is signed." },
 ];
 
@@ -107,6 +125,7 @@ export default async function HomePage() {
   const upcoming = projects.filter((project) => UPCOMING_STATUSES.includes(project.status) && !project.featured);
   const developers = developersFrom(projects);
   const liveListings = latestMix(listings.filter((listing) => listing.status === "live"));
+  const promise = LISTING_PROMISE[listingsAllVerified(listings) ? "inspected" : "dated"];
   // Each city is shown with a photo of a project there, a featured one when there is one.
   const cities = cityLinks(projects)
     .slice(0, 8)
@@ -159,7 +178,7 @@ export default async function HomePage() {
       <section className="home-hero" aria-labelledby="home-title">
         <div className="container">
           <h1 id="home-title" className="home-hero__title">
-            Property in Noida &amp; Greater Noida, <span className="home-hero__tag">verified on the ground</span>
+            Property in Noida &amp; Greater Noida, <span className="home-hero__tag">{promise.tag}</span>
           </h1>
           <p className="home-hero__lede">
             {plural(projects.length, "project")} from {plural(developers.length, "developer")}, each with its RERA status and the date its
@@ -374,9 +393,9 @@ export default async function HomePage() {
                 <p>
                   A bainama is the sale deed that makes a purchase final. We named the company after it because that is where our job ends:
                   with the right papers signed for the right property. Until then we check the RERA registration, tell you how old a price
-                  is, and visit before we list.
+                  is, and {promise.practice}.
                 </p>
-                <blockquote>&ldquo;We only list what we have checked, and we put a date on everything we say.&rdquo;</blockquote>
+                <blockquote>&ldquo;{promise.quote}&rdquo;</blockquote>
                 <div className="service-card__foot">
                   <Link className="btn-outline-orange" href="/how-we-verify">
                     How we verify
@@ -385,7 +404,7 @@ export default async function HomePage() {
               </div>
             </article>
             <ul className="trust__reasons">
-              {REASONS.map(({ icon: Icon, title, text }) => (
+              {reasonsFor(promise).map(({ icon: Icon, title, text }) => (
                 <li key={title} className="trust__reason">
                   <span className="trust__icon" aria-hidden="true">
                     <Icon size={22} strokeWidth={1.75} />

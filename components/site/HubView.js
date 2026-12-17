@@ -12,7 +12,7 @@ import { placePhoto } from "@/data/content/photos";
 import { PROJECT_STATUSES, bhkOptions } from "@/lib/catalog";
 import { formatInr, slugify } from "@/lib/format";
 import { areasIn, listingRatesByArea } from "@/lib/hub-data";
-import { BROWSE_SEGMENTS, LISTING_DEALS, LISTING_TYPES, dealLabel, segmentOf, segmentPath, typeLabel } from "@/lib/listing-schema";
+import { BROWSE_SEGMENTS, LISTING_DEALS, LISTING_TYPES, dealLabel, listingsAllVerified, segmentOf, segmentPath, typeLabel } from "@/lib/listing-schema";
 
 /** A hub page is a starting point, not the full list: it shows this many listings and links to the rest. */
 const HUB_LISTING_LIMIT = 12;
@@ -64,7 +64,7 @@ export default function HubView({ page, items, searchParams = {} }) {
   // The full lists live on the segment pages (/listings/<segment>), which have city, location and type filters.
   const segments = BROWSE_SEGMENTS.filter((segment) => items.listings.some((listing) => segmentOf(listing) === segment.value));
   // The promise in the page header is made only when every listing on the page carries its verification date.
-  const allVerified = items.listings.length > 0 && items.listings.every((listing) => listing.dateVerified);
+  const allVerified = listingsAllVerified(items.listings);
   const projectRows = !isListings
     ? Object.values(
         items.projects.reduce((groups, project) => {
@@ -90,7 +90,7 @@ export default function HubView({ page, items, searchParams = {} }) {
 
   return (
     <>
-      <PageHero crumbs={crumbs} title={page.title} lede={page.intro} photo={photo} meta={[{ icon: <BadgeCheck size={16} aria-hidden="true" />, text: !isListings ? "Developer prices shown with the date we recorded them" : allVerified ? "Every listing inspected in person, with the date verified" : "Listings carry the date we verified them, once we have" }]} />
+      <PageHero crumbs={crumbs} title={page.title} lede={page.intro} photo={photo} meta={[{ icon: <BadgeCheck size={16} aria-hidden="true" />, text: !isListings ? "Developer prices shown with the date we recorded them" : allVerified ? "Every listing inspected in person, with the date verified" : "Listings show a verified date once our team has visited" }]} />
 
       <section className="section section--tight">
         <div className="container content-grid">
@@ -350,7 +350,7 @@ export default function HubView({ page, items, searchParams = {} }) {
             <div className="card" id="enquire">
               <h2>{isListings ? "Looking for space?" : "Want a shortlist?"}</h2>
               <p className="muted small" style={{ margin: "6px 0 14px" }}>
-                Tell us the size, budget and area. An advisor will call you with verified options.
+                Tell us the size, budget and area. An advisor will call you with options that fit.
               </p>
               <LeadForm source="hub" submitLabel="Request options" messageLabel="What do you need? (optional)" messagePlaceholder={isListings ? "e.g. 2,000 sq m shed, 150 kVA, Ecotech 3" : "e.g. 3 BHK under ₹2 Cr, ready by 2028"} />
             </div>

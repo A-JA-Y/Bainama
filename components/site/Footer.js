@@ -34,7 +34,7 @@ export default function Footer({ settings }) {
           <div>
             <h2 id="footer-cta-title">Ready to find the right property?</h2>
             <p>
-              Tell us what you need. An advisor who knows Noida and Greater Noida will send verified options, the papers to check and a
+              Tell us what you need. An advisor who knows Noida and Greater Noida will send options that fit, the papers to check and a
               site-visit plan, from the first call to possession.
             </p>
           </div>
@@ -54,7 +54,7 @@ export default function Footer({ settings }) {
           <div className="footer-about">
             <Logo />
             <h2 className="footer-title footer-title--brand">About Bainama</h2>
-            <p>Property in Noida and Greater Noida, verified on the ground: RERA numbers checked, prices dated, listings visited.</p>
+            <p>Property in Noida and Greater Noida: RERA numbers checked, prices dated, and the date of our visit on every listing we have inspected.</p>
             <ul className="footer-contact">
               {settings.address ? (
                 <li>

@@ -131,8 +131,8 @@ export default async function AreaPage({ params }) {
                 </div>
               ) : (
                 <p className="muted">
-                  We publish typical rates for {area.name} once we have verified listings here, so the figures come from property we have seen rather
-                  than estimates. Ask an advisor for current asking rents and prices.
+                  We publish typical rates for {area.name} once we have listings with a price and a size here, so the figures come from real
+                  asking prices rather than estimates. Ask an advisor for current asking rents and prices.
                 </p>
               )}
             </div>
@@ -164,7 +164,7 @@ export default async function AreaPage({ params }) {
               {!total ? (
                 <div className="empty-state">
                   <h3>Nothing live in {area.name} right now</h3>
-                  <p>We add property here after our team has inspected it. Tell us what you need and we will share what is available.</p>
+                  <p>Tell us what you need and we will share what is available, including property that is not online yet.</p>
                 </div>
               ) : null}
             </div>
@@ -198,7 +198,7 @@ export default async function AreaPage({ params }) {
             <div className="card" id="enquire">
               <h2>Property in {area.name}</h2>
               <p className="muted small" style={{ margin: "6px 0 14px" }}>
-                Tell us what you need here and an advisor will call you with verified options.
+                Tell us what you need here and an advisor will call you with options that fit.
               </p>
               <LeadForm source="area" submitLabel="Request options" messageLabel="What do you need? (optional)" messagePlaceholder={`e.g. warehouse to rent in ${area.name}`} />
             </div>

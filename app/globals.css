@@ -2108,8 +2108,8 @@ a.chip:hover,
 
 .listing-card {
   position: relative;
-  display: grid;
-  grid-template-columns: 220px 1fr;
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
   border: 1px solid var(--border-card-neutral);
   border-radius: 14px;
@@ -2123,7 +2123,7 @@ a.chip:hover,
 
 .listing-card__media {
   position: relative;
-  min-height: 180px;
+  aspect-ratio: 4 / 3;
   background: var(--bg-card-header-neutral);
 }
 
@@ -2133,73 +2133,102 @@ a.chip:hover,
 
 .listing-card__placeholder {
   display: grid;
-  place-items: center;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
   height: 100%;
   color: var(--icon-chevron);
+  font-size: 0.85rem;
+}
+
+.listing-card__badges {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .listing-card__body {
-  padding: 16px 18px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 14px 16px 16px;
 }
 
-.listing-card__body h3 {
+.listing-card__title {
+  display: -webkit-box;
+  overflow: hidden;
+  min-height: calc(2 * 1.35em);
   font-size: 17px;
+  line-height: 1.35;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
 }
 
-.listing-card__body h3 a::after {
+/* The title's link covers the whole card. */
+.listing-card__title a::after {
   content: "";
   position: absolute;
   inset: 0;
 }
 
 .listing-card__price {
-  margin: 4px 0 10px;
+  margin: 10px 0 12px;
   color: var(--ink);
+  font-size: 1.2rem;
   font-weight: 700;
+  line-height: 1.3;
+}
+
+.listing-card__price span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.listing-card__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 14px;
+  color: var(--gold-700);
+  font-size: 0.9rem;
+  font-weight: 600;
 }
 
 .fact-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 8px 16px;
   margin: 0;
   font-size: 0.85rem;
 }
 
+.fact-list > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  border-top: 1px solid var(--border-divider);
+}
+
 .fact-list dt {
+  flex: none;
   color: var(--muted);
-  font-size: 0.75rem;
 }
 
 .fact-list dd {
   margin: 0;
-  font-weight: 500;
+  font-weight: 600;
+  text-align: right;
 }
 
 .listing-grid {
   display: grid;
-  gap: 16px;
-}
-
-/* In a carousel, and on phones, the photo goes on top. */
-.carousel__track > .listing-card {
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto 1fr;
-}
-
-.carousel__track > .listing-card .listing-card__media {
-  min-height: 0;
-  aspect-ratio: 16 / 10;
-}
-
-.carousel__track > .listing-card .fact-list {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-@media (max-width: 640px) {
-  .listing-card {
-    grid-template-columns: minmax(0, 1fr);
-  }
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 18px;
 }
 
 /* ---------- Page hero (hubs, areas, guides) ---------- */
@@ -3224,15 +3253,6 @@ body:has(.compare-bar) .floating-pill {
   color: var(--muted);
 }
 
-/* ---------- Additions: cards ---------- */
-
-.listing-card__badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 8px;
-}
-
 /* ---------- Additions: numbered FAQ (project pages) ---------- */
 
 .faq--numbered {
@@ -3451,6 +3471,13 @@ body:has(.compare-bar) .floating-pill {
 .hub-subhead {
   margin: 32px 0 14px;
   font-size: 1.3rem;
+}
+
+/* Under a hub page's listings: how many are shown, and where the full lists are. */
+.hub-more {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
 }
 
 .dev-grid {
@@ -5089,4 +5116,219 @@ body:has(.compare-bar) .floating-pill {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ---------- Listings: browse by City / Location, segment, Buy or Rent / Lease, type ---------- */
+
+.browse-panel {
+  display: grid;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.browse-panel__row {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px 16px;
+  padding: 14px 18px;
+}
+
+.browse-panel__row + .browse-panel__row {
+  border-top: 1px solid var(--border-divider);
+}
+
+.browse-panel__label {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.browse-panel__note {
+  align-self: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 760px) {
+  .browse-panel__row {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px 14px;
+  }
+}
+
+.chip__count {
+  min-width: 22px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* A choice that leads to an empty list is still part of the structure, just quieter. */
+.chip--empty {
+  border-style: dashed;
+  color: var(--muted);
+}
+
+a.chip:hover .chip__count,
+.chip.is-active .chip__count {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.where-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.where-form .field {
+  flex: 1 1 200px;
+  max-width: 320px;
+  margin: 0;
+}
+
+.where-form[aria-busy="true"] {
+  opacity: 0.6;
+}
+
+.segment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 900px) {
+  .segment-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.segment-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--border-card-neutral);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.segment-card__head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.segment-card__head h2 {
+  font-size: 1.25rem;
+}
+
+.segment-card__head p {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.segment-card__icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--orange-tint);
+  color: var(--color-brand-orange);
+}
+
+.segment-card__mode h3 {
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.segment-card__all {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  color: var(--gold-700);
+  font-weight: 600;
+}
+
+.browse-aside {
+  margin: 22px 0 0;
+  color: var(--muted);
+}
+
+.browse-aside a {
+  color: var(--gold-700);
+  font-weight: 600;
+}
+
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.pager__pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pager__pages li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pager__page,
+.pager__step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink-2);
+  font-weight: 600;
+}
+
+a.pager__page:hover,
+a.pager__step:hover,
+.pager__page.is-active {
+  border-color: var(--brand-700);
+  background: var(--brand-700);
+  color: #fff;
+}
+
+.pager__gap {
+  color: var(--muted);
 }

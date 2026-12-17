@@ -75,6 +75,25 @@ export function Choice({ label, hint, value, onChange, options, wide = false, ..
   );
 }
 
+/** One choice out of a few, shown as a row of buttons. options: [{ value, label }] */
+export function Pick({ label, hint, value, onChange, options, wide = true }) {
+  const name = useId();
+  return (
+    <fieldset className={`a-field a-pick${wide ? " a-field--wide" : ""}`}>
+      <legend className="a-label">{label}</legend>
+      <div className="a-pick__options">
+        {options.map((option) => (
+          <label key={option.value} className={`a-pick__option${option.value === value ? " is-on" : ""}`}>
+            <input type="radio" name={name} value={option.value} checked={option.value === value} onChange={() => onChange(option.value)} />
+            <span>{option.label}</span>
+          </label>
+        ))}
+      </div>
+      {hint ? <p className="a-hint">{hint}</p> : null}
+    </fieldset>
+  );
+}
+
 export function Check({ label, hint, checked, onChange }) {
   return (
     <label className="a-check">

@@ -9,9 +9,10 @@ import PageHero from "@/components/site/PageHero";
 import ProjectCard from "@/components/site/ProjectCard";
 import { AREAS, getArea } from "@/data/content/areas";
 import { placePhoto } from "@/data/content/photos";
-import { formatInr } from "@/lib/format";
+import { formatInr, slugify } from "@/lib/format";
 import { areaCoords } from "@/lib/geo";
 import { listingRatesByArea } from "@/lib/hub-data";
+import { listingPlace } from "@/lib/listing-browse";
 import { AUTHORITIES } from "@/lib/listing-schema";
 import { getLiveListings } from "@/lib/listings";
 import { getProjects } from "@/lib/projects";
@@ -19,6 +20,9 @@ import { pageMetadata } from "@/lib/seo";
 import { areaItems, evaluateGate, robotsFor } from "@/lib/site-plan";
 
 export const dynamicParams = false;
+
+/** An area page is a guide to the place: it shows this many listings and links to the rest. */
+const AREA_LISTING_LIMIT = 12;
 
 export function generateStaticParams() {
   return AREAS.map((area) => ({ area: area.slug }));
@@ -57,6 +61,9 @@ export default async function AreaPage({ params }) {
   const nearby = area.nearby.map(getArea).filter(Boolean);
   const total = items.listings.length + items.projects.length;
   const centre = areaCoords(area.slug);
+  // The page shows the first few listings; the rest are on /listings, filtered to this place when it is one location there.
+  const places = new Set(items.listings.map((listing) => listingPlace(listing)?.key).filter(Boolean));
+  const allListingsPath = `/listings?city=${slugify(area.city)}${places.size === 1 ? `&location=${[...places][0]}` : ""}`;
 
   return (
     <>
@@ -134,10 +141,18 @@ export default async function AreaPage({ params }) {
               <h2>Live on Bainama in {area.name}</h2>
               {items.listings.length ? (
                 <div className="listing-grid">
-                  {items.listings.map((listing) => (
+                  {items.listings.slice(0, AREA_LISTING_LIMIT).map((listing) => (
                     <ListingCard key={listing.id} listing={listing} />
                   ))}
                 </div>
+              ) : null}
+              {items.listings.length > AREA_LISTING_LIMIT ? (
+                <p className="hub-more">
+                  Showing {AREA_LISTING_LIMIT} of {items.listings.length} listings.{" "}
+                  <Link className="text-link" href={allListingsPath}>
+                    Browse them all by type
+                  </Link>
+                </p>
               ) : null}
               {items.projects.length ? (
                 <div className="project-grid project-grid--two" style={{ marginTop: items.listings.length ? 20 : 0 }}>

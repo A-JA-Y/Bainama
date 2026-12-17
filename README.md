@@ -5,8 +5,9 @@ A Next.js marketplace for new residential projects and commercial property in No
 - **Search** (`/search`): ask for what you need in English, Hindi or Hinglish, typed or spoken ("Noida mein 3 BHK, 3 crore tak"). AI reads the question, the results are ranked and shown on a map.
 - **Home page**: the search box, featured projects, commercial property types, live listings (once there are some), upcoming launches, developers and guides.
 - **Project pages** (`/projects/<slug>`): gallery, overview, price list, floor plans, amenities, location, RERA, developer, FAQs, EMI calculator and an enquiry form.
+- **Listings by structure** (`/listings`, `/listings/commercial`, `/listings/industrial`, `/listings/warehouse`, `/listings/preleased`): choose a city or location, then Buy or Rent / Lease, then a type. See [Listing structure](#listing-structure).
 - **Commercial hubs** (`/commercial-property`, `/factories`, `/warehouses`, `/plots`, `/homes`) and their spoke pages, **area pages** (`/areas/<area>`), **guides** (`/guides/<topic>`), **developers**, **upcoming projects**, single **listings** (`/listing/<id>-<type>-<area>`) and the trust pages (about, how we verify, contact, list your property, privacy).
-- **Admin** (`/admin`): projects, properties (residential, commercial, industrial, land), image and brochure uploads (to Amazon S3), enquiries (with CSV export), site settings and the site plan.
+- **Admin** (`/admin`): projects, listings (commercial, industrial, warehouse, preleased, and resale homes and land), image and brochure uploads (to Amazon S3), enquiries (with CSV export), site settings and the site plan.
 
 The page list, URLs, keywords and launch gates come from the site structure plan (`lib/site-plan.js`, `data/content/*.js`).
 
@@ -88,18 +89,60 @@ Admin sessions last 8 hours. Five failed sign-ins from one address pause sign-in
 
 Run **one** server process (the JSON files and the sign-in throttling are per process). Run `npm run build` with the same environment as the live site, with MongoDB running: pages are generated from it, and they refresh within 10 minutes, or at once on the next admin save.
 
-### Property types
+### Listing structure
 
-Every property has a broad class (`propertyType`) and a specific type (`category`), both set in Admin → Listings:
+Listings are filed the way a buyer looks for them: **City / Location → segment → Buy or Rent / Lease → type**.
 
-| Class | Types |
-| --- | --- |
-| Residential | flat / apartment, builder floor, penthouse, studio, house / villa, residential plot |
-| Commercial | office, IT / ITES, coworking, shop, showroom, commercial plot, hospital / clinic, institutional |
-| Industrial | factory, warehouse, shed, industrial plot, cold storage |
-| Others | agricultural land, farm house |
+| Segment | Offered for | Type options on its page | Other kinds, listed under "All" |
+| --- | --- | --- | --- |
+| Commercial (`/listings/commercial`) | Buy, Rent / Lease | Office, Retail, Shop, Showroom, IT / ITES | commercial building, commercial plot, coworking, hospital / clinic, institutional |
+| Industrial (`/listings/industrial`) | Buy, Rent / Lease | Factory, Plot, Shed, Office Building, Industrial Building | |
+| Warehouse (`/listings/warehouse`) | Buy, Rent / Lease | none | cold storage |
+| Preleased (`/listings/preleased`) | Buy only | Office, Retail, Warehouse | any other let property, e.g. an industrial building or shed |
+| Residential, Land and farm houses | Buy, Rent / Lease | no page of their own: they appear in search, on area pages and on `/homes` and `/plots` | |
 
-The list lives in `lib/listing-schema.js` (`LISTING_TYPES`). Beyond the original fields a property can now record: bedrooms, bathrooms, balconies, furnishing, facing, floor, parking, possession status and date, ownership, RERA number, road width, area in sq ft / sq yd / sq m / acre (always converted to sq m too), maintenance and security deposit, negotiable price, amenities, tags, a brochure PDF, a video link, a linked project, a pincode and a landmark. Status can be Draft (hidden), Live, Leased or Sold. Residential types appear in search and on area pages; the commercial hubs (`/factories`, `/warehouses`, …) list only their own types.
+- A listing's segment is never typed in. It follows from its type and deal (`segmentOf` in `lib/listing-schema.js`): anything sold with a tenant in place is Preleased, whatever kind of building it is. On the Preleased page an IT / ITES floor, a coworking floor and an office building count as Office, a shop or showroom as Retail, and a cold storage as Warehouse.
+- The segments, their types and the cities (`LISTING_CITIES`: Noida, Greater Noida, Yamuna Expressway, Dadri, Ghaziabad, Faridabad) are in `lib/listing-schema.js`; the words on each segment page are in `data/content/segments.js`. The pages hold no listings themselves: every list, count and filter option is worked out from the listings in MongoDB (`lib/listing-browse.js`).
+- **Admin → Listings → New listing** asks the same three questions first (segment, Buy or Rent / Lease, type) and then shows only the fields that apply. A commercial, industrial, warehouse or preleased listing has no brochure, RERA number or home details; a rent can be entered per month, per sq ft, or both; a preleased listing records the tenant's rent and lease term, and the form works out the yield. Only the city and one size (plot or built-up area) are required. A fact left empty is not shown on the listing.
+- **Date verified** is empty until the team has visited and checked a property. A listing without it shows no "Verified" line.
+- Status can be Draft (hidden), Live, Leased or Sold.
+
+### Importing listings in bulk
+
+Listings that arrive as a sheet with photos are imported from a **bundle**: a folder under `data/import/` with a `listings.json` (the listings, each with its reference code, fields and photo file names) and a `photos/` folder.
+
+```bash
+npm run import:listings -- --dry-run
+```
+
+checks every listing and photo and writes nothing.
+
+```bash
+npm run import:listings
+```
+
+adds the listings to MongoDB and their photos to the image storage (Amazon S3 when `S3_BUCKET` is set, else `BAINAMA_DATA_DIR/media/`). It uses the same `.env` files as the site, so run it on the server. Add a bundle's folder name to import only that one.
+
+- **It is safe to run again.** Each listing is imported once, tracked by bundle and reference code in the `importrecords` collection. Later edits, a changed status or a deletion in the admin are never undone by another run. To import a listing afresh, delete the listing in the admin and its record in `importrecords`.
+- A listing that already exists with the same reference code is kept and not copied. Run one import at a time.
+- Imported listings show on the site within 10 minutes.
+- **The deploy runs it for you**: `.github/workflows/production.yaml` runs the import after the site has restarted. On later deploys it finds everything already imported and takes a second or two. If it fails, the deploy still succeeds and the log says to run the command on the server.
+- The site never reads `data/import/` when it serves a page. Once a bundle has been imported on the live server, its folder can be deleted from the repository.
+
+The bundles in the repository (476 listings, 1,144 photo files, about 128 MB):
+
+| Bundle | Listings | Notes |
+| --- | --- | --- |
+| `commercial` | 41, all for sale in Noida | 5 have no photo yet (H-006, T-3063, T-3065, T-3070, T-3071) |
+| `industrial` | 272: 158 for sale, 114 for rent or lease | 3 have no photo (H-101, H-102, H-105) |
+| `warehouse` | 37: 7 for sale, 30 for rent or lease | |
+| `preleased` | 126, for sale with a tenant in place | 1 has no photo (T-3086) |
+
+What the import does not do, on purpose:
+
+- It sets **no verification date** and no possession status: neither was in the source. Set them in the admin as each property is checked.
+- It does not publish 22 photos that carry another company's logo or a stock-photo site's watermark. Each one is named, with the reason, under `photosHeldBack` in the bundle's `listings.json`.
+- Sizes are kept in the unit they were given in: sq m as the plot area, sq ft as the built-up area. A rent quoted per sq ft is stored as that rate, not multiplied into a monthly total.
 
 ## Deploy on a VPS
 
@@ -148,6 +191,7 @@ To update later: `git pull && npm ci && npm run build && pm2 restart bainama`.
 3. Confirm you are allowed to use each developer's images, logos and brochures, or replace them in the admin.
 4. Have the privacy policy (`/privacy`) reviewed for your business.
 5. Set `NEXT_PUBLIC_SITE_URL` and submit `/sitemap.xml` in Google Search Console.
+6. **Imported listings** (see [Importing listings in bulk](#importing-listings-in-bulk)): confirm you may publish each listing and its photos, and that prices and availability are current. None of them carries a verification date, while the site's own words (home page, About, How we verify, the hub page introductions in `data/content/hubs.js`) say listings are inspected in person. Either record the date in the admin as each one is checked, or change that wording.
 
 ### Gates, not dates
 

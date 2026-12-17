@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start -p 5263",
     "lint": "eslint",
-    "hash-password": "node scripts/hash-password.mjs"
+    "hash-password": "node scripts/hash-password.mjs",
+    "import:listings": "node scripts/import-listings.mjs"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1190.0",

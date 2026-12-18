@@ -244,7 +244,7 @@ export default function ListingEditor({ listing, areas }) {
         ) : (
           <div className="a-field a-field--wide">
             <span className="a-label">For</span>
-            <p className="a-static">Buy only. A preleased property is sold with its tenant in place; the rent it earns goes under Price.</p>
+            <p className="a-static">Buy only. A preleased property is sold with its tenant in place; its rental income goes under Price.</p>
           </div>
         )}
         {typeChoices.length > 1 ? <Choice label="Type" options={typeChoices} {...bind("type")} /> : null}
@@ -298,7 +298,7 @@ export default function ListingEditor({ listing, areas }) {
         )}
         {preleased ? (
           <>
-            <Text label="Rent the tenant pays per month (₹)" inputMode="numeric" placeholder="e.g. 800000" hint={inWords(form.tenantRentMonthly)} {...bind("tenantRentMonthly")} />
+            <Text label="Rental income per month (₹)" inputMode="numeric" placeholder="e.g. 800000" hint={inWords(form.tenantRentMonthly)} {...bind("tenantRentMonthly")} />
             <Text label="Tenant (optional)" placeholder="e.g. A listed IT company, or the tenant's name" hint="Shown on the listing." maxLength={120} {...bind("tenantName")} />
             <Text label="Lease term" placeholder="e.g. 9 years, 3-year lock-in" maxLength={120} {...bind("leaseTerm")} />
             <Text label="Rent escalation" placeholder="e.g. 15% every 3 years" maxLength={120} {...bind("rentEscalation")} />

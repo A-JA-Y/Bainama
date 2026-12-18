@@ -134,7 +134,7 @@ export const HUBS = [
         gate: "listings3",
         source: { kind: "listings", deals: ["pre-leased"], cities: NCR },
         intro:
-          "Pre-leased (tenanted) commercial property in Noida and Greater Noida, for investors who want rent from day one. Each listing shows the tenant type, the current rent, the lease term remaining and the yield on the asking price.",
+          "Pre-leased (tenanted) commercial property in Noida and Greater Noida, for investors who want rent from day one. Each listing shows the rental income and the yield on the asking price, with the lease term and the tenant where they are given.",
         faqs: [
           {
             q: "What is pre-leased property?",

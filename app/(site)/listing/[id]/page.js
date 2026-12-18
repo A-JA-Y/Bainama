@@ -153,7 +153,7 @@ export default async function ListingPage({ params }) {
     ["Security deposit", inr(listing.securityDeposit)],
     // Preleased: the lease the buyer takes over.
     ["Tenant", listing.tenantName],
-    ["Rent the tenant pays", listing.tenantRentMonthly ? `${inr(listing.tenantRentMonthly)} / month` : ""],
+    ["Rental income", listing.tenantRentMonthly ? `${inr(listing.tenantRentMonthly)} / month` : ""],
     ["Lease term", listing.leaseTerm],
     ["Rent escalation", listing.rentEscalation],
     ["Rental yield", rentalYield ? `${rentalYield}% a year (a year's rent against the asking price)` : ""],

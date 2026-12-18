@@ -5,6 +5,7 @@ import MiniMap from "@/components/map/MiniMap";
 import ProjectGallery from "@/components/project/ProjectGallery";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import LeadForm from "@/components/site/LeadForm";
+import ListingDescription from "@/components/site/ListingDescription";
 import { getArea } from "@/data/content/areas";
 import { formatDate, formatInr, formatNumber } from "@/lib/format";
 import { listingCoords } from "@/lib/geo";
@@ -256,9 +257,7 @@ export default async function ListingPage({ params }) {
                   About this property
                 </h2>
                 <div className="p-section__body prose">
-                  {listing.description.split(/\n{2,}/).map((paragraph) => (
-                    <p key={paragraph.slice(0, 40)}>{paragraph}</p>
-                  ))}
+                  <ListingDescription text={listing.description} />
                 </div>
               </section>
             ) : null}

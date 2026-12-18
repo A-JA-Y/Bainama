@@ -130,11 +130,11 @@ adds the listings to MongoDB and their photos to the image storage (Amazon S3 wh
 - **The deploy runs it for you**: `.github/workflows/production.yaml` runs the import after the site has restarted. On later deploys it finds everything already imported and takes a second or two. If it fails, the deploy still succeeds and the log says to run the command on the server.
 - The site never reads `data/import/` when it serves a page. Once a bundle has been imported on the live server, its folder can be deleted from the repository.
 
-The bundles in the repository (569 listings, 1,338 photo files, about 154 MB):
+The bundles in the repository (569 listings, 1,337 photo files, about 153 MB):
 
 | Bundle | Listings | Notes |
 | --- | --- | --- |
-| `commercial` (revision 2) | 134: 41 for sale, 93 for rent or lease | Revision 2 added the rent and lease listings and gave all 134 a description, amenities and full-size photos. 14 rent listings have no photo yet. H-037 and H-038 are added as hidden drafts: their size or rent in the source cannot be right |
+| `commercial` (revision 2) | 134: 41 for sale, 93 for rent or lease | Revision 2 added the rent and lease listings and gave all 134 a description, amenities and full-size photos. 15 rent listings have no photo yet. H-037 and H-038 are added as hidden drafts: their size or rent in the source cannot be right |
 | `industrial` | 272: 158 for sale, 114 for rent or lease | 3 have no photo (H-101, H-102, H-105) |
 | `warehouse` | 37: 7 for sale, 30 for rent or lease | |
 | `preleased` | 126, for sale with a tenant in place | 1 has no photo (T-3086) |
@@ -142,7 +142,7 @@ The bundles in the repository (569 listings, 1,338 photo files, about 154 MB):
 What the import does not do, on purpose:
 
 - It sets **no verification date** and no possession status: neither was in the source. Set them in the admin as each property is checked.
-- It does not publish 52 photos that carry another company's logo or another website's watermark. Each one is named, with the reason, under `photosHeldBack` in the bundle's `listings.json`.
+- It does not publish 55 photos. 52 carry another company's logo or another website's watermark. The 3 photos of H-099 do not show that property: the cover looks computer-generated and the other two are the furnished office of H-092. Each one is named, with the reason, under `photosHeldBack` in the bundle's `listings.json`.
 - Sizes are kept in the unit they were given in: sq m as the plot area, sq ft as the built-up area. A rent quoted per sq ft is stored as that rate, not multiplied into a monthly total.
 - Where the source contradicts itself on the rent, the listing shows "Rent on request" (H-099, H-100, P-001 in `commercial`) until the figure is confirmed and entered in the admin.
 - Descriptions are the source's own text with its links, its notes to its own editors and the passages about the source firm taken out. They are stored as plain text in the form the admin's description box takes: an empty line between paragraphs, `## ` in front of a sub-heading, `- ` in front of a list item (`lib/listing-text.js`).

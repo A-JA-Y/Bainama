@@ -1157,10 +1157,20 @@
         "Dedicated parking space for staff and visitors"
       ],
       "description": "A 1000 sq. mtr raw commercial building is available for rent, featuring Basement + 12 floors with lift facility, ample parking space, and power backup. The building is ideal for corporate offices, IT/ITES companies, MNCs, co-working spaces, and institutional use.\n\nThe property offers a flexible raw layout, allowing tenants to customize interiors as per business requirements. Located in a prime commercial area with good road connectivity and easy access to public transport.\n\nAn excellent option for businesses looking for a large, well-equipped commercial building with modern infrastructure and long-term growth potential.\n\n## Features\n\n- 24x7 water supply and provision for power backup installation\n- Wide frontage for high visibility and branding opportunities\n- Strong building structure suitable for heavy commercial usage\n- Located in a well-developed commercial area with high growth potential",
-      "photos": [
-        "h-099-01.webp",
-        "h-099-02.webp",
-        "h-099-03.webp"
+      "photos": [],
+      "photosHeldBack": [
+        {
+          "file": "h-099-01.jpg",
+          "reason": "looks computer-generated, not a photograph of the property"
+        },
+        {
+          "file": "h-099-02.jpg",
+          "reason": "shows the furnished office of another listing (H-092); this listing is an unfurnished building"
+        },
+        {
+          "file": "h-099-03.jpg",
+          "reason": "shows the furnished office of another listing (H-092); this listing is an unfurnished building"
+        }
       ]
     },
     {
@@ -1338,9 +1348,9 @@
       "description": "A well-designed and fully functional office space is available for rent in Ubertech Business Center, one of the prominent business hubs in Noida. Strategically located near the Greater Noida Expressway, this workspace offers excellent connectivity and a professional environment, making it ideal for startups, SMEs, and corporate offices.\n\n## Features\n\n- 2 cabins\n- 12 seats\n- Fully furnished office with a smart and efficient layout\n- 10th floor available for rent",
       "photos": [
         "h-092-01.webp",
-        "h-099-02.webp",
+        "h-092-02.webp",
         "h-092-03.webp",
-        "h-099-03.webp"
+        "h-092-04.webp"
       ]
     },
     {

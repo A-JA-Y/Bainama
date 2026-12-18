@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Imports the listing bundles in data/import/ into MongoDB, and their photos into Amazon S3
-// (or the media folder when S3 is not set up). Safe to run again: a listing is imported once.
+// (or the media folder when S3 is not set up). Safe to run again: a listing is imported once, and
+// brought up to date once more only when its bundle is issued again with a higher "revision".
 //
 // Usage: npm run import:listings                       every bundle
 //        npm run import:listings -- warehouse          one bundle (a folder name in data/import/)
@@ -54,7 +55,7 @@ try {
     console.log(
       dryRun
         ? `  ${result.created} of ${result.total} listings are ready to import${result.failed ? `, ${result.failed} have problems` : ""}.`
-        : `  ${result.created} added, ${result.existing} already imported${result.failed ? `, ${result.failed} failed` : ""} (${result.total} in the bundle).`,
+        : `  ${result.created} added, ${result.updated ? `${result.updated} updated, ` : ""}${result.existing} already imported${result.failed ? `, ${result.failed} failed` : ""} (${result.total} in the bundle).`,
     );
   }
 } catch (error) {

@@ -125,15 +125,16 @@ adds the listings to MongoDB and their photos to the image storage (Amazon S3 wh
 
 - **It is safe to run again.** Each listing is imported once, tracked by bundle and reference code in the `importrecords` collection. Later edits, a changed status or a deletion in the admin are never undone by another run. To import a listing afresh, delete the listing in the admin and its record in `importrecords`.
 - A listing that already exists with the same reference code is kept and not copied. Run one import at a time.
-- Imported listings show on the site within 10 minutes.
+- **A bundle can be issued again.** Give its `listings.json` a higher `"revision"` (a whole number; a bundle without one is revision 1) and the next run brings the listings it imported earlier up to date, once. A listing nobody has changed since the import becomes what the bundle now says, photos included. A listing the team has edited keeps everything: only descriptive fields that are still empty (description, amenities, landmark, furnishing, facing, floor, road width, Fire NOC and the like) are filled in, and it gets the photos only if it has none; its price, size, status and dates are never touched. A deleted listing stays deleted. Listings the bundle adds are created as usual.
+- Imported listings show on the site within 10 minutes. The page of a listing that a newer revision updated can keep its earlier text and photos for up to an hour, if someone opened it just before the import reached it.
 - **The deploy runs it for you**: `.github/workflows/production.yaml` runs the import after the site has restarted. On later deploys it finds everything already imported and takes a second or two. If it fails, the deploy still succeeds and the log says to run the command on the server.
 - The site never reads `data/import/` when it serves a page. Once a bundle has been imported on the live server, its folder can be deleted from the repository.
 
-The bundles in the repository (476 listings, 1,144 photo files, about 128 MB):
+The bundles in the repository (569 listings, 1,337 photo files, about 153 MB):
 
 | Bundle | Listings | Notes |
 | --- | --- | --- |
-| `commercial` | 41, all for sale in Noida | 5 have no photo yet (H-006, T-3063, T-3065, T-3070, T-3071) |
+| `commercial` (revision 2) | 134: 41 for sale, 93 for rent or lease | Revision 2 added the rent and lease listings and gave all 134 a description, amenities and full-size photos. 15 rent listings have no photo yet. H-037 and H-038 are added as hidden drafts: their size or rent in the source cannot be right |
 | `industrial` | 272: 158 for sale, 114 for rent or lease | 3 have no photo (H-101, H-102, H-105) |
 | `warehouse` | 37: 7 for sale, 30 for rent or lease | |
 | `preleased` | 126, for sale with a tenant in place | 1 has no photo (T-3086) |
@@ -141,8 +142,11 @@ The bundles in the repository (476 listings, 1,144 photo files, about 128 MB):
 What the import does not do, on purpose:
 
 - It sets **no verification date** and no possession status: neither was in the source. Set them in the admin as each property is checked.
-- It does not publish 22 photos that carry another company's logo or a stock-photo site's watermark. Each one is named, with the reason, under `photosHeldBack` in the bundle's `listings.json`.
+- It does not publish 55 photos. 52 carry another company's logo or another website's watermark. The 3 photos of H-099 do not show that property: the cover looks computer-generated and the other two are the furnished office of H-092. Each one is named, with the reason, under `photosHeldBack` in the bundle's `listings.json`.
 - Sizes are kept in the unit they were given in: sq m as the plot area, sq ft as the built-up area. A rent quoted per sq ft is stored as that rate, not multiplied into a monthly total.
+- Where the source contradicts itself on the rent, the listing shows "Rent on request" (H-099, H-100, P-001 in `commercial`) until the figure is confirmed and entered in the admin.
+- Descriptions are the source's own text with its links, its notes to its own editors and the passages about the source firm taken out. They are stored as plain text in the form the admin's description box takes: an empty line between paragraphs, `## ` in front of a sub-heading, `- ` in front of a list item (`lib/listing-text.js`).
+- Plot numbers that the source printed in two descriptions (V-228, V-229) are kept in the listing's full address, which only the team sees, and are left out of the public text.
 
 ## Deploy on a VPS
 

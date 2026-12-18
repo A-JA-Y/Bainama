@@ -369,7 +369,7 @@ export default function ListingEditor({ listing, areas }) {
 
       <Section title="Photos and description">
         <ImageList label="Photos" hint="The first photo is the cover image. A listing can go live without photos and shows 'Photos on request'. Uploads go to your image storage (Amazon S3 when it is set up)." captionLabel="What the photo shows" items={form.photos} onChange={set("photos")} />
-        <Area label="Description (optional)" hint="Separate paragraphs with an empty line." rows={6} {...bind("description")} />
+        <Area label="Description (optional)" hint="Separate paragraphs with an empty line. Start a line with ## for a sub-heading, or with - for a list item." rows={8} {...bind("description")} />
         <Text label="Video link (YouTube, optional)" wide placeholder="https://www.youtube.com/watch?v=…" {...bind("video")} />
         {show.brochure ? <ImageInput label="Brochure (PDF, optional)" accept="application/pdf" {...bind("brochure")} /> : null}
       </Section>

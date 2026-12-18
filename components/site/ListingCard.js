@@ -7,7 +7,7 @@ import { dealLabel, listingHasPrice, listingLocation, listingPath, listingPrice,
 
 /**
  * A listing as a card: photo with the segment and the deal on it, title, price,
- * then area, type and location. A preleased property also shows the rent it earns.
+ * then area, type and location. A preleased property also shows its rental income.
  * The whole card opens the listing.
  */
 export default function ListingCard({ listing, headingLevel = 3, sizes = "(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 400px" }) {
@@ -49,7 +49,7 @@ export default function ListingCard({ listing, headingLevel = 3, sizes = "(max-w
         <dl className="fact-list">
           {preleased && listing.tenantRentMonthly ? (
             <div>
-              <dt>Rent earned</dt>
+              <dt>Rental income</dt>
               <dd>
                 {formatInr(listing.tenantRentMonthly)} / month{rentalYield ? ` (${rentalYield}% a year)` : ""}
               </dd>

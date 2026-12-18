@@ -1,6 +1,7 @@
 {
   "name": "Warehouses for sale and for rent or lease",
-  "note": "Imported once into the database by `npm run import:listings`. After that the listings are edited in the admin, not here.",
+  "revision": 2,
+  "note": "Imported into the database by `npm run import:listings`. Revision 2 gives the listings of the first import a description, amenities and the details the source states (covered area, height, power, loading docks, road width). After that the listings are edited in the admin, not here.",
   "defaults": {
     "status": "live",
     "dateVerified": "",
@@ -17,7 +18,19 @@
       "area": "sector-80-noida",
       "plotArea": 5100,
       "plotAreaUnit": "sqm",
+      "coveredArea": 60000,
+      "coveredAreaUnit": "sqft",
       "price": 484500000,
+      "priceNegotiable": true,
+      "roadWidthM": 30,
+      "floorHeightM": 15.2,
+      "amenities": [
+        "200 kVA transformer",
+        "250 kVA generator",
+        "1 passenger lift",
+        "2 cranes rated up to 60 tons"
+      ],
+      "description": "Industrial warehouse available for sale in Sector 80, Noida, spread across a 5,100 Sq. Mtr. plot. It offers 20,000 Sq. Ft. RCC built-up area and 40,000 Sq. Ft. shed space with 50-ft height. The functional property includes a 200 KVA transformer, 250 KVA generator, passenger lift, and two cranes rated up to 60 tons.\n\n## Property Highlights\n\n- Location: Sector 80, Noida\n- Property Type: Industrial Warehouse\n- Plot Size: 5,100 Sq. Mtr.\n- RCC Built-Up Area: 20,000 Sq. Ft.\n- Shed Built-Up Area: 40,000 Sq. Ft.\n- Total Built-Up Area: 60,000 Sq. Ft.\n- Configuration: RCC + Shed\n- Shed Height: 50 Feet\n- Main Road Width: 30 Meters\n- Lease Status: One-Time Lease Rent Paid (OTLRP)\n- Completion Status: Completed & Functional\n- Transformer: 200 KVA\n- Generator: 250 KVA\n- Passenger Lift: 1\n- Cranes: 2, rated up to 60 tons\n- Demand Price: ₹48.45 Crore (Negotiable)\n\n## Location Advantages\n\n- Located in Sector 80, an established industrial area of Noida.\n- Main road access from a 30-meter-wide road.\n- Connectivity to nearby industrial and commercial sectors.\n- Road links towards major Noida business hubs and surrounding areas.\n- Suitable for warehousing, industrial operations, and heavy-duty business requirements, subject to permitted use.\n\n## Investment Potential\n\nThe total RCC and shed built-up area of this industrial warehouse in Sector 80 is 60,000 square feet on a 5,100-square-meter plot. Specialized storage and industrial operations may benefit from the 50-foot shed height, 200 KVA transformer, 250 KVA generator, and two heavy-duty cranes. Before making a purchase, buyers should confirm approvals, equipment specs, and permitted use.",
       "photos": [
         "y-137-01.webp",
         "y-137-02.webp",
@@ -35,6 +48,7 @@
       "coveredArea": 80000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 50,
+      "description": "1000 KVA. That is the number that defines this listing. 80,000 sq. ft. of covered industrial space in Noida Phase 2 at ₹50 per sq. ft., indicative of a monthly rent of approximately ₹40 lakh. Most industrial properties at this size offer 100 to 300 KVA, which limits what can actually run at full capacity. At 1000 KVA, heavy manufacturing equipment, multiple production lines, large HVAC systems, automated machinery, and power-intensive industrial processes can all operate simultaneously without constraint. For businesses that have been held back by power limitations in previous facilities, this property removes that ceiling entirely.\n\n## Property Details\n\n- Rental Demand: ₹50 Per Sq. Ft.\n- Indicative Monthly Rent: Approx. ₹40 Lakh\n- Location: Noida Phase 2\n- Property Type: Industrial Warehouse / Industrial Building\n- Covered Area: 80,000 Sq. Ft.\n- Power Capacity: 1000 KVA (as stated, verify sanctioned load)\n- Availability: For Lease\n\n## Location Advantages\n\n- NSEZ (Noida Special Economic Zone) – Within the Phase 2 industrial belt\n- Hosiery Complex – Located in the surrounding industrial area\n- NSEZ Metro Station – Aqua Line access serving the Phase 2 industrial zone\n- Noida Sector 83 Metro Station – Additional metro access for the nearby industrial belt\n- Dadri Main Road – Key local road connection serving the area\n\n## Why This Property Works\n\n80,000 sq. ft. and 1000 KVA together in Noida Phase 2 that combination is genuinely rare. Large-format industrial space with serious power infrastructure in an established industrial belt that already has NSEZ, the Hosiery Complex, and the Aqua Line metro all in the surrounding ecosystem. NSEZ proximity is specifically relevant for export-orientated manufacturing businesses. Two metro stations serve the Phase 2 zone, which keeps workforce commuting practical for large teams across shifts.\n\n## Suitable For\n\nPower-intensive manufacturing units, engineering businesses, large-scale warehousing and storage, distribution operations, export-oriented industries, and any business where electrical capacity has been a limiting factor in evaluating other industrial properties.",
       "photos": [
         "v-310-01.webp",
         "v-310-02.webp",
@@ -50,11 +64,13 @@
       "locality": "Ecotech 1 Extension 1",
       "plotArea": 4000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 80000,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 35,
+      "description": "An industrial warehouse/factory for Lease in Ecotech 1 Extension 1, Greater Noida, situated on a substantial 4,000 Sq. Mtr. plot with approximately 80,000 Sq. Ft. of total covered area. The location offers a substantial industrial footprint for businesses seeking space for manufacturing, warehousing, storage, distribution, or other industrial operations, subject to applicable land-use rights and building permissions.\n\nThe property's large covered surface and location within Greater Noida's industrial belt may make it suitable for businesses looking to consolidate their operational, storage, or manufacturing needs at one location.\n\n## Property Highlights\n\n- Location: Ecotech 1 Extension 1, Greater Noida\n- Availability: For Lease\n- Property Type: Industrial Warehouse / Factory\n- Plot Area: 4,000 Sq. Mtr.\n- Total Covered Area: 80,000 Sq. Ft.\n- Rental Demand: ₹35 per Sq. Ft.\n- Indicative Monthly Rent: ₹28 Lakh, assuming the rate applies to the full covered area\n- Potential Uses: Warehousing, manufacturing, storage, and distribution, subject to permitted use\n\n## Location Advantages\n\n- Ecotech 1 Extension 1 Industrial Area – Located within the industrial locality\n- Dadri–Kasna Road – Access to the surrounding industrial network\n- Surajpur Industrial Area – Around 10–15 minutes\n- Pari Chowk – Around 10–15 minutes\n- Pari Chowk Metro Station – Around 10–15 minutes\n- Delta 1 Metro Station – Around 15–20 minutes\n- Yamuna Expressway – Around 15 minutes\n- Eastern Peripheral Expressway – Around 15–20 minutes\n- Noida–Greater Noida Expressway – Around 15–20 minutes\n- India Expo Centre & Mart – Around 15–20 minutes\n- Jewar / Noida International Airport – Around 35–40 minutes\n\n## Why This Property Is Ideal for Your Business\n\nThe 80,000 square foot covered area may be appropriate for companies that require a large working footprint for production, bulk storage, inventory management, or distribution. The 4,000 square meter site offers the scope for large industrial uses, and the location gives access to regional road corridors and Greater Noida's industrial network.\n\nThe property may be viewed by distributors, manufacturers, logistics firms, and businesses looking to establish or expand their industrial presence. Prospective tenants should verify the power availability, loading facilities, internal layout, fire safety measures, and allowed use against their operational requirements prior to signing the lease.",
       "photos": [
         "v-309-01.webp",
-        "v-309-02.webp",
-        "v-309-01.webp"
+        "v-309-02.webp"
       ]
     },
     {
@@ -66,7 +82,10 @@
       "locality": "Ecotech 11",
       "plotArea": 1000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 8500,
+      "coveredAreaUnit": "sqft",
       "price": 80000000,
+      "description": "An industrial warehouse for sale in Ecotech 11, Greater Noida, situated on a 1,000 Sq. Mtr. plot with approximately 8,500 Sq. Ft. of warehouse area. The property’s construction is complete, making it an option for buyers looking for an industrial warehouse asset in Greater Noida.\n\nLocated within the Ecotech industrial belt, the property may be suitable for warehouse operations, storage, inventory management or other industrial uses, subject to applicable approvals and the buyer’s operational requirements.\n\n## Property Highlights\n\n- Location: Ecotech 11, Greater Noida\n- Availability: For Sale\n- Property Type: Industrial Warehouse\n- Plot Area: 1,000 Sq. Mtr.\n- Warehouse Area: 8,500 Sq. Ft.\n- Construction Status: Completed\n- Sale Demand: ₹8 Crore\n\n## Location Advantages\n\n- Ecotech 11 Industrial Area – Within the industrial locality\n- Kasna Industrial Area – Access to the surrounding manufacturing cluster\n- Surajpur Industrial Area – Nearby industrial and business activity\n- Eastern Peripheral Expressway – Connectivity to regional road routes\n- Yamuna Expressway – Access through connecting roads\n- Dadri Logistics Corridor – Regional freight and logistics connectivity\n- Greater Noida Industrial Belt – Access to supporting industrial businesses and services\n\n## Investment Potential in this Property\n\nWith a 1,000 Sq. Mtr. plot, 8,500 Sq. Ft. warehouse area, and completed construction, this property offers buyers an opportunity to assess an industrial asset for personal business use or potential future leasing.\n\nAt an asking price of ₹8 Crore, buyers should review the ownership documents, approved building plans, land-use permissions, completion-related documents and applicable transfer conditions before proceeding. Rental income and occupancy details have not been provided, so a rental yield or ROI cannot be calculated reliably.",
       "photos": [
         "v-308-01.webp",
         "v-308-02.webp",
@@ -82,7 +101,11 @@
       "locality": "Ecotech 11",
       "plotArea": 2000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 14500,
+      "coveredAreaUnit": "sqft",
       "price": 145000000,
+      "floorHeightM": 12.8,
+      "description": "An industrial warehouse for sale in Ecotech 11, Greater Noida, situated on a 2,000 Sq. Mtr. plot with approximately 14,500 Sq. Ft. of covered area. The warehouse features an impressive 42-foot height, offering vertical space that may be suitable for high-volume storage, inventory management, and various industrial or logistics requirements.\n\nLocated within Greater Noida’s industrial belt, this property may appeal to businesses seeking a warehouse for their own operations or buyers evaluating an industrial real estate asset. The asking price is ₹14.5 Crore.\n\n## Property Highlights\n\n- Location: Ecotech 11, Greater Noida\n- Availability: For Sale\n- Property Type: Industrial Warehouse\n- Plot Area: 2,000 Sq. Mtr.\n- Covered Area: 14,500 Sq. Ft.\n- Warehouse Height: 42 Ft.\n- Sale Demand: ₹14.5 Crore\n\n## Location Advantages\n\n- Ecotech 11 Industrial Area – Located within the industrial locality\n- Eastern Peripheral Expressway – Convenient access to regional road routes\n- Yamuna Expressway – Connectivity through the surrounding road network\n- Kasna Industrial Area – Access to a wider industrial and manufacturing cluster\n- Dadri Freight and Logistics Corridor – Regional freight connectivity\n- Greater Noida Industrial Belt – Access to nearby industrial businesses and supporting services\n\n## Investment Potential in this Property\n\nWith a 2,000 Sq. Mtr. plot, 14,500 Sq. Ft. covered area and 42-foot warehouse height, this property offers buyers an opportunity to evaluate a warehouse asset in Greater Noida’s industrial market. The additional vertical clearance may be useful for certain storage systems and operational layouts, depending on the building specifications and intended use.\n\nAt an asking price of ₹14.5 Crore, prospective buyers should assess the property’s ownership and transfer conditions, applicable approvals, building specifications, power availability, and suitability for their intended operations. Rental income and occupancy details have not been provided, so a rental yield or ROI cannot be calculated reliably.",
       "photos": [
         "v-307-01.webp",
         "v-307-02.webp",
@@ -99,7 +122,12 @@
       "area": "sector-80-noida",
       "plotArea": 974,
       "plotAreaUnit": "sqm",
+      "coveredArea": 6000,
+      "coveredAreaUnit": "sqft",
       "rentMonthly": 270000,
+      "roadWidthM": 18,
+      "floorHeightM": 7.6,
+      "description": "This 6,000-square-foot industrial warehouse is available for rent in Sector 80, Noida, on 974 square meters of land. Its 25-foot height, 18 KW of electricity, and access from an 18-meter-wide road make it suitable for evaluating storage, warehousing, and light industrial operations.\n\n## Property Highlights\n\n- Property Type: Industrial Warehouse\n- Availability: For Rent\n- Location: Sector 80, Noida, Uttar Pradesh\n- Plot Area: 974 sq m (approximately 10,484 sq ft)\n- Warehouse Area: 6,000 sq ft\n- Clear Height: 25 ft\n- Road Width: 18 metres\n- Electricity Load: 18 KW\n- Rental Demand: ₹2,70,000\n- Property Structure: Industrial warehouse/shed\n- Location Advantage: Situated in Noida's industrial landscape\n- Potential Uses: Storage, inventory management, distribution and suitable light industrial activities, subject to permissions and power requirements\n\n## Location Advantages\n\n- Located within Noida’s industrial and commercial belt.\n- Connectivity to other industrial sectors of Noida.\n- Road connectivity towards Noida–Greater Noida Expressway.\n- Access to Noida’s wider commercial and business districts.\n- Connectivity to Greater Noida’s industrial areas.\n- Access to the Delhi–NCR business network.\n- Availability of supporting industrial and commercial services in the surrounding region.\n- Suitable location for businesses operating across Noida and Greater Noida.\n\n## Investment Potential\n\nThis warehouse's 6,000 square feet of size, 25 feet of height, and 18-meter-wide road are all useful aspects for tenants to consider. The industrial environment of Sector 80 can be ideal for companies that support Noida's production and distribution network. The quoted rent, access, power requirements, permitted use, and local market demand will all affect the rental value and long-term suitability.",
       "photos": [
         "t-001-01.webp",
         "t-001-02.webp",
@@ -115,7 +143,10 @@
       "locality": "Ecotech 11",
       "plotArea": 2000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 10000,
+      "coveredAreaUnit": "sqft",
       "price": 130000000,
+      "description": "An industrial warehouse for sale in Ecotech 11, Greater Noida, situated on a 2,000 Sq. Mtr. plot with approximately 10,000 Sq. Ft. of shed area. Located within an established industrial locality, this property may suit businesses seeking warehouse space or buyers looking for an industrial asset for their operational requirements.\n\nThe property’s lease rent is up to date, as provided in the property details. This is an important point for prospective buyers to review while evaluating the property’s lease status and associated documentation. The asking price is ₹13 Crore.\n\n## Property Highlights\n\n- Location: Ecotech 11, Greater Noida\n- Availability: For Sale\n- Property Type: Industrial Warehouse\n- Plot Area: 2,000 Sq. Mtr.\n- Shed Area: 10,000 Sq. Ft.\n- Lease Rent Status: Up to date\n- Sale Demand: ₹13 Crore\n\n## Location Advantages\n\n- Ecotech 11 Industrial Area – Within the industrial locality\n- Ajaibpur Railway Station – Accessible from the surrounding industrial belt\n- Eastern Peripheral Expressway – Regional road connectivity\n- Noida–Greater Noida Expressway – Connectivity towards Noida and Greater Noida\n- Yamuna Expressway – Access through connecting roads\n- Surajpur–Kasna Industrial Belt – Nearby industrial and business activity\n- Dadri Logistics Corridor – Access towards regional freight and logistics infrastructure\n- Pari Chowk – A key commercial and transport junction in Greater Noida\n\n## Investment Potential in this Property\n\nWith a 2,000 Sq. Mtr. plot, approximately 10,000 Sq. Ft. of shed area and a sale demand of ₹13 Crore, this property may be worth evaluating for industrial use or long-term asset ownership. The current lease rent is a good starting point for due diligence, but rental revenue, lease terms, and occupancy information should all be checked before projecting returns.\n\nProspective buyers should examine the title and ownership records, appropriate industrial-use approvals, lease or authority dues, building documentation, and any transfer conditions. Because current rental income has not been provided, a rental yield or ROI cannot be estimated accurately.",
       "photos": [
         "v-306-01.webp",
         "v-306-02.webp",
@@ -132,6 +163,7 @@
       "coveredArea": 75000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 30,
+      "description": "A warehouse for lease in Site 5, Greater Noida, offering approximately 75,000 Sq. Ft. of warehouse space with a combination of RCC construction and tin-shed structure. The property may suit businesses looking for large-format storage, inventory management, distribution, or logistics space within Greater Noida’s established industrial belt.\n\nThe combination of RCC and tin-shed construction offers flexibility for businesses with varied space requirements. Its location in the Site 5 industrial area makes it worth considering for warehousing, supply chain operations, wholesale storage, and other suitable industrial uses, subject to the property’s specifications and applicable permissions.\n\n## Property Highlights\n\n- Location: Site 5, Greater Noida\n- Availability: For Lease\n- Property Type: Industrial Warehouse\n- Total Area: 75,000 Sq. Ft.\n- Construction Type: RCC + Tin Shed\n- Rental Demand: ₹30 per Sq. Ft.\n- Indicative Monthly Rent: ₹22,50,000\n- Suitable Use: Warehousing, storage, distribution, and logistics, subject to permitted use\n\n## Location Advantages\n\n- Site 5 Industrial Area, Kasna – Within the established industrial locality\n- Surajpur–Kasna Road – Access to the surrounding industrial and manufacturing belt\n- Pari Chowk – Around 15–20 minutes\n- Pari Chowk Metro Station – Around 15–20 minutes\n- Surajpur Industrial Area – Convenient access to nearby industrial units\n- Noida–Greater Noida Expressway – Regional connectivity towards Noida\n- Yamuna Expressway – Connectivity towards the Yamuna Expressway corridor\n- Eastern Peripheral Expressway – Access to wider NCR freight routes\n- Dadri Multimodal Logistics Hub – Regional freight and logistics connectivity\n\n## Why This Warehouse Is Ideal for Your Business\n\nWith 75,000 Sq. Ft. of space and RCC plus tin-shed construction, this property may be suitable for businesses needing substantial storage capacity or a base for regional distribution. Depending on the building's design, accessibility, clear height, flooring capacity, and allowed usage, possible uses include supply chain activities, wholesale product storage, e-commerce inventories, and third-party logistics.\n\nAccess to the manufacturing environment and connected road networks of Greater Noida is provided by the industrial setting. Before completing the lease, prospective tenants should confirm loading facilities, truck mobility, electricity availability, fire safety measures, and the precise chargeable area.",
       "photos": [
         "v-303-01.webp",
         "v-303-02.webp",
@@ -149,6 +181,8 @@
       "coveredArea": 16000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 35,
+      "floorHeightM": 5.5,
+      "description": "16,000 sq. ft., 18-foot clear height, ₹35 per sq. ft. in Ecotech 3, Greater Noida. Practical warehouse space in an established industrial zone with strong surrounding infrastructure Dadri ICD nearby for freight connectivity, NSEZ Metro for workforce commuting, Surajpur-Kasna Road for regional industrial access and three major expressways within reach. Distributors, wholesalers, e-commerce businesses and 3PL operators looking for organised storage, inventory handling and dispatch operations in Greater Noida’s active Ecotech industrial belt.\n\n## Property Details\n\n- Rental Demand: ₹35 Per Sq. Ft.\n- Indicative Monthly Rent: ₹5.60 Lakh\n- Indicative Annual Rent: ₹67.20 Lakh\n- Location: Ecotech 3, Greater Noida\n- Property Type: Industrial Warehouse\n- Covered Area: 16,000 Sq. Ft.\n- Warehouse Height: 18 Ft.\n- Availability: For Lease\n\n## Location Advantages\n\n- Ecotech 3 Industrial Area – Within the established industrial locality\n- Udyog Kendra 2 – Nearby industrial and manufacturing cluster\n- Toy City Complex – Industrial and business destination nearby\n- Surajpur-Kasna Road – Regional industrial road connectivity\n- Noida-Greater Noida Expressway – Connectivity towards Noida and Greater Noida\n- Eastern Peripheral Expressway – Access to wider NCR road corridors\n- Yamuna Expressway – Regional connectivity towards the Yamuna corridor\n- NSEZ Metro Station – Metro access for employee commuting\n- Dadri Inland Container Depot (ICD) – Freight and logistics connectivity\n\n## Why This Works\n\n18-foot clear height is workable for standard pallet racking, organized inventory storage, and typical warehousing operations not high-bay territory but adequate for most distribution and 3PL requirements. 16,000 sq. ft. is a practical size for a focused single-occupier operation without the overhead of managing a larger facility.\n\nThe location combination is what makes Ecotech 3 specifically useful Dadri ICD nearby for container freight, NSEZ Metro for team commuting, Surajpur-Kasna Road connecting to Greater Noida’s industrial clusters, and three expressways accessible for regional distribution. That surrounding infrastructure serves distributors, wholesalers, and logistics operators who depend on efficient freight movement across NCR and beyond.\n\n## Suitable For\n\nDistributors, wholesalers, e-commerce businesses, third-party logistics operators, and businesses needing organized storage, inventory handling, and dispatch space in Ecotech 3, Greater Noida’s established industrial zone.",
       "photos": [
         "v-302-01.webp",
         "v-302-02.webp",
@@ -164,7 +198,15 @@
       "locality": "Dhoom Manikpur",
       "plotArea": 2200,
       "plotAreaUnit": "sqm",
+      "coveredArea": 23000,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 25,
+      "floorHeightM": 6.7,
+      "loadingDock": "2 docks, 1 ramp",
+      "amenities": [
+        "Provisional fire NOC"
+      ],
+      "description": "A warehouse for lease in Dhoom Manikpur, Dadri. With a warehouse height of approximately 22 feet, the property may suit storage, inventory management, distribution and logistics operations, subject to the tenant’s operational requirements.\n\nThe facility includes 2 loading docks and 1 ramp to support goods movement and loading/unloading activities. The property has a building plan approved by the Jila Panchayat and a Change of Land Use (CLU) approval. Tenants should confirm the relevant fire-safety conditions and documents prior to occupation; a provisional Fire NOC is also available, as indicated by the property details.\n\n## Property Highlights\n\n- Location: Dhoom Manikpur, Dadri\n- Availability: For Lease\n- Property Type: Warehouse\n- Area: 2,200 Sq. mtr. (as provided; please verify)\n- Covered Area: 23,000 Sq. Ft.\n- Warehouse Height: 22 Ft.\n- Loading Docks: 2\n- Ramp: 1\n- Land Use: CLU Approved\n- Building Plan: Jila Panchayat Naksha Pass\n- Fire Approval: Provisional Fire NOC\n- Rental Demand: ₹25 per Sq. Ft.\n\n## Location Advantages\n\n- NH-91 (GT Road) – Convenient access to the Dadri road corridor\n- Eastern Peripheral Expressway – Around 10 minutes\n- Dadri Railway Junction – Around 10 minutes\n- Dadri Inland Container Depot (ICD) – Around 10–15 minutes\n- Boraki Multimodal Logistics Hub – Around 15 minutes\n- Noida–Greater Noida Expressway – Around 20 minutes\n- Yamuna Expressway – Accessible through connecting roads\n- Jewar / Noida International Airport – Travel time depends on the route and traffic\n\n## Why This Warehouse Is Ideal for Your Business\n\nBusinesses needing organized storage and inventory management may find the 22-foot height and covered area helpful. Distribution, wholesale storage, e-commerce fulfillment, and third-party logistics operations may be supported by the specialized locations for goods movement provided by two loading docks and a ramp.\n\nFor potential renters, the building plan approved by the Jila Panchayat and the stated CLU permission are crucial pieces of documents. Tenants should verify the Fire NOC's validity, outstanding conditions, and suitability for their intended warehouse use prior to signing the lease because it is provisional.",
       "photos": [
         "v-301-01.webp",
         "v-301-02.webp",
@@ -180,7 +222,10 @@
       "locality": "Ecotech 1 Extension",
       "plotArea": 4000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 45000,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 30,
+      "description": "An industrial warehouse for lease in Ecotech 1 Extension, Greater Noida, situated on a substantial 4,000 Sq. Mtr. plot with approximately 45,000 Sq. Ft. of covered area. Located within an established industrial and warehousing belt, the property offers space for storage, inventory management, distribution and other suitable industrial operations.\n\nWith a rental demand of ₹30 per Sq. Ft., this warehouse presents an option for businesses looking to establish or expand their storage and logistics operations in Greater Noida. The property's large plot and covered area make it worth considering for companies that require dedicated warehouse space within an industrial locality.\n\n## Property Highlights\n\n- Location: Ecotech 1 Extension, Greater Noida\n- Property Type: Industrial Warehouse\n- Availability: For Lease\n- Plot Area: 4,000 Sq. Mtr.\n- Covered Area: Approx. 45,000 Sq. Ft.\n- Rental Demand: ₹30 per Sq. Ft.\n- Indicative Monthly Rent: ₹13.50 Lakh, assuming the rate applies to the full 45,000 Sq. Ft. covered area\n\n## Location Advantages\n\n- Ecotech 1 Extension Industrial Area – Within the locality\n- Dadri–Kasna Road – Convenient road access\n- Surajpur Industrial Area – Around 10–15 minutes\n- Pari Chowk – Around 10–15 minutes\n- Yamuna Expressway – Around 15 minutes\n- Eastern Peripheral Expressway – Around 15–20 minutes\n- Noida–Greater Noida Expressway – Around 15–20 minutes\n- Delta 1 Metro Station – Around 15–20 minutes\n- India Expo Centre & Mart – Around 15–20 minutes\n- Dedicated Freight Corridor logistics network – Regional freight connectivity\n\n## Why This Property Is Ideal for Your Business\n\nBusinesses who need a large quantity of space for distribution, inventory control, or storage may be able to use the about 45,000 square foot covered warehouse. Potential users include manufacturers, wholesalers, logistics companies, and companies that manage regional supply chains, depending on the layout and permitted use of the land.\n\nThe Ecotech industrial area is ideal for enterprises carrying goods between production units, distribution hubs, and NCR markets since it is close to major road corridors and surrounding industry clusters. Tenants should double-check the ultimate billable area, electrical availability, truck access, loading and unloading facilities, clear height, and fire safety measures before signing a lease.",
       "photos": [
         "v-298-01.webp",
         "v-298-02.webp",
@@ -196,7 +241,10 @@
       "locality": "Ecotech 1 Extension",
       "plotArea": 4000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 45000,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 30,
+      "description": "45,000 sq. ft. on a 4,000 sq. mtr. plot in Ecotech 1 Extension, Greater Noida, ₹30 per sq. ft. per month. Good-sized warehouse in an established Ecotech industrial location with the Yamuna Expressway and Eastern Peripheral Expressway both accessible for regional freight movement. Storage, inventory management and distribution operations are looking for substantial covered space in Greater Noida’s industrial belt.\n\n## Property Details\n\n- Asking Rent: ₹30 Per Sq. Ft.\n- Indicative Monthly Rent: Approx. ₹13.50 Lakh\n- Location: Ecotech 1 Extension, Greater Noida\n- Property Type: Warehouse\n- Plot Size: 4,000 Sq. Mtr.\n- Total Covered Area: Approx. 45,000 Sq. Ft.\n\n## Location Advantages\n\n- Ecotech 1 Extension — established industrial zone of Greater Noida\n- Yamuna Expressway — regional connectivity for goods movement\n- Eastern Peripheral Expressway — wider NCR freight connectivity\n- Greater Noida industrial and manufacturing areas — nearby\n- Greater Noida Metro — serves parts of the surrounding region\n- Road links towards Noida, Delhi, and other NCR business centers\n\n## Why This Works\n\nA 4,000 sq. mtr. plot with 45,000 sq. ft. covered the open yard surrounding the warehouse is practical for truck movement, loading staging and outdoor operations without eating into the covered area. Ecotech 1 Extension is part of Greater Noida’s established Ecotech industrial belt, not a new or emerging corridor, but an active industrial zone where surrounding infrastructure and business activity are already in place. Yamuna Expressway and Eastern Peripheral Expressway both accessible gives freight movement across NCR multi-directional flexibility that single-expressway locations cannot match.\n\n## Suitable For\n\nBulk storage and inventory management, distribution and logistics operations, manufacturing support storage, e-commerce fulfilment and businesses needing 45,000 sq. ft. of covered warehouse space in Ecotech 1 Extension, Greater Noida.",
       "photos": [
         "v-297-01.webp",
         "v-297-02.webp",
@@ -212,7 +260,10 @@
       "locality": "Ecotech 11",
       "plotArea": 3000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 45000,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 30,
+      "description": "In Ecotech 11, Greater Noida, a warehouse with about 45,000 square feet of covered space on 3,000 square metres of land is for rent. The property can be used for distribution, inventory control, and storage with a stated 30-foot-wide road.\n\n## Property Highlights\n\n- Location: Ecotech 11, Greater Noida\n- Property Type: Warehouse\n- Plot Size: 3,000 sq. m.\n- Total Covered Area: Approx. 45,000 sq. ft.\n- Asking Rent: ₹30 per sq. ft.\n- Indicative Monthly Rent: ₹13,50,000\n- Road Width: 30 ft\n- Special Features: Large covered area and road access\n\n## Location Advantages\n\n- Industrial Location: Situated in Ecotech 11, Greater Noida.\n- Road Access: A stated 30-foot-wide road provides access to the property.\n- Yamuna Expressway: Regional connectivity; exact distance to be confirmed.\n- Eastern Peripheral Expressway: Supports wider regional freight movement.\n- Industrial Hubs: Access to Greater Noida's industrial areas.\n- Metro Connectivity: Greater Noida Metro serves the wider region.\n- Delhi-NCR Access: Road connections towards Noida and Delhi.\n- Logistics Use: 45,000 sq. ft. of covered space for storage and distribution needs.\n\n## Investment Potential\n\nEcotech 11, an industrial complex in Greater Noida, can be a good option for companies looking for huge warehouse space. With a covered area of roughly 45,000 square feet, the facility offers space for distribution, inventory processing, and storage. Its industrial setting and road connectivity may attract business occupiers, but rental demand and long-term value will depend on market conditions and property fit.",
       "photos": [
         "v-296-01.webp",
         "v-296-02.webp",
@@ -228,7 +279,10 @@
       "locality": "Ecotech 16",
       "plotArea": 2100,
       "plotAreaUnit": "sqm",
+      "coveredArea": 16500,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 40,
+      "description": "A warehouse is available for rent in Ecotech 16, Greater Noida, with a 2,100 sq. m. plot and approximately 16,500 sq. ft. of covered area. It can be considered for storage, stock management, distribution, and other suitable business activities, subject to approved usage.\n\n## Property Highlights\n\n- Location: Ecotech 16, Greater Noida\n- Property Type: Warehouse\n- Plot Size: 2,100 sq. m.\n- Covered Area: Approx. 16,500 sq. ft.\n- Asking Rent: ₹40 per sq. ft.\n\n## Location Advantages\n\n- Industrial Location: Situated in Ecotech 16, Greater Noida.\n- Expressway Access: Connected to Greater Noida's wider road network.\n- Freight Movement: Regional roads support goods transportation.\n- Metro Connectivity: Greater Noida Metro network serves the surrounding region.\n- Industrial Neighbourhood: Access to nearby industrial and commercial areas.\n- Delhi-NCR Access: Road links connect Greater Noida with Noida and Delhi.\n- Business Use: Covered space for storing goods and managing inventory.\n\n## Investment Potential\n\nFor businesses looking for warehouse space in Greater Noida, this property offers approximately 16,500 sq. ft. of covered area on a 2,100 sq. m. plot. Its location in Ecotech 16 may suit companies handling inventory, storage, or distribution. The suitability of the property and its rental value will depend on access, building specifications, permitted use, and current market demand.",
       "photos": [
         "v-295-01.webp",
         "v-295-02.webp",
@@ -245,10 +299,16 @@
       "plotArea": 10000,
       "plotAreaUnit": "sqm",
       "rentPerSqft": 25,
+      "description": "80,000 sq. ft. shed plus 42,000 sq. ft. RCC on a 10,000 sq. mtr. plot in Ecotech 10, Greater Noida. ₹25 per sq. ft. That is the kind of combined space that large-scale logistics, warehousing, and manufacturing businesses specifically look for and rarely find available in a single facility. The shed area handles high-volume storage and distribution. The RCC section covers permanent operational functions, production, the office, and heavy equipment. Both on one large plot without splitting operations across multiple locations.\n\n## Property Details\n\n- Location: Ecotech 10, Greater Noida\n- Property Type: Warehouse\n- Plot Size: 10,000 Sq. Mtr.\n- RCC Area: Approx. 42,000 Sq. Ft.\n- Shed Area: Approx. 80,000 Sq. Ft.\n- Rental Demand: ₹25 Per Sq. Ft.\n\n## Location Advantages\n\n- Ecotech 10 — established industrial zone of Greater Noida\n- Yamuna Expressway — regional road connectivity\n- Eastern Peripheral Expressway — regional freight movement\n- Greater Noida Metro — metro connectivity across the wider region\n- Access to Greater Noida’s established industrial clusters\n- Road links towards Noida and Delhi NCR\n\n## Why This Works\n\n10,000 sq. mtr. plot is large, and on a plot this size, the open yard surrounding the built-up area is substantial. Truck queuing, container positioning, vehicle staging, outdoor storage, and loading operations all have room to run without the covered shed and RCC area absorbing that pressure. For logistics and distribution businesses running high daily vehicle throughput, the plot size matters as much as the covered space.\n\n## Who Should Look At This\n\nLarge-scale warehousing operators, logistics and distribution companies, manufacturing businesses needing combined RCC and shed space, e-commerce fulfillment centers managing high volumes, FMCG distributors and supply chain operations any business that genuinely needs this much space under one address in Greater Noida’s Ecotech industrial belt.",
       "photos": [
         "v-294-01.webp",
-        "v-294-02.webp",
-        "v-294-03.webp"
+        "v-294-02.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "v-294-03.jpg",
+          "reason": "a screen capture with another app's icon over the picture"
+        }
       ]
     },
     {
@@ -261,6 +321,7 @@
       "plotArea": 5000,
       "plotAreaUnit": "sqm",
       "rentPerSqft": 25,
+      "description": "Two types of space. One address. That is what makes this warehouse in Sector 151, Noida worth looking at carefully. 42,000 sq. ft. of RCC area plus 78,000 sq. ft. of shed and floor area across ground and first floors on a 5,000 sq. mtr. plot, Noida-Greater Noida Expressway at 0.5 to 2 km. ₹25 per sq. ft. The RCC section handles operations that need permanent structural integrity heavy equipment, production lines, and office functions. The shed area handles high-volume storage, logistics staging and distribution. Both are running together on one large plot without splitting operations across two locations.\n\n## Property Details\n\n- Location: Sector 151, Noida\n- Property Type: Warehouse\n- Plot Size: 5,000 Sq. Mtr.\n- RCC Area: Approx. 42,000 Sq. Ft.\n- Shed & Floor Area: Approx. 78,000 Sq. Ft.\n- Floors: Ground Floor & First Floor\n- Rental Demand: ₹25 Per Sq. Ft.\n\n## Location Advantages\n\n- Noida-Greater Noida Expressway – Approx. 0.5 to 2 km\n- Sector 148 Metro Station – Approx. 2 to 5 km\n- Yamuna Expressway – Approx. 5 to 8 km\n- Pari Chowk, Greater Noida – Approx. 6 to 10 km\n- Office and commercial hubs along the Expressway corridor\n- Road links to Greater Noida industrial areas\n- Delhi connectivity via Noida-Greater Noida Expressway and DND Flyway\n\n## Who Should Look At This\n\nLarge-scale logistics operators, distribution centres covering NCR, warehousing businesses managing high inventory volumes, manufacturing units needing combined RCC and shed space, e-commerce fulfilment operations and supply chain businesses – anyone needing substantial combined space with direct Expressway access in Sector 151, Noida.",
       "photos": [
         "v-293-01.webp",
         "v-293-02.webp",
@@ -276,7 +337,10 @@
       "locality": "Ecotech 6",
       "plotArea": 4000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 30000,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 25,
+      "description": "30,000 square feet on a 4,000 square meter site in Ecotech 6, Greater Noida G+1, with a partial second storey; RCC construction; monthly rent of ₹25 per square foot. A single-level shed lacks the operational flexibility that a multi-level RCC structure with a partial upper floor offers. The bottom floor is used for heavy operations, the first floor is used for lighter manufacturing or office purposes, and the partial second is used for storage or administrative tasks.\n\n## Property Details\n\n- Rental Demand: ₹25 Per Sq. Ft.\n- Indicative Monthly Rent: Approx. ₹7.50 Lakh\n- Location: Ecotech 6, Greater Noida\n- Property Type: Industrial Shed\n- Plot Size: 4,000 Sq. Mtr.\n- Total Covered Area: Approx. 30,000 Sq. Ft.\n- Structure: G+1 + Partial Second Floor, RCC\n- Power Supply: Normal Power Connection\n\n## Location Advantages\n\n- Pari Chowk Metro Station – Approx. 8 to 12 km\n- Pari Chowk, Greater Noida – Approx. 8 to 12 km\n- Yamuna Expressway – Approx. 5 to 8 km\n- Eastern Peripheral Expressway – Regional freight connectivity\n- Kasna Industrial Area – Nearby\n- Surajpur Industrial Area – Nearby\n- GIMS Hospital, Greater Noida – Serves the wider area\n- Road access towards Noida and Delhi NCR\n\n## Why This Works\n\nA 4,000 sq. mtr. plot with 30,000 sq. ft. across G+1 plus partial second RCC construction is a meaningful upgrade over standard tin shed facilities in this rental range. Permanent structure, better durability, more suitable for manufacturing and production environments where structural integrity matters for heavy equipment and industrial operations. The ground floor handles heavy production and loading, the first floor suits lighter manufacturing or warehousing, and the partial second gives additional storage or office space. An open yard on a 4,000 sq. mtr. plot provides room for trucks, containers, and outdoor operations alongside the building.\n\n## Suitable For\n\nManufacturing units, warehousing operators, storage and distribution businesses, and industrial operations need multi-level RCC-covered space in Ecotech 6, Greater Noida’s established industrial corridor.",
       "photos": [
         "v-292-01.webp",
         "v-292-02.webp",
@@ -292,7 +356,11 @@
       "locality": "Ecotech 11",
       "plotArea": 4000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 35000,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 25,
+      "roadWidthM": 30,
+      "description": "35,000 sq. ft. on a 4,000 sq. mtr. plot in Ecotech 11, Greater Noida, 30-metre-wide road, ₹25 per sq. ft. per month. Good size, wide road, established industrial zone. Industrial operations, warehousing, storage, and distribution businesses are looking for a well-accessed facility in Greater Noida’s Ecotech industrial belt at a competitive rental.\n\n## Property Details\n\n- Rent: ₹25 Per Sq. Ft. Per Month\n- Location: Ecotech 11, Greater Noida\n- Property Type: Warehouse\n- Plot Size: 4,000 Sq. Mtr.\n- Built-up Area: 35,000 Sq. Ft.\n- Road Width: 30 Metres\n- Availability: Monthly Rental\n\n## Location Advantages\n\n- Delta 1 Metro Station – Approx. 8 to 10 km\n- Yamuna Expressway – Approx. 5 to 8 km\n- Eastern Peripheral Expressway – Approx. 5 to 10 km\n- Pari Chowk, Greater Noida – Approx. 8 to 10 km\n- GIMS Hospital – Approx. 6 to 8 km\n- Delhi (South Delhi) – Approx. 35 to 45 km depending on route\n- Located within Ecotech 11 established industrial area\n\n## Why This Works\n\nFor industrial and warehousing companies that require truck movement, container staging, and outside loading space alongside the covered area, the 4,000 square meter plot with 35,000 square feet of covered open yard is significant. Heavy commercial vehicles can travel on a 30-meter-wide route with no access restrictions. Ecotech 11 is a functioning industrial zone in Greater Noida with a well-established surrounding environment. It is not a speculative corridor that is still developing but rather a functional industrial belt with road connectivity and freight infrastructure. Within 5 to 10 km, the Yamuna Motorway and the Eastern Peripheral Motorway provide feasible multidirectional connectivity for freight traffic throughout the NCR and beyond.\n\n## Suitable For\n\nIndustrial operations, warehousing and storage, logistics and distribution, manufacturing activities, and any business needing 35,000 sq. ft. of covered industrial space with wide road access in Ecotech 11, Greater Noida.",
       "photos": [
         "v-291-01.webp",
         "v-297-02.webp",
@@ -308,7 +376,11 @@
       "locality": "Ecotech 11",
       "plotArea": 4000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 22000,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 25,
+      "roadWidthM": 30,
+      "description": "22,000 sq. ft. warehouse on a 4,000 sq. mtr. plot in Ecotech 11, Greater Noida, on a 30-meter-wide road, ₹25 per sq. ft. Larger plots relative to the covered area mean significant open yard space surrounding the warehouse truck staging, container handling, loading area, and outdoor operations all have room to run without cramping the covered space. Ecotech 11 is an established industrial zone, wide road, competitive rental. Storage, inventory management, distribution, and logistics businesses are looking for a practical facility in Greater Noida’s industrial belt.\n\n## Property Details\n\n- Monthly Lease Rate: ₹25 Per Sq. Ft.\n- Location: Ecotech 11, Greater Noida\n- Property Type: Warehouse\n- Plot Area: 4,000 Sq. Mtr.\n- Built-up Area: 22,000 Sq. Ft.\n- Road Width: 30 Metres\n- Payment Frequency: Monthly\n\n## Location Advantages\n\n- Noida-Greater Noida Expressway – Approx. 10 to 15 minutes\n- Pari Chowk, Greater Noida – Approx. 10 to 15 minutes\n- Surajpur Industrial Area – Approx. 10 to 15 minutes\n- Kasna Industrial Area – Approx. 10 to 15 minutes\n- Yamuna Expressway – Approx. 15 to 20 minutes\n- Eastern Peripheral Expressway – Approx. 15 to 20 minutes\n- Jewar International Airport – Approx. 30 to 35 minutes\n- Good connectivity to Noida, Greater Noida, Dadri, Ghaziabad, and Delhi NCR\n\n## Why This Works\n\nFor storage and distribution companies, a 4,000 square meter site with 22,000 square feet covered that open-to-covered ratio is actually helpful. Truck queuing, outside storage, and vehicle maneuvering are managed by the yard area surrounding the shed without interfering with the operational covered area. Heavy vehicle access is made easy in both directions by a route that is 30 meters wide. For this size and location, ₹25 per square foot in Ecotech 11 on a 30-metre-wide road is competitive. Businesses can obtain a well-accessed facility in a well-established industrial corridor without having to pay a premium.\n\n## Suitable For\n\nGoods storage and inventory management, distribution and logistics operations, manufacturing support storage, e-commerce fulfillment, and businesses needing substantial open yard plus covered warehouse space in Ecotech 11, Greater Noida.",
       "photos": [
         "v-290-01.webp",
         "v-290-02.webp",
@@ -324,10 +396,12 @@
       "locality": "Sector 151",
       "plotArea": 5000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 130000,
+      "coveredAreaUnit": "sqft",
       "price": 650000000,
+      "description": "5,000 sq. mtr. plot, over 1,30,000 sq. ft. built-up area, RCC structure plus shed, individual transfer, lease paid one time, 55 to 75 KVA power load, ₹65 crore in Sector 151, Noida. Large-format industrial property with substantial built-up area combining permanent RCC construction and shed space on a single plot. Noida-Greater Noida Expressway connectivity, access to nearby industrial and commercial areas, road connectivity towards Greater Noida and major business hubs.\n\n## Property Highlights\n\n- Demand Price: ₹65 Crore\n- Location: Sector 151, Noida\n- Property Type: Industrial Building with Shed\n- Plot Size: 5,000 Sq. Mtr.\n- Built-Up Area: 1,30,000 Sq. Ft.\n- Structure: RCC + Shed\n- Transfer Type: Individual Transfer\n- Lease Rent: One-Time Lease Rent Paid\n- Power Load: 55 to 75 KVA\n\n## Location Advantages\n\n- Sector 151, Noida Expressway corridor location\n- Connectivity towards Noida-Greater Noida Expressway\n- Access to nearby industrial and commercial areas\n- Road connectivity towards Greater Noida and major business hubs\n- Suitable for industrial, storage, and business operations\n\n## Why This Property Works\n\n1,30,000 sq. ft. built-up area on 5,000 sq. mtr. in Sector 151; the combination of plot size and built-up area places this firmly in the large-format industrial category that serious occupiers and institutional buyers specifically look for. RCC structure plus shed gives operational flexibility: permanent multi-floor RCC for office, manufacturing and storage functions alongside dedicated shed space for heavy industrial or warehousing operations, all within one property boundary. Individual transfer and lease already paid keep the ownership process clean. 55 to 75 KVA power load covers standard industrial and operational requirements, with the range allowing some flexibility on load allocation.",
       "photos": [
         "y-132-01.webp",
-        "y-132-02.webp",
         "y-132-02.webp"
       ]
     },
@@ -340,7 +414,11 @@
       "locality": "Ecotech 11",
       "plotArea": 3000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 37500,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 30,
+      "roadWidthM": 30,
+      "description": "37,500 sq. ft. on a 3,000 sq. mtr. plot in Ecotech 11, Greater Noida, on a 30-meter-wide road, ₹30 per sq. ft. Good-sized warehouse in an established Greater Noida industrial zone, wide road for heavy vehicle access, competitive rental. Warehousing, inventory storage, distribution, and logistics businesses are looking for a practical facility in the Ecotech belt this covers the fundamentals without overcomplicating it.\n\n## Property Details\n\n- Monthly Lease Rate: ₹30 Per Sq. Ft.\n- Location: Ecotech 11, Greater Noida\n- Property Type: Warehouse\n- Plot Area: 3,000 Sq. Mtr.\n- Built-up Area: 37,500 Sq. Ft.\n- Road Width: 30 Metres\n- Payment Frequency: Monthly\n\n## Location Advantages\n\n- Noida-Greater Noida Expressway – Approx. 10 to 15 minutes\n- Pari Chowk, Greater Noida – Approx. 10 to 15 minutes\n- Surajpur Industrial Area – Approx. 10 to 15 minutes\n- Kasna Industrial Area – Approx. 10 to 15 minutes\n- Yamuna Expressway – Approx. 15 to 20 minutes\n- Eastern Peripheral Expressway – Approx. 15 to 20 minutes\n- Jewar International Airport – Approx. 30 to 35 minutes\n- Good connectivity to Noida, Greater Noida, Dadri, Ghaziabad, and Delhi NCR\n\n## Why This Works\n\nA 30-meter-wide road on a 3,000 sq. mtr. plot means trucks come in, load up, and leave without congestion or access headaches that matter more than people think for a warehousing facility running daily inbound and outbound cycles. 37,500 sq. ft. covered area with enough surrounding yard space for staging and outdoor operations. Ecotech 11 is not a new or speculative corridor it is an active industrial zone where businesses have been operating for years, which keeps occupier demand and surrounding infrastructure both in good shape.\n\n## Suitable For\n\nWarehousing and inventory storage, goods distribution, logistics and supply chain operations, e-commerce fulfillment, and any business needing substantial covered space with wide road access in Ecotech 11, Greater Noida.",
       "photos": [
         "v-289-01.webp",
         "v-289-02.webp",
@@ -354,9 +432,14 @@
       "deal": "rent",
       "city": "Greater Noida",
       "locality": "Ecotech 1 Extension",
+      "address": "Plot No. 33, Ecotech 1 Extension",
       "plotArea": 5000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 26000,
+      "coveredAreaUnit": "sqft",
       "rentMonthly": 780000,
+      "powerLoadKva": 300,
+      "description": "300 KVA. In a warehouse. That is the number that separates this property from the standard listings in Ecotech 1 Extension. 26,000 sq. ft. covered on a 5,000 sq. mtr. plot at ₹7.80 lakh per month. Most warehouses in this belt come with 50 to 100 KVA which is adequate for lighting, basic equipment and office loads. 300 KVA means cold storage systems, heavy automated equipment, large HVAC installations, manufacturing support machinery and power-intensive industrial operations can all run simultaneously without load constraints.\n\n## Property Details\n\n- Rent: ₹7.80 Lakh Per Month\n- Location: Ecotech 1 Extension, Greater Noida\n- Property Type: Warehouse\n- Plot Area: 5,000 Sq. Mtr.\n- Covered Area: Approx. 26,000 Sq. Ft.\n- Power Load: 300 KVA\n- Availability: For Rent\n\n## Why This Works\n\n5,000 sq. mtr. plot with 26,000 sq. ft. covered means the open yard surrounding the warehouse is substantial truck staging, container positioning, outdoor storage and vehicle movement all have room to function without cramping the covered operational area. For warehousing and industrial operations where yard space is as important as covered area, that ratio matters.\n\n300 KVA power sets this property apart from most Ecotech warehouses entirely. Businesses that have been held back by power limitations in previous facilities cold chain operators, automated warehouse setups, manufacturing-linked storage, heavy equipment operations should look at this specifically because of the power availability.\n\n## Location Advantages\n\n- Ecotech 1 Extension established Ecotech industrial belt\n- Convenient connectivity to Greater Noida and surrounding industrial areas\n- Suitable for warehousing, storage, and industrial operations\n- Good access for large vehicle and industrial traffic movement\n\n## Who Needs This\n\nCold storage operators, automated warehousing businesses, manufacturing-linked storage operations, FMCG companies running power-heavy distribution setups, e-commerce fulfillment with heavy equipment, and any industrial business where 300 KVA power load is a requirement rather than a bonus.",
       "photos": [
         "v-278-01.webp",
         "v-278-02.webp",
@@ -372,7 +455,11 @@
       "locality": "Ecotech 1 Extension 1",
       "plotArea": 15000,
       "plotAreaUnit": "sqm",
+      "coveredArea": 200000,
+      "coveredAreaUnit": "sqft",
       "rentPerSqft": 30,
+      "roadWidthM": 30,
+      "description": "A large warehouse available for rent in Ecotech 1 Extension 1, Greater Noida, offering approximately 2 lakh Sq. Ft. of space on 15,000 Sq. Mtr. plot. It sits on a 30 m road, the kind of scale and access large-scale warehousing, storage, and logistics operations actually need. Rent is ₹30/Sq. Ft.\n\n## Property Highlights\n\n- Location: Ecotech 1 Extension 1, Greater Noida\n- Property Type: Warehouse\n- Plot Area: 15,000 Sq. Mtr.\n- Covered Area: Approx. 2,00,000 Sq. Ft.\n- Road: 30 Mtr.\n- Rent: ₹30/Sq. Ft.\n- Availability: For Rent\n\n## Location Advantages\n\n- Sits in the established Ecotech industrial belt\n- Good connectivity toward Greater Noida and Noida\n- Easy access to major industrial and logistics corridors\n- Suited for large-scale warehousing and distribution operations\n\n## Business Potential\n\nAt 2 lakh Sq. Ft., this warehouse covers the kind of storage and operational capacity that larger businesses actually need. The 15,000 Sq. Mtr. plot and 30 m road access give it a practical setup for large-scale warehousing and logistics, without the constraints a smaller facility would run into.",
       "photos": [
         "v-277-01.webp",
         "v-277-02.webp",
@@ -382,7 +469,7 @@
     },
     {
       "ref": "Y-115",
-      "title": "Prime 3200 Sq.Mtr. Industrial Warehouse in Sector 140",
+      "title": "Prime 3200 Sq. Mtr. Industrial Warehouse in Sector 140",
       "type": "warehouse",
       "deal": "sale",
       "city": "Noida",
@@ -390,6 +477,8 @@
       "plotArea": 3200,
       "plotAreaUnit": "sqm",
       "price": 540000000,
+      "roadWidthM": 45,
+      "description": "Industrial plot available for sale in Sector 140, Noida, featuring a 3200 Sq. Mtr. plot with an industrial shed. The property has completion status, individual transfer, and access from a 45m-wide road, making it suitable for industrial and business operations.\n\n## Property Highlights\n\n- Location: Sector 140, Noida\n- Property Type: Industrial Plot with Shed\n- Plot Size: 3200 Sq. Mtr.\n- Configuration: Industrial Shed\n- Road Width: 45m\n- Status: Completed\n- Transfer Type: Individual Transfer\n- Demand: ₹54 Crore\n\n## Location Advantages\n\n- Established industrial location in Sector 140, Noida.\n- Large 3200 Sq. Mtr. plot suitable for industrial requirements.\n- 45m wide road provides convenient property access.\n- Easy connectivity to nearby industrial and commercial sectors.\n- Convenient access to major Noida road networks.\n- Good connectivity to surrounding business and industrial hubs.\n- Suitable for manufacturing, warehousing, storage, and logistics activities.\n- Convenient for movement of employees and goods.\n\n## Investment Potential\n\nSector 140 offers connectivity to surrounding industrial and commercial areas of Noida. This 3200 Sq. Mtr. industrial plot with an existing shed, completion status, individual transfer, and 45m road access provides substantial space for businesses requiring a large industrial property.",
       "photos": [
         "y-115-01.webp",
         "y-115-02.webp",
@@ -407,10 +496,20 @@
       "plotArea": 3000,
       "plotAreaUnit": "sqm",
       "price": 350000000,
+      "roadWidthM": 45,
+      "amenities": [
+        "Corner plot"
+      ],
+      "description": "An industrial warehouse is available for sale in Sector 80, Noida, featuring a 3000 Sq. Mtr. corner plot with a functional warehouse configuration. The property has completion status, one-time lease rent paid, individual transfer, a 55–75 KVA power load, and access from a 45 m-wide road.\n\n## Property Highlights\n\n- Location: Sector 80, Noida\n- Property Type: Industrial Warehouse\n- Plot Size: 3000 Sq. Mtr.\n- Property Position: Corner\n- Configuration: Functional Warehouse\n- Status: Completion\n- Lease Status: One-Time Lease Rent Paid\n- Transfer Type: Individual Transfer\n- Power Load: 55–75 KVA\n- Road Width: 45 m\n- Demand: ₹35 Crore\n\n## Location Advantages\n\n- Established industrial location in Sector 80, Noida.\n- Convenient connectivity to nearby industrial and commercial sectors.\n- Easy access to major Noida road networks.\n- Good connectivity towards Delhi and surrounding business areas.\n- Accessible to key industrial and business hubs.\n- A 45 m wide road provides convenient access for industrial and logistics movement.\n- Corner positioning provides access from adjoining road sides.\n- Suitable for warehousing, storage, manufacturing and industrial operations.\n\n## Investment Potential\n\nSector 80 is an established industrial location in Noida with connectivity to surrounding industrial and commercial areas. This 3000 Sq. Mtr. corner warehouse offers a functional setup, 45 m road access, individual transfer, one-time lease rent paid, and 55–75 KVA power, making it suitable for warehouse and industrial operations.",
       "photos": [
         "y-100-01.webp",
-        "y-100-02.webp",
-        "y-100-03.webp"
+        "y-100-02.webp"
+      ],
+      "photosHeldBack": [
+        {
+          "file": "y-100-03.jpg",
+          "reason": "carries the logo of another firm"
+        }
       ]
     },
     {
@@ -423,6 +522,7 @@
       "coveredArea": 16000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 40,
+      "description": "32 to 35 ft clear height. That is the number that matters in this listing. 16,000 sq. ft., ₹40 per sq. ft., Ecotech 16, Greater Noida. Standard warehouses in this belt typically offer 18 to 25 ft of workable space for ground-level storage but severely limiting for any business that depends on vertical space efficiency. At 32 to 35 ft this warehouse moves into a different operational category entirely, one that logistics companies, distributors, and high-volume storage operators specifically search for and rarely find available.\n\n## Property Highlights\n\n- Property Type: Warehouse\n- Location: Ecotech 16, Greater Noida\n- Area: 16,000 Sq. Ft.\n- Height: 32 to 35 Ft.\n- Rent: ₹40 Per Sq. Ft.\n- Availability: For Rent\n\n## Location Advantages\n\n- Located in Ecotech 16, an established industrial zone of Greater Noida\n- Convenient access to major industrial and logistics corridors\n- Good connectivity to Greater Noida, Noida, and Yamuna Expressway\n- Suitable for warehousing, storage, and logistics operations\n\n## Suitable For\n\nLogistics companies running high-bay storage operations, distributors managing large SKU volumes, manufacturers needing tall equipment clearance, e-commerce businesses requiring vertical fulfillment capacity, and any industrial operation where ceiling height has been the limiting factor in previous facilities.",
       "photos": [
         "v-245-01.webp",
         "v-245-02.webp",
@@ -440,6 +540,12 @@
       "coveredArea": 30000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 30,
+      "possession": "ready_to_move",
+      "loadingDock": "5 docks",
+      "amenities": [
+        "Heavy-duty trimix flooring"
+      ],
+      "description": "30,000 sq. ft. warehouse in Ecotech 11, Greater Noida Trimix flooring, 5 loading docks, ₹30 per sq. ft., ready for immediate occupation. Good size for logistics, e-commerce, FMCG, manufacturing and distribution operations that need a well-connected, dock-ready facility in Greater Noida's growing industrial zone without waiting for fit-out or compliance to be sorted.\n\n## Property Highlights\n\n- Property Type: Warehouse\n- Status: Available for Lease\n- Location: Ecotech 11, Greater Noida\n- Covered Area: 30,000 Sq. Ft.\n- Rental: ₹30 Per Sq. Ft.\n- Flooring: Heavy-Duty Trimix Flooring\n- Loading Docks: 5\n- Truck Accessibility: Smooth Entry & Exit for Heavy Vehicles\n- Possession: Ready for Immediate Occupation\n- Suitable For: Logistics, Warehousing, Manufacturing, FMCG, E-commerce & Distribution\n\n## Why This Warehouse Works\n\nFive loading docks in a 30,000 sq. ft. warehouse is a strong ratio multiple trucks can load and unload simultaneously without creating bay queues that eat into operational time. Trimix flooring handles forklifts, pallet racks and high-load storage without surface degradation that standard concrete develops under consistent industrial use. For logistics companies and FMCG distributors where dock availability and floor durability both affect daily throughput this facility is set up right. Ready to occupy immediately no construction delays, no pending compliance work.\n\n## Location Advantages\n\n- Prime location in Ecotech 11, Greater Noida\n- Good access to Noida-Greater Noida Expressway\n- Well connected to Yamuna Expressway\n- Easy connectivity to Eastern Peripheral Expressway and NH-91\n- Approx. 15 minutes from Pari Chowk\n- Approx. 30 minutes from Jewar International Airport\n- Good access to Noida, Greater Noida, Dadri, Ghaziabad and Delhi NCR\n\n## Why Ecotech 11 Works\n\nEcotech 11 is one of Greater Noida's more active industrial zones wide internal roads, solid infrastructure and expressway connectivity in multiple directions. Noida-Greater Noida Expressway, Yamuna Expressway, Eastern Peripheral Expressway and NH-91 all accessible, which gives logistics and distribution businesses the flexibility to cover NCR without routing through congested corridors. Jewar International Airport at 30 minutes is increasingly relevant for export-linked and time-sensitive operations. Pari Chowk at 15 minutes keeps Greater Noida's commercial and industrial core within easy reach.\n\n## Who Should Look At This\n\nLogistics companies, e-commerce businesses managing regional fulfilment, FMCG distributors, manufacturing units needing covered storage, distribution centres covering NCR any operation that needs 30,000 sq. ft. of dock-ready, Trimix-floored warehouse space in Ecotech 11 at ₹30 per sq. ft. with immediate possession.",
       "photos": [
         "v-129-01.webp",
         "v-129-02.webp",
@@ -457,6 +563,12 @@
       "coveredArea": 55000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 32,
+      "possession": "ready_to_move",
+      "loadingDock": "5 docks",
+      "amenities": [
+        "Heavy-duty trimix flooring"
+      ],
+      "description": "55,000 sq. ft. of covered warehouse space, Trimix flooring, 5 loading docks, ₹32 per sq. ft., ready for immediate possession this warehouse in Ecotech 11, Greater Noida is built for businesses that need serious operational space up and running without delay. Noida-Greater Noida Expressway well connected, Yamuna Expressway accessible, Jewar International Airport 30 minutes away. Warehousing, logistics, e-commerce, manufacturing and distribution operations the infrastructure here handles it all without compromise.\n\n## Property Highlights\n\n- Property Type: Warehouse\n- Status: Available for Lease\n- Location: Ecotech 11, Greater Noida\n- Covered Area: 55,000 Sq. Ft.\n- Rental: ₹32 Per Sq. Ft.\n- Flooring: Heavy-Duty Trimix Flooring\n- Loading Docks: 5\n- Truck Accessibility: Easy Movement for Heavy Commercial Vehicles\n- Possession: Ready Immediately\n- Suitable For: Warehousing, Logistics, Manufacturing, FMCG, E-commerce & Distribution\n\n## Why This Warehouse Works\n\n55,000 sq. ft. with 5 loading docks enough space for serious inventory volumes and enough docks to keep trucks moving without creating loading bay queues that slow down operations. Trimix flooring is specifically designed for the kind of punishment industrial warehouses take daily forklifts, heavy pallet racks, continuous machinery movement. Standard concrete develops surface problems quickly under this load; Trimix does not. For logistics companies and e-commerce fulfilment centres where floor durability and dock availability directly affect how efficiently the facility runs both are right here.\n\n## Location Advantages\n\n- Prime industrial location in Ecotech 11, Greater Noida\n- Good connectivity to Noida-Greater Noida Expressway\n- Quick access to Yamuna Expressway\n- Connected to Eastern Peripheral Expressway and NH-91\n- Approx. 15 minutes from Pari Chowk\n- Approx. 30 minutes from Jewar International Airport\n- Good connectivity to Noida, Greater Noida, Dadri, Ghaziabad and Delhi NCR\n\n## Why Ecotech 11 Works for Warehousing\n\nEcotech 11 has been growing steadily as a preferred industrial and warehousing destination in Greater Noida road infrastructure is solid, expressway access is multi-directional and the surrounding industrial ecosystem keeps building up. Noida-Greater Noida Expressway, Yamuna Expressway and Eastern Peripheral Expressway all within reach means freight movement covers NCR in multiple directions without routing through congested city corridors. Jewar International Airport at 30 minutes adds air cargo connectivity that export-linked and time-sensitive logistics businesses specifically value. Pari Chowk is 15 minutes which keeps connectivity to Greater Noida's commercial and industrial core straightforward.\n\n## Who Should Look At This\n\nWarehousing operators managing large inventory volumes, logistics companies needing dock-ready covered space, e-commerce brands running regional fulfilment, FMCG distributors, manufacturing units requiring large storage support and distribution businesses covering the NCR market — any operation that needs 55,000 sq. ft. of Trimix-floored warehouse space with 5 loading docks and strong Greater Noida expressway connectivity at a competitive rental.",
       "photos": [
         "v-128-01.webp",
         "v-128-02.webp",
@@ -474,6 +586,13 @@
       "coveredArea": 60000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 30,
+      "priceNegotiable": true,
+      "loadingDock": "8 docks, dock height 4 ft",
+      "amenities": [
+        "Sprinkler and hydrant system",
+        "Truck parking"
+      ],
+      "description": "Fifteen days. That is all the time between signing and starting operations in this Grade-A warehouse in Dhoom Manikpur, Dadri. 60,000 sq. ft. covered, 20,000 sq. ft. open yard, 8 loading docks at 4-foot height, Sprinkler and Hydrant fire system already in place nothing pending, nothing to set up, nothing to wait for. ₹30 per sq. ft., NH-91 at 5 minutes. For logistics companies, e-commerce brands, FMCG businesses and 3PL operators who cannot afford to lose weeks to construction and compliance, this is the answer.\n\n## Property Highlights\n\n- Property Type: Grade-A Warehouse\n- Status: Available for Lease\n- Location: Dhoom Manikpur, Dadri\n- Total Area: 80,000 Sq. Ft.\n- Covered Area: 60,000 Sq. Ft.\n- Open Area: 20,000 Sq. Ft.\n- Rental: ₹30 Per Sq. Ft. (Negotiable)\n- Loading Docks: 8\n- Dock Height: 4 Feet\n- Fire Compliance: Sprinkler & Hydrant System\n- Lock-in Period: 2 Years\n- Possession: Within 15 Days\n- Parking: Spacious Truck & Employee Parking Area\n- Ideal For: Logistics, Warehousing, E-commerce, FMCG, Manufacturing, Distribution & Industrial Storage\n\n## What Works Operationally Here\n\nEight loading docks at 4-foot dock height trucks and containers pull up, load and clear without queuing delays. The 20,000 sq. ft. open yard runs alongside the 60,000 sq. ft. covered space, giving operations room for truck staging, container positioning and outdoor storage without the covered area taking the hit. Sprinkler and hydrant fire system is already in place no additional compliance cost or setup time for the tenant. The facility is Grade-A built and ready to operate within 15 days of signing. For businesses with expansion deadlines or relocation timelines, that possession speed removes a significant operational risk.\n\n## Location Advantages\n\n- NH-91 (GT Road) – Approx. 5 minutes\n- Eastern Peripheral Expressway – Approx. 10 minutes\n- Dadri Railway Junction – Approx. 10 minutes\n- Boraki Multimodal Logistics Hub – Approx. 15 minutes\n- Noida-Greater Noida Expressway – Approx. 20 minutes\n- Jewar International Airport – Approx. 35 minutes\n- Good connectivity to Noida, Greater Noida, Ghaziabad, Delhi NCR and major industrial corridors\n\n## Why Dadri Makes Sense\n\nDhoom Manikpur sits in a logistics corridor with road, rail and multimodal freight access all converging nearby. NH-91 at 5 minutes, Eastern Peripheral Expressway at 10 minutes, Dadri Railway Junction at 10 minutes, Boraki Multimodal Logistics Hub at 15 minutes that combination keeps freight movement efficient in multiple directions. Jewar International Airport at 35 minutes adds air cargo access for export-linked businesses. Noida, Greater Noida, Ghaziabad and Delhi NCR all reachable without dealing with city centre traffic. For regional and national distribution operations, this location reduces transportation costs and delivery timelines compared to more congested NCR warehouse zones and at ₹30 per sq. ft. the rental remains competitive for the infrastructure and connectivity on offer.",
       "photos": [
         "v-102-01.webp",
         "v-102-02.webp",
@@ -492,6 +611,13 @@
       "coveredArea": 80000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 28,
+      "priceNegotiable": true,
+      "loadingDock": "20 docks, dock height 4 ft",
+      "amenities": [
+        "Sprinkler and hydrant system",
+        "Truck parking"
+      ],
+      "description": "Most warehouses make you wait. This one hands over possession in 15 days and comes with 80,000 sq. ft. of covered space, 20 loading docks, a 20,000 sq. ft. open yard and sprinkler & hydrant fire compliance already in place. Grade-A facility in Dhoom Manikpur, Dadri, ₹28 per sq. ft., NH-91 at 5 minutes. If the requirement is large-format warehousing operational fast with serious dock infrastructure, this is the one.\n\n## Property Highlights\n\n- Property Type: Grade-A Warehouse\n- Status: Available for Lease\n- Location: Dhoom Manikpur, Dadri\n- Total Area: 1,00,000 Sq. Ft.\n- Covered Warehouse Area: 80,000 Sq. Ft.\n- Open Area: 20,000 Sq. Ft.\n- Rental Price: ₹28 Per Sq. Ft. (Negotiable)\n- Loading Docks: 20\n- Dock Height: 4 Feet\n- Fire Compliance: Sprinkler & Hydrant System\n- Lock-in Period: 2 Years\n- Possession: Within 15 Days\n- Parking: Large Open Area for Trucks, Containers & Employee Vehicles\n- Suitable For: Logistics, E-commerce, FMCG, Manufacturing, 3PL, Distribution & Industrial Storage\n\n## What Makes This Facility Stand Out\n\nTwenty loading docks at 4-foot dock height that is not a standard specification for an 80,000 sq. ft. warehouse. Most facilities at this size run 8 to 12 docks at best. Twenty docks means multiple trucks loading and unloading simultaneously without bottlenecks, which directly affects how fast goods move in and out. For high-volume logistics operations, FMCG distribution, and e-commerce fulfillment, where turnaround speed matters, daily dock count is not a minor detail, it is an operational necessity.\n\nThe 20,000 sq. ft. open yard adds further flexibility truck staging, container handling, vehicle queuing and outdoor storage all have room to function without cramping the covered warehouse operations. Sprinkler and hydrant fire system means the facility meets modern industrial safety standards without additional compliance investment from the tenant.\n\n## Location Advantages\n\n- NH-91 (GT Road) – Approx. 5 minutes\n- Eastern Peripheral Expressway – Approx. 10 minutes\n- Dadri Railway Junction – Approx. 10 minutes\n- Boraki Multimodal Logistics Hub – Approx. 15 minutes\n- Noida-Greater Noida Expressway – Approx. 20 minutes\n- Jewar International Airport – Approx. 35 minutes\n- Good connectivity to Noida, Greater Noida, Ghaziabad, Delhi NCR and major freight corridors\n\n## Why Dadri Works for This Kind of Operation\n\nDhoom Manikpur sits in a logistics corridor that has been building up fast. NH-91 at 5 minutes, Eastern Peripheral Expressway at 10 minutes, Dadri Railway Junction at 10 minutes, Boraki Multimodal Logistics Hub at 15 minutes road, rail and multimodal freight access all within practical reach. Jewar International Airport at 35 minutes adds air cargo connectivity for export-linked businesses. Noida, Greater Noida, Ghaziabad and Delhi NCR all reachable without city traffic complications. For regional and national distribution operations, Dadri's multi-directional highway access reduces transportation costs and delivery timelines in a way that more centrally located NCR warehouses simply cannot match at comparable rental rates.",
       "photos": [
         "v-101-01.webp",
         "v-101-02.webp",
@@ -511,6 +637,13 @@
       "coveredArea": 14000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 35,
+      "priceNegotiable": true,
+      "powerLoadKva": 125,
+      "amenities": [
+        "Heavy-duty trimix flooring",
+        "Truck parking"
+      ],
+      "description": "If you're looking for a well-located industrial warehouse in Greater Noida, this property in Ecotech 6 offers the perfect blend of functionality and connectivity. With 14,000 sq. ft. of covered warehouse space, it is an excellent option for logistics companies, engineering units, e-commerce businesses, FMCG brands, light manufacturing, and industrial storage.\n\nBuilt with heavy-duty Trimix flooring, the warehouse is designed to support heavy machinery, pallet storage, forklifts, and high-volume material handling. The property is equipped with a 125 KVA power connection, making it suitable for manufacturing as well as warehousing operations. Offered at a rental of ₹35 per sq. ft. (Negotiable), it provides a cost-effective solution for businesses looking to establish or expand their operations in Greater Noida.\n\n## Property Highlights\n\n- Property Type: Industrial Warehouse\n- Property Status: Available for Lease\n- Location: Ecotech 6, Greater Noida\n- Covered Area: 14,000 Sq. Ft.\n- Rental: ₹35 Per Sq. Ft. (Negotiable)\n- Power Load: 125 KVA\n- Flooring: Heavy-Duty Trimix\n- Ideal For: Warehousing, Manufacturing, Logistics, Engineering, E-commerce & FMCG\n- Parking: Adequate Space for Trucks and Staff Vehicles\n\n## Location Advantages\n\n- Surajpur Industrial Area – Approx. 8 Minutes\n- Yamuna Expressway – Approx. 18 Minutes\n- Noida-Greater Noida Expressway – Approx. 20 Minutes\n- Pari Chowk – Approx. 15 Minutes\n- Eastern Peripheral Expressway – Approx. 20 Minutes\n- Jewar International Airport – Approx. 35 Minutes\n- Excellent connectivity to Noida, Greater Noida, Dadri, and Delhi NCR\n\n## Why Lease This Warehouse?\n\nEcotech 6 is one of Greater Noida's well-established industrial sectors, offering excellent road connectivity and a business-friendly environment. Its proximity to key expressways and industrial zones makes it an ideal location for companies focused on efficient distribution and manufacturing.\n\nThis 14,000 sq. ft. warehouse is ready to support business operations with Trimix flooring, 125 KVA power supply, and a competitive rental. Whether you're expanding your storage capacity or setting up a new industrial unit, this property offers the infrastructure and location needed for long-term operational success.",
       "photos": [
         "v-099-01.webp",
         "v-099-02.webp",
@@ -528,6 +661,13 @@
       "coveredArea": 40000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 34,
+      "priceNegotiable": true,
+      "powerLoadKva": 800,
+      "amenities": [
+        "Heavy-duty trimix flooring",
+        "Truck parking"
+      ],
+      "description": "Presenting a Grade-A warehouse for lease in Ecotech 16, Greater Noida, strategically located in one of the region's fastest-growing industrial and logistics hubs. Offering a built-up area of 65,000 sq. ft. with 40,000 sq. ft. of covered warehouse space, this property is ideal for logistics companies, e-commerce businesses, FMCG brands, manufacturing units, distributors, and third-party logistics (3PL) operators.\n\nThe warehouse features heavy-duty Trimix flooring, designed to support high-load storage systems, forklifts, pallet racking, and continuous industrial operations. Equipped with an 800 KVA power connection, it is well-suited for power-intensive manufacturing and warehousing activities. Available at a competitive rental of ₹34 per sq. ft. (Negotiable), this facility provides an excellent balance of infrastructure, accessibility, and operational efficiency.\n\n## Property Highlights\n\n- Property Type: Grade-A Warehouse\n- Property Status: Available for Lease\n- Location: Ecotech 16, Greater Noida\n- Built-Up Area: 65,000 Sq. Ft.\n- Covered Warehouse Area: 40,000 Sq. Ft.\n- Rental Price: ₹34 Per Sq. Ft. (Negotiable)\n- Power Load: 800 KVA\n- Flooring: Heavy-Duty Trimix Flooring\n- Suitable For: Manufacturing, Logistics, Warehousing, E-commerce, FMCG, Engineering & Distribution\n- Parking: Ample Space for Trucks, Containers & Employee Vehicles\n\n## Location Advantages\n\n- Yamuna Expressway – Approx. 15 Minutes\n- Noida-Greater Noida Expressway – Approx. 20 Minutes\n- Eastern Peripheral Expressway – Approx. 20 Minutes\n- Surajpur Industrial Area – Approx. 10 Minutes\n- Pari Chowk, Greater Noida – Approx. 15 Minutes\n- Jewar International Airport – Approx. 35 Minutes\n- Excellent connectivity to Noida, Greater Noida, Dadri, Ghaziabad, and Delhi NCR\n\n## Why This Warehouse is a Smart Leasing Choice\n\nEcotech 16 has become one of Greater Noida's preferred industrial destinations due to its excellent infrastructure, wide roads, and seamless connectivity to major industrial corridors and expressways. The location is highly favored by manufacturing companies, logistics providers, e-commerce businesses, and industrial distributors.\n\nWith 40,000 sq. ft. of covered warehouse space, 65,000 sq. ft. built-up area, 800 KVA power supply, heavy-duty Trimix flooring, and a competitive rental of ₹34 per sq. ft., this warehouse is an ideal choice for businesses seeking operational efficiency and future scalability. Its strategic location also ensures faster movement of goods across NCR and North India, helping businesses optimize their supply chain operations.",
       "photos": [
         "v-098-01.webp",
         "v-098-02.webp",
@@ -542,9 +682,18 @@
       "deal": "rent",
       "city": "Greater Noida",
       "locality": "Ecotech 1 Extension",
+      "plotArea": 8000,
+      "plotAreaUnit": "sqm",
       "coveredArea": 60000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 32,
+      "priceNegotiable": true,
+      "floorHeightM": 12.2,
+      "amenities": [
+        "Fire safety system",
+        "Truck parking"
+      ],
+      "description": "2 acres, 60,000 sq. ft. covered area, 40-foot clear height this industrial shed in Ecotech 1 Extension, Greater Noida is built for operations that need serious vertical and horizontal space. High racking systems, heavy machinery, automated warehousing, and efficient material handling the 40-foot clearance makes all of it workable. Electrical connection in place, fire safety systems installed, all statutory compliances sorted. Manufacturing units, warehousing operators, logistics companies, FMCG businesses, e-commerce fulfillment centers, and engineering industries are ready for immediate operations with minimal setup time.\n\n## Property Highlights\n\n- Property Type: Industrial Shed\n- Status: Available for Lease\n- Location: Ecotech 1 Extension, Greater Noida\n- Plot Size: 2 Acres (Approx. 8,000 Sq. Mtr.)\n- Covered Area: 60,000 Sq. Ft.\n- Clear Height: 40 Feet\n- Rental Price: ₹32 Per Sq. Ft. (Negotiable)\n- Electrical Connection: Available\n- Fire Safety System: Available\n- Statutory Compliance: All Required Approvals Available\n- Parking: Ample Space for Trucks, Containers & Employee Vehicles\n- Suitable For: Manufacturing, Warehousing, Logistics, E-commerce, Engineering, FMCG & Industrial Storage\n\n## Why the 40-Foot Clear Height Changes the Equation\n\nMost standard industrial sheds in Greater Noida offer 20 to 25 feet of clear height. 40 feet is a different category entirely. That ceiling clearance opens up high-bay racking, multi-level storage systems, overhead cranes and automated warehousing equipment that simply cannot function in lower-clearance facilities. For e-commerce fulfilment, FMCG distribution and logistics operations that depend on vertical storage efficiency 40-foot clear height directly affects how much inventory can be stored and how efficiently it can be moved. This is what separates this shed from standard industrial listings in the Ecotech belt.\n\n## Why This Location Works\n\n- Yamuna Expressway – Approx. 15 minutes\n- Noida-Greater Noida Expressway – Approx. 20 minutes\n- Eastern Peripheral Expressway – Approx. 20 minutes\n- Surajpur Industrial Area – Approx. 10 minutes\n- Pari Chowk, Greater Noida – Approx. 15 minutes\n- Jewar International Airport – Approx. 35 minutes\n- Good connectivity to Noida, Greater Noida, Dadri, Ghaziabad and Delhi NCR\n\n## Who Should Look At This\n\nManufacturing units needing large covered space with high clearance, logistics companies running high-bay storage operations, e-commerce fulfillment centers managing large SKU volumes, FMCG distributors, engineering industries and warehousing operators any business that needs 60,000 sq. ft. of covered industrial space with 40-foot clearance and strong Greater Noida expressway connectivity.",
       "photos": [
         "v-097-01.webp",
         "v-097-02.webp",
@@ -564,6 +713,12 @@
       "coveredArea": 230000,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 25,
+      "priceNegotiable": true,
+      "amenities": [
+        "Heavy-duty trimix flooring",
+        "Truck parking"
+      ],
+      "description": "4,00,000 sq. ft. built-up area, 2,30,000 sq. ft. covered warehouse space, heavy-duty Trimix flooring, ₹25 per sq. ft. rental and possession available within one month. This Grade-A facility in Dhoom Manikpur, Dadri, is built for businesses that need large-scale warehousing up and running fast. No construction delays, no long wait operations can begin within 30 days of signing. E-commerce companies, 3PL operators, FMCG businesses, manufacturing units, and retail distribution networks this is the kind of space that handles serious volume without compromise.\n\n## Property Highlights\n\n- Property Type: Grade-A Warehouse\n- Status: Available for Lease\n- Location: Dhoom Manikpur, Dadri\n- Built-Up Area: 4,00,000 Sq. Ft.\n- Covered Warehouse Area: 2,30,000 Sq. Ft.\n- Rental Price: ₹25 Per Sq. Ft. (Negotiable)\n- Flooring: Heavy-Duty Trimix Flooring\n- Possession: Available Within 1 Month\n- Parking: Ample Space for Trucks, Containers & Employee Vehicles\n- Suitable For: E-commerce, 3PL, FMCG, Manufacturing, Retail Distribution, Industrial Storage & Logistics\n\n## Why Dadri Works for Logistics and Warehousing\n\n- NH-91 (GT Road) – Approx. 5 minutes\n- Eastern Peripheral Expressway – Approx. 10 minutes\n- Dadri Railway Junction – Approx. 10 minutes\n- Boraki Multimodal Logistics Hub – Approx. 15 minutes\n- Noida-Greater Noida Expressway – Approx. 20 minutes\n- Jewar International Airport – Approx. 35 minutes\n- Good connectivity to Noida, Greater Noida, Ghaziabad, Delhi and major NCR industrial hubs\n\n## Why the Flooring and Possession Timeline Matter\n\nHeavy-duty Trimix flooring is built for industrial punishment forklifts, pallet movement, heavy rack loading, and continuous high traffic. Standard concrete degrades under this kind of use and drives up maintenance costs over time. Trimix does not. For 3PL operators, e-commerce fulfilment centres and FMCG distributors running intensive daily operations, the flooring quality directly affects how the facility performs and how long it stays operational without major repair.\n\nPossession within one month is equally important for businesses with expansion deadlines or relocation timelines. No construction wait, no fitting out delays the facility is ready, and operations can begin quickly.\n\n## Who Should Look At This\n\nE-commerce companies running regional fulfillment, 3PL providers managing multi-client inventory, FMCG distributors, manufacturing units needing large covered storage, retail distribution networks, and supply chain operators any business that needs 2,30,000 sq. ft. of Grade-A covered space with strong NCR highway and rail connectivity and fast possession.",
       "photos": [
         "v-096-01.webp",
         "v-096-02.webp",
@@ -581,6 +736,11 @@
       "coveredArea": 301100,
       "coveredAreaUnit": "sqft",
       "rentPerSqft": 24,
+      "priceNegotiable": true,
+      "amenities": [
+        "Heavy-duty trimix flooring"
+      ],
+      "description": "4,00,000 sq. ft. built-up area, 3,01,100 sq. ft. covered warehouse space, heavy-duty Trimix flooring, ₹24 per sq. ft. lease rate this is a seriously large-format warehouse in Faridabad built for high-volume industrial and logistics operations. Grade-A facility, ready to operate, well connected to Delhi NCR's major highway and industrial corridors. Logistics companies, e-commerce businesses, FMCG companies, manufacturing units and 3PL operators this is the kind of space that handles scale without compromise.\n\n## Property Highlights\n\n- Property Type: Grade-A Warehouse\n- Status: Available for Lease\n- Location: Faridabad\n- Built-Up Area: 4,00,000 Sq. Ft.\n- Covered Warehouse Area: 3,01,100 Sq. Ft.\n- Rental Price: ₹24 Per Sq. Ft. (Negotiable)\n- Flooring: Heavy-Duty Trimix Flooring\n- Power Load: 50,000 kW (verify with owner during due diligence)\n- Suitable For: Logistics, E-commerce, Manufacturing, FMCG, Retail Distribution, 3PL & Industrial Storage\n\n## Why This Facility Works Operationally\n\nThree things stand out for businesses evaluating this warehouse:\n\nScale. 3,01,100 sq. ft. of covered space is not a standard listing this is large-format warehousing built for businesses that run high-volume inventory, multiple SKUs or regional distribution operations. Not every requirement needs this much space, but the businesses that do need it rarely find it available and ready.\n\nTrimix flooring. Heavy-duty Trimix is specifically built for industrial-punishment forklifts, pallet movement, heavy machinery, large inventory loads. Standard concrete floors crack and degrade under this kind of use. Trimix does not. For logistics and 3PL operators who run intensive operations, the flooring quality directly affects operational continuity and maintenance costs over time.\n\nPower load. Large power availability supports manufacturing support functions, automation equipment, refrigeration units and heavy electrical loads that modern warehousing and e-commerce operations increasingly require. Verify exact specification with the owner during due diligence.\n\n## Location Advantages\n\n- Direct connectivity to Delhi-Mathura Road (NH-19)\n- Easy access to Delhi-Mumbai Expressway\n- Connected to Eastern Peripheral Expressway\n- Convenient reach to Delhi NCR, Gurugram, Noida, Ghaziabad and Palwal\n- Well connected to major industrial hubs and logistics corridors\n- Suited for regional and national distribution operations\n\n## Why Faridabad Makes Sense for Logistics and Warehousing\n\nFaridabad sits inside NCR with direct highway access in multiple directions Delhi, Gurugram, Noida, Ghaziabad and Palwal all reachable without navigating city traffic bottlenecks. For logistics companies and 3PL operators running regional or national distribution, that multi-directional highway connectivity directly reduces transportation costs and delivery timelines. Faridabad's industrial workforce availability and infrastructure keep improving, which is why serious logistics and manufacturing businesses keep choosing it for large format facilities.\n\n## Who Should Look At This\n\nLogistics companies, e-commerce businesses running regional fulfilment, FMCG distributors, manufacturing units needing large warehousing support, retail distribution operators and 3PL businesses any organisation that needs serious covered space, Grade-A construction standards and strong NCR highway connectivity under one roof.",
       "photos": [
         "v-095-01.webp",
         "v-095-02.webp",
@@ -603,6 +763,18 @@
       "coveredArea": 6000,
       "coveredAreaUnit": "sqft",
       "rentMonthly": 250000,
+      "roadWidthM": 18,
+      "powerLoadKva": 200,
+      "loadingDock": "Loading and unloading docks, ramps",
+      "amenities": [
+        "2 passenger lifts",
+        "1 goods lift",
+        "Power backup",
+        "CCTV",
+        "Truck and staff parking",
+        "Well-developed roads and industrial infrastructure"
+      ],
+      "description": "An industrial building is available for lease in Sector 68, Noida, ideal for manufacturing, warehousing, and industrial operations. This well-constructed property boasts excellent connectivity and resides in a highly active industrial zone, making it an ideal choice for logistics and production businesses.\n\n## Features\n\n- Ground floor available\n- Prime location with excellent highway & expressway connectivity\n- Strong floor load capacity for heavy goods\n- Wide entry gates & easy truck/container movement\n- Suitable for logistics, e-commerce, and distribution operations",
       "photos": [
         "h-007-01.webp"
       ]
@@ -617,6 +789,14 @@
       "coveredArea": 16000,
       "coveredAreaUnit": "sqft",
       "rentMonthly": 430000,
+      "roadWidthM": 18,
+      "loadingDock": "Dock-level loading",
+      "amenities": [
+        "Fire safety",
+        "CCTV",
+        "24x7 security"
+      ],
+      "description": "A modern warehouse block is available for lease in the prime logistics hub of Ecotech II, Greater Noida. Strategically located with excellent connectivity to major expressways, this property is ideally suited for warehousing, logistics, e-commerce, and distribution operations.\n\nThe warehouse is designed with dock-level loading infrastructure, ensuring efficient and hassle-free loading/unloading of goods. With wide internal roads and easy access for trailers, the property supports smooth movement of heavy vehicles and large-scale logistics operations.\n\nThis facility is ideal for businesses looking for a highly functional, well-connected, and logistics-ready warehouse space in Greater Noida.\n\n## Features\n\n- Suitable for trailers\n- Excellent connectivity to expressways and highways\n- Modern warehouse with efficient layout\n- Easy access for trailers and heavy vehicles",
       "photos": [
         "t-3014-01.webp"
       ]

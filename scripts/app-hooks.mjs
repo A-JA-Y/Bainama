@@ -31,5 +31,11 @@ export async function load(url, context, nextLoad) {
   if (url.startsWith(rootUrl) && url.endsWith(".js") && !url.includes("/node_modules/")) {
     return { format: "module", source: await readFile(new URL(url)), shortCircuit: true };
   }
+  // The app imports its JSON files (e.g. data/seed/projects.json) without `with { type: "json" }`,
+  // as the Next.js bundler allows; plain Node needs the attribute, so serve them as a module here.
+  if (url.startsWith(rootUrl) && url.endsWith(".json") && !url.includes("/node_modules/")) {
+    const json = await readFile(new URL(url), "utf8");
+    return { format: "module", source: `export default ${JSON.stringify(JSON.parse(json))};`, shortCircuit: true };
+  }
   return nextLoad(url, context);
 }

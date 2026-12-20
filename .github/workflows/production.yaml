@@ -53,3 +53,4 @@ jobs:
             pm2 start npm --name "bainama" -- run start
             pm2 save
             npm run import:listings || echo "Listing import did not finish. Run it on the server: npm run import:listings"
+            npm run import:projects || echo "Project import did not finish. Run it on the server: npm run import:projects"

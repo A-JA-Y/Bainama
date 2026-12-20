@@ -152,6 +152,32 @@ What the import does not do, on purpose:
 - In `industrial`, a detail has its own field only where the source gives one plain figure or statement: covered area, furnishing (unfurnished 71, fully furnished 25, semi-furnished 6), facing, road width, Fire NOC (yes, 85 listings), power load in kVA, the clear height (given in feet, stored in metres: 11 listings), loading docks (14) and possession (65). What stays only in the description: the power of the 98 listings that do not give one kVA figure; the road width of H-139, H-022 and Y-032 (stated two ways) and of V-275, V-271, V-265, J-018, V-287, Y-075, X-006 and X-004 (not one figure); the height of V-242, V-241, V-240, V-239 and V-159 (a range); the furnishing of H-121 and H-104 (stated two ways); the covered area of H-012 and H-108 (given in parts). Claims about the title are left out in 13 places, three sections that forecast future prices or returns are left out, and so is S-001's line on how much of the price is paid on the books. H-129's text was the source's general sales copy, so it shows a short feature list instead. Where the source's own details quote another figure the price note says so (Y-104: ₹15 crore; X-027: a rent of ₹4.50 lakh a month; Y-080: maintenance of ₹10 per sq ft on top of the rent, with the rent stored as ₹60 per sq ft). X-050, X-048 and X-047 give their rent as a bare small number, read as a rate per sq ft. The types of H-022 and H-024 are set by hand to industrial plot, T-3098 has no locality, P-03 gives its plot as 9,135 in the field and 9,132 in its text, and Y-106's covered area is out of proportion to its plot. Check these in the admin.
 - Plot numbers that the source printed in three descriptions (V-228, V-229, V-278) are kept in the listing's full address, which only the team sees, and are left out of the public text.
 
+### Importing projects in bulk
+
+New projects that arrive as a data export are imported from a **project bundle**: a folder under `data/import-projects/` with a `projects.json` holding each project's fields (the same fields as Admin → Projects) and, for every image and brochure, its source address and SHA-256.
+
+```bash
+npm run import:projects -- --dry-run
+```
+
+checks every project and writes nothing.
+
+```bash
+npm run import:projects
+```
+
+fetches each file from its source address, checks it against its SHA-256, turns images into WebP (at most 2000 px, like an admin upload) and saves them to the image storage (Amazon S3 when `S3_BUCKET` is set, else `BAINAMA_DATA_DIR/media/`). It then adds the projects to `BAINAMA_DATA_DIR/projects.json`, 10 at a time. Run it on the server, with the site's `.env` files.
+
+- **It is safe to run again.** Each project is imported once, tracked by bundle and source reference in `BAINAMA_DATA_DIR/project-imports.json`. Later edits or a deletion in the admin are never undone. A project whose URL is already taken is left out. If a file cannot be fetched, the picture is left out; if the main image cannot be fetched, the project is left out and the next run tries it again.
+- **The deploy runs it for you**, after the listing import. The first run of a bundle takes about 10 minutes; later runs take a second.
+- Avoid saving projects in the admin while the first run of a bundle is going.
+
+The bundle in the repository:
+
+| Bundle | Projects | Notes |
+| --- | --- | --- |
+| `ncr-propertypistol` | 244 new residential projects: Gurugram 159, Noida 31, Greater Noida 22, Greater Noida West 13, Delhi 11, Ghaziabad 4, Yamuna Expressway 4 | Taken from PropertyPistol's project pages on 19 Dec 2026, with 1,054 images and 4 brochures. Prices are as shown there on that date; 27 show "Price on request". The summary is written from the facts; PropertyPistol's own text is not used. Trecento Residencies by Gaurs is left out (already in the catalogue). Birla Navya's 3 BHK price is left out: the source gives one unit at ₹63 Cr. 44 projects have one picture only. Three under-construction projects have a possession date that has passed (PP-21964, PP-21948, PP-5148). Confirm you may use the images before relying on them. |
+
 ## Deploy on a VPS
 
 These steps assume Ubuntu 22.04 or newer with a domain (`bainama.in`) pointing at the server.

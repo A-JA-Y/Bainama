@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1190.0",
+    "axios": "^1.23.0",
     "leaflet": "^1.9.4",
     "lucide-react": "^1.87.0",
     "mongoose": "^9.13.5",

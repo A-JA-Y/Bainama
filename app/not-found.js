@@ -1,4 +1,5 @@
 import Link from "next/link";
+import EnquiryPopup from "@/components/site/EnquiryPopup";
 import Logo from "@/components/site/Logo";
 
 export const metadata = { title: "Page not found" };
@@ -22,6 +23,7 @@ export default function NotFound() {
           </Link>
         </div>
       </div>
+      <EnquiryPopup />
     </main>
   );
 }

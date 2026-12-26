@@ -1,5 +1,6 @@
 import CompareBar from "@/components/compare/CompareBar";
 import AskPill from "@/components/site/AskPill";
+import EnquiryPopup from "@/components/site/EnquiryPopup";
 import Footer from "@/components/site/Footer";
 import Header from "@/components/site/Header";
 import JsonLd from "@/components/site/JsonLd";
@@ -24,6 +25,7 @@ export default async function SiteLayout({ children }) {
       <Footer settings={settings} />
       <CompareBar />
       <AskPill />
+      <EnquiryPopup />
       {settings.whatsapp ? <WhatsAppButton number={settings.whatsapp} /> : null}
       <JsonLd data={organizationJsonLd(settings)} />
     </>

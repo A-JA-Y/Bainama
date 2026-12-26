@@ -3,6 +3,7 @@
 import { useId, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { markEnquired } from "@/lib/enquired";
 
 export const COUNTRY_CODES = [
   { code: "+91", label: "IN +91" },
@@ -13,7 +14,20 @@ export const COUNTRY_CODES = [
   { code: "+61", label: "AU +61" },
 ];
 
-/** Posts an enquiry to /api/leads. Used on project pages, hubs, listings and the contact page. */
+async function sendToSite(lead) {
+  const response = await fetch("/api/leads", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(lead),
+  });
+  const result = await response.json().catch(() => ({}));
+  return response.ok ? {} : { error: result.error || "Something went wrong. Please try again.", errors: result.errors };
+}
+
+/**
+ * Posts an enquiry to /api/leads. Used on project pages, hubs, listings and the contact page.
+ * `send` posts it somewhere else instead; it resolves to {} or { error, errors }.
+ */
 export default function LeadForm({
   source = "contact",
   projectSlug = "",
@@ -26,6 +40,7 @@ export default function LeadForm({
   successText,
   children,
   detailFields = [],
+  send = sendToSite,
 }) {
   const id = useId();
   const pathname = usePathname();
@@ -43,26 +58,22 @@ export default function LeadForm({
     }
     setState({ status: "sending", error: "", errors: {} });
     try {
-      const response = await fetch("/api/leads", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...data,
-          details: detailFields.length ? details : undefined,
-          consent: data.consent === "on",
-          source,
-          projectSlug,
-          projectName,
-          listingId,
-          page: pathname,
-        }),
+      const { error, errors } = await send({
+        ...data,
+        details: detailFields.length ? details : undefined,
+        consent: data.consent === "on",
+        source,
+        projectSlug,
+        projectName,
+        listingId,
+        page: pathname,
       });
-      const result = await response.json().catch(() => ({}));
-      if (!response.ok) {
-        setState({ status: "error", error: result.error || "Something went wrong. Please try again.", errors: result.errors || {} });
+      if (error) {
+        setState({ status: "error", error, errors: errors || {} });
         return;
       }
       form.reset();
+      markEnquired();
       setState({ status: "sent", error: "", errors: {} });
     } catch {
       setState({ status: "error", error: "We could not send your request. Check your connection and try again.", errors: {} });

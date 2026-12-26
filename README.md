@@ -79,6 +79,7 @@ Admin sessions last 8 hours. Five failed sign-ins from one address pause sign-in
 - **Pins.** A project's pin comes from **Map pin latitude / longitude** in Admin → Projects → Location; leave both empty to keep it off the map. A commercial listing is drawn at the centre of its area (`lat`/`lng` in `data/content/areas.js`), never at the exact plot.
 - The `/search` page is `noindex` and blocked in `robots.txt`.
 - **Compare.** The scales button on a project card or project page adds it to a comparison (up to 3, kept in the visitor's browser, no account). A bar then follows the visitor to `/compare?p=slug-a,slug-b`, which shows the projects side by side and can be shared as a link. Rows that no chosen project has data for are left out. The page is `noindex`.
+- **Enquiry popup.** `components/site/EnquiryPopup.js` opens an enquiry form on every public page after 5 seconds, and again 5 seconds after it is closed, until the visitor sends an enquiry with any form on the site (remembered in their browser). It waits while someone is typing in a field or has the menu or photo viewer open. It posts to the leads API in `lib/api.js`, not to `/api/leads`, so popup enquiries do not appear in Admin → Enquiries.
 
 ## Where data lives
 

@@ -3306,6 +3306,50 @@ body:has(.compare-bar) .floating-pill {
   margin: 4px 0 14px;
 }
 
+.enquiry-popup {
+  width: min(460px, calc(100% - 2 * var(--gutter)));
+  max-height: calc(100dvh - 2 * var(--gutter));
+  margin: auto;
+  padding: 22px;
+  overflow-y: auto;
+  border: 0;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  color: var(--ink);
+  text-align: left;
+}
+
+.enquiry-popup::backdrop {
+  background: rgba(10, 12, 28, 0.6);
+}
+
+.enquiry-popup__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.enquiry-popup__head h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.enquiry-popup__head .drawer__close {
+  margin-right: -10px;
+  flex-shrink: 0;
+}
+
+.enquiry-popup > p {
+  margin: 4px 0 16px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.enquiry-popup .field textarea {
+  min-height: 76px;
+}
+
 /* ---------- Photos ---------- */
 
 .photo-strip .carousel__track {
